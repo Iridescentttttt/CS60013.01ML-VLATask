@@ -16,4 +16,4 @@
 | v18_trainacc | 1/10 | 1/10 | 2/20 | 18 | 8 |
 | v20_trainacc | 7/10 | 4/10 | 11/20 | 6 12 14 16 18 20 22 | 0 10 18 22 |
 
-每个模型目录里有 `summary.json`、`episodes.csv` 和 20 段 mp4。总表：`summary.csv`。
+每个模型目录里有 `summary.json`、`episodes.csv` 和 20 段 mp4。总表：`summary.csv`。四个代表视频在 `representative/`。分析见 `docs/实验报告.md`。

@@ -1,14 +1,21 @@
 Base checkpoint
 https://huggingface.co/openvla/openvla-7b
 
-Final checkpoint
-LoRA adapter, rank 8, q_proj and v_proj, selected at optimizer step 300 by validation action-token loss.
-https://github.com/Iridescentttttt/CS60013.01ML-VLATask/raw/main/checkpoints/openvla_bridge_lora_v3/best_adapter/adapter_model.safetensors
+Final checkpoint (v20 train-acc adapter)
+Blogger-style LoRA, rank 32, all-linear, selected by the highest training action-token accuracy at optimizer step 2652.
+Local path:
+checkpoints/openvla_bridge_lora_v20/best_train_acc_adapter
 
-Repository path:
+The safetensors file is about 674MB and cannot go into git (GitHub 100MB limit).
+Upload it as a GitHub Release asset named even10-final, then the download URL is:
+https://github.com/Iridescentttttt/CS60013.01ML-VLATask/releases/download/even10-final/adapter_model.safetensors
+
+Load the adapter onto openvla/openvla-7b with PeftModel.from_pretrained.
+Do not put the merged 7B directory in the repository.
+Inference uses unnorm_key=bridge_orig and do_sample=False. See scripts/serve_openvla.py.
+
+Smaller adapters already in the git repository (for the training-story controls):
 checkpoints/openvla_bridge_lora_v3/best_adapter
-
-The formal evaluation loaded the merged weights at models/openvla-7b-bridge-lora-v3.
-Those merged weights are not in the repository. Load the adapter onto the same Base with
-PeftModel.from_pretrained, or merge it before serving. Inference uses unnorm_key=bridge_orig
-and do_sample=False. See scripts/serve_openvla.py.
+checkpoints/openvla_bridge_lora_v4/best_adapter
+checkpoints/openvla_bridge_lora_v5/best_adapter
+checkpoints/openvla_bridge_oft_v6/best_adapter

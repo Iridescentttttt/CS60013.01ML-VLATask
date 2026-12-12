@@ -57,17 +57,33 @@ def parse_args() -> argparse.Namespace:
         default=REPO_ROOT / "config" / "eval_states_b_formal.json",
     )
     parser.add_argument("--image-size", type=int, default=256)
+    parser.add_argument(
+        "--exec-horizon",
+        type=int,
+        default=1,
+        help="How many predicted chunk steps to execute before querying again. 1 is receding horizon.",
+    )
+    parser.add_argument(
+        "--layouts",
+        type=int,
+        default=0,
+        help="If >0, ignore eval-config seeds and run SimplerEnv visual-matching layout ids 0..N-1.",
+    )
     return parser.parse_args()
 
 
-def load_states(path: Path, tasks: list[str], episodes: int) -> dict[str, list[int]]:
+def load_states(path: Path, tasks: list[str], episodes: int) -> dict[str, list[tuple[int, int | None]]]:
     payload = json.loads(path.read_text())
     selected = {}
     for task in tasks:
         rows = payload["tasks"][task][:episodes]
         if len(rows) < episodes:
             raise ValueError(f"{path} has {len(rows)} states for {task}, need {episodes}")
-        selected[task] = [int(row["env_seed"]) for row in rows]
+        selected[task] = []
+        for row in rows:
+            layout = row.get("layout_id")
+            seed = int(row["env_seed"])
+            selected[task].append((seed, None if layout is None else int(layout)))
     return selected
 
 
@@ -84,22 +100,40 @@ def bridge_action_to_widowx(action: np.ndarray) -> np.ndarray:
     return np.concatenate([np.asarray(action[:3], dtype=np.float64), rotation, gripper])
 
 
-def query_action(server: str, image: np.ndarray, instruction: str) -> np.ndarray:
+def query_chunk(
+    server: str,
+    image: np.ndarray,
+    instruction: str,
+    prev_image: np.ndarray | None = None,
+    gripper: float = 1.0,
+) -> np.ndarray:
     image = np.ascontiguousarray(image, dtype=np.uint8)
+    payload = {
+        "image": base64.b64encode(image.tobytes()).decode("ascii"),
+        "shape": list(image.shape),
+        "instruction": instruction,
+        "gripper": float(gripper),
+    }
+    if prev_image is not None:
+        prev = np.ascontiguousarray(prev_image, dtype=np.uint8)
+        payload["prev_image"] = base64.b64encode(prev.tobytes()).decode("ascii")
+        payload["prev_shape"] = list(prev.shape)
     response = requests.post(
         server.rstrip("/") + "/",
-        json={
-            "image": base64.b64encode(image.tobytes()).decode("ascii"),
-            "shape": list(image.shape),
-            "instruction": instruction,
-        },
+        json=payload,
         timeout=120,
     )
     response.raise_for_status()
     payload = response.json()
     if "error" in payload:
         raise RuntimeError(payload["error"])
-    return np.asarray(payload["action"], dtype=np.float64)
+    if payload.get("chunk"):
+        chunk = np.asarray(payload["chunk"], dtype=np.float64)
+    else:
+        chunk = np.asarray(payload["action"], dtype=np.float64).reshape(1, -1)
+    if chunk.ndim != 2 or chunk.shape[1] != 7:
+        raise RuntimeError(f"server returned action chunk with shape {chunk.shape}, expected (K, 7)")
+    return chunk
 
 
 def run_episode(
@@ -111,9 +145,14 @@ def run_episode(
     output_dir: Path,
     image_size: int,
     model_label: str,
+    exec_horizon: int = 1,
+    layout_id: int | None = None,
 ) -> dict:
     started = time.time()
-    obs, reset_info = env.reset(seed=env_seed)
+    reset_options = None
+    if layout_id is not None:
+        reset_options = {"obj_init_options": {"episode_id": int(layout_id)}}
+    obs, reset_info = env.reset(seed=env_seed, options=reset_options)
     instruction = env.get_language_instruction()
     image = get_image_from_maniskill2_obs_dict(env, obs)
     frames = [image]
@@ -123,26 +162,38 @@ def run_episode(
     truncated = False
     info = {}
     error = ""
+    max_steps = env.spec.max_episode_steps if hasattr(env, "spec") else 10**9
+    horizon = max(int(exec_horizon), 1)
+    prev_model_image = None
+    last_gripper = 1.0
     try:
-        for _step in range(env.spec.max_episode_steps if hasattr(env, "spec") else 10**9):
+        while len(env_actions) < max_steps:
             model_image = resize_for_openvla(image, image_size)
-            raw_action = query_action(server, model_image, instruction)
-            env_action = bridge_action_to_widowx(raw_action)
-            raw_actions.append(raw_action)
-            env_actions.append(env_action)
-            obs, _reward, success, truncated, info = env.step(env_action)
-            image = get_image_from_maniskill2_obs_dict(env, obs)
-            frames.append(image)
-            new_instruction = env.get_language_instruction()
-            if new_instruction != instruction:
-                instruction = new_instruction
+            chunk = query_chunk(server, model_image, instruction, prev_model_image, last_gripper)
+            prev_model_image = model_image
+            for raw_action in chunk[:horizon]:
+                if len(env_actions) >= max_steps:
+                    break
+                env_action = bridge_action_to_widowx(raw_action)
+                raw_actions.append(raw_action)
+                env_actions.append(env_action)
+                last_gripper = float(np.asarray(raw_action).reshape(-1)[6])
+                obs, _reward, success, truncated, info = env.step(env_action)
+                image = get_image_from_maniskill2_obs_dict(env, obs)
+                frames.append(image)
+                new_instruction = env.get_language_instruction()
+                if new_instruction != instruction:
+                    instruction = new_instruction
+                if success or truncated:
+                    break
             if success or truncated:
                 break
     except Exception as exc:
         error = f"{type(exc).__name__}: {exc}"
         success = False
     success = bool(success)
-    video_name = f"{task}_seed_{env_seed}_success_{success}.mp4"
+    layout_tag = f"_layout_{layout_id}" if layout_id is not None else ""
+    video_name = f"{task}{layout_tag}_seed_{env_seed}_success_{success}.mp4"
     video_path = output_dir / video_name
     if frames:
         media.write_video(str(video_path), frames, fps=5)
@@ -153,6 +204,7 @@ def run_episode(
         "task": task,
         "episode": episode_id,
         "env_seed": env_seed,
+        "layout_id": layout_id if layout_id is not None else reset_info.get("episode_id"),
         "model_seed": MODEL_SEED,
         "instruction": instruction,
         "success": success,
@@ -182,6 +234,7 @@ def write_episodes_csv(path: Path, records: list[dict]) -> None:
         "task",
         "episode",
         "env_seed",
+        "layout_id",
         "model_seed",
         "success",
         "control_steps",
@@ -207,6 +260,7 @@ def write_episodes_csv(path: Path, records: list[dict]) -> None:
                     "task": record["task"],
                     "episode": record["episode"],
                     "env_seed": record["env_seed"],
+                    "layout_id": record.get("layout_id"),
                     "model_seed": record["model_seed"],
                     "success": record["success"],
                     "control_steps": record["control_steps"],
@@ -229,7 +283,10 @@ def main() -> None:
     args.output_dir.mkdir(parents=True, exist_ok=True)
     ready = requests.get(args.server, timeout=10)
     ready.raise_for_status()
-    states = load_states(args.eval_config, args.tasks, args.episodes)
+    if args.layouts > 0:
+        states = {task: [(0, layout) for layout in range(args.layouts)] for task in args.tasks}
+    else:
+        states = load_states(args.eval_config, args.tasks, args.episodes)
     records = []
     for task in args.tasks:
         env = simpler_env.make(
@@ -237,7 +294,7 @@ def main() -> None:
             max_episode_steps=args.max_episode_steps,
             control_freq=args.control_freq,
         )
-        for episode_id, env_seed in enumerate(states[task]):
+        for episode_id, (env_seed, layout_id) in enumerate(states[task]):
             record = run_episode(
                 env,
                 args.server,
@@ -247,6 +304,8 @@ def main() -> None:
                 args.output_dir,
                 args.image_size,
                 args.model_label,
+                args.exec_horizon,
+                layout_id=layout_id,
             )
             records.append(record)
             print(
@@ -263,10 +322,12 @@ def main() -> None:
     summary = {
         "model": args.model_label,
         "eval_config": str(args.eval_config),
+        "layouts": args.layouts,
         "image_size": args.image_size,
         "control_freq": args.control_freq,
         "max_episode_steps": args.max_episode_steps,
         "model_seed": MODEL_SEED,
+        "exec_horizon": args.exec_horizon,
         "episodes": len(records),
         "successes": sum(record["success"] for record in records),
         "failures": len(failures),

@@ -1,0 +1,7 @@
+{
+  "hidden_size": 4096,
+  "chunk_size": 8,
+  "action_dim": 7,
+  "unnorm_key": "bridge_orig",
+  "inference": "receding_horizon_first_action"
+}

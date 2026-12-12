@@ -72,6 +72,8 @@ def make_handler(processor, model, device: str):
                 body = json.dumps({"action": action}).encode()
                 self.send_response(200)
             except Exception as exc:
+                import traceback
+                traceback.print_exc()
                 body = json.dumps({"error": str(exc)}).encode()
                 self.send_response(500)
             self.send_header("Content-Type", "application/json")

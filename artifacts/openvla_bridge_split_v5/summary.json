@@ -1,0 +1,43 @@
+{
+  "train": {
+    "trajectories": 1744,
+    "steps": 58633,
+    "match_level": {
+      "skill_container": 674,
+      "skill_surface": 584,
+      "near_t2": 336,
+      "exact_t1": 57,
+      "near_t1": 93
+    },
+    "exact_t1": 57,
+    "exact_t2": 0,
+    "near_t1": 93,
+    "near_t2": 336
+  },
+  "val": {
+    "trajectories": 128,
+    "steps": 4267,
+    "match_level": {
+      "skill_container": 70,
+      "skill_surface": 53,
+      "near_t2": 4,
+      "exact_t1": 1
+    },
+    "exact_t1": 1,
+    "exact_t2": 0,
+    "near_t1": 0,
+    "near_t2": 4
+  },
+  "sources": {
+    "course_train_placement": 548,
+    "course_val_placement": 128,
+    "extra_input_rows": 4154,
+    "extra_kept": 765,
+    "remote_hits": 431,
+    "extra_manifest": "/home/lizhenkai/CS60013.01ML-VLATask/openvla/artifacts/data_report/extra_full_manifest.csv"
+  },
+  "success_check": {
+    "has_eggplant_basket": false,
+    "spoon_towel_at_least_22": true
+  }
+}

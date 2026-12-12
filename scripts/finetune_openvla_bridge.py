@@ -38,11 +38,15 @@ from PIL import Image
 from torch.optim import AdamW
 from transformers import AutoModelForVision2Seq, AutoProcessor
 
-
 REPO_ROOT = Path(__file__).resolve().parents[1]
 IGNORE_INDEX = -100
-LORA_TARGETS = ["q_proj", "v_proj"]
+DEFAULT_LORA_TARGETS = ["q_proj", "v_proj"]
 TASK_KEYWORDS = ("spoon", "towel", "eggplant", "basket")
+V5_SOURCE_DIRS = {
+    "course_subset": REPO_ROOT / "data" / "bridge_course_subset",
+    "keyword_extra": REPO_ROOT / "data" / "bridge_keyword_extra",
+    "task_hits": REPO_ROOT / "data" / "bridge_task_hits",
+}
 
 
 def parse_args() -> argparse.Namespace:
@@ -78,6 +82,19 @@ def parse_args() -> argparse.Namespace:
         action="store_true",
         help="全量数据探究：保留关键词轨迹的全部时间步，不作为 Final。",
     )
+    parser.add_argument("--recipe", choices=("v3", "v5", "official"), default="v3")
+    parser.add_argument(
+        "--lora-targets",
+        default="q_proj,v_proj",
+        help="comma-separated module names, or all-linear for OpenVLA README style",
+    )
+    parser.add_argument(
+        "--image-aug",
+        action="store_true",
+        help="random 90%% area crop resize (OpenVLA LoRA finetune default)",
+    )
+    parser.add_argument("--gripper-pad", type=int, default=0, help="Keep this many still frames around gripper open/close.")
+    parser.add_argument("--instruction-mix", type=float, default=0.0, help="Probability of replacing exact-task text with the eval instruction.")
     parser.add_argument("--seed", type=int, default=42)
     return parser.parse_args()
 
@@ -98,6 +115,41 @@ def keeps_motion(action: np.ndarray, previous: np.ndarray | None, min_xyz: float
     return bool(moving or gripper_change)
 
 
+def keep_step_mask(
+    actions: list[np.ndarray],
+    min_xyz: float,
+    min_rotation: float,
+    gripper_pad: int,
+    keep_all_steps: bool,
+) -> np.ndarray:
+    count = len(actions)
+    if keep_all_steps:
+        return np.ones(count, dtype=bool)
+    keep = np.zeros(count, dtype=bool)
+    gripper_events = []
+    previous = None
+    for index, action in enumerate(actions):
+        gripper_change = previous is not None and abs(float(action[6]) - float(previous[6])) >= 0.5
+        if keeps_motion(action, previous, min_xyz, min_rotation):
+            keep[index] = True
+        if gripper_change:
+            gripper_events.append(index)
+        previous = action
+    pad = max(int(gripper_pad), 0)
+    for index in gripper_events:
+        keep[max(0, index - pad) : min(count, index + pad + 1)] = True
+    return keep
+
+
+def choose_instruction(row: dict, mix: float, rng: random.Random) -> str:
+    original = row.get("instruction") or ""
+    canonical = row.get("canonical_instruction") or original
+    level = row.get("match_level") or ""
+    if mix > 0 and level in {"exact_t1", "exact_t2"} and rng.random() < mix:
+        return canonical
+    return original
+
+
 def load_split(
     data_dir: Path,
     split: str,
@@ -105,6 +157,12 @@ def load_split(
     min_xyz: float,
     min_rotation: float,
     keep_all_steps: bool = False,
+    require_keywords: bool = True,
+    gripper_pad: int = 0,
+    episode_meta: dict[int, dict] | None = None,
+    instruction_mix: float = 0.0,
+    rng: random.Random | None = None,
+    as_episodes: bool = False,
 ) -> tuple[list[dict], dict[str, int]]:
     builder = tfds.builder("bridge_dataset", data_dir=str(data_dir))
     dataset = builder.as_dataset(split=split, shuffle_files=False)
@@ -113,6 +171,7 @@ def load_split(
     kept_episodes = 0
     skipped_keyword = 0
     skipped_still = 0
+    mixer = rng or random.Random(0)
     for episode_index, episode in enumerate(tfds.as_numpy(dataset)):
         if episode_index not in episode_ids:
             continue
@@ -121,42 +180,133 @@ def load_split(
             continue
         seen += 1
         instruction = to_text(steps[0]["language_instruction"]).lower()
-        if not any(keyword in instruction for keyword in TASK_KEYWORDS):
+        meta = (episode_meta or {}).get(episode_index, {})
+        if require_keywords and not any(keyword in instruction for keyword in TASK_KEYWORDS):
             skipped_keyword += 1
             if seen == len(episode_ids):
                 break
             continue
         kept_episodes += 1
-        previous = None
-        for step in steps:
-            action = np.asarray(step["action"], dtype=np.float32)
-            if not keep_all_steps and not keeps_motion(action, previous, min_xyz, min_rotation):
+        actions = [np.asarray(step["action"], dtype=np.float32) for step in steps]
+        mask = keep_step_mask(actions, min_xyz, min_rotation, gripper_pad, keep_all_steps)
+        chosen = choose_instruction(
+            {
+                "instruction": meta.get("instruction") or instruction,
+                "canonical_instruction": meta.get("canonical_instruction") or instruction,
+                "match_level": meta.get("match_level") or "",
+            },
+            instruction_mix,
+            mixer,
+        )
+        weight = float(meta.get("weight") or 1.0)
+        episode_jpegs: list[bytes] = []
+        episode_actions: list[np.ndarray] = []
+        for step, action, keep in zip(steps, actions, mask):
+            if not keep:
                 skipped_still += 1
-                previous = action
                 continue
             image = Image.fromarray(np.asarray(step["observation"]["image_0"])).convert("RGB")
             buffer = io.BytesIO()
             image.save(buffer, format="JPEG", quality=95)
+            jpeg = buffer.getvalue()
+            if as_episodes:
+                episode_jpegs.append(jpeg)
+                episode_actions.append(action)
+            else:
+                samples.append({
+                    "jpeg": jpeg,
+                    "instruction": chosen,
+                    "action": action,
+                    "weight": weight,
+                })
+        if as_episodes and episode_actions:
             samples.append({
-                "jpeg": buffer.getvalue(),
-                "instruction": instruction,
-                "action": action,
+                "instruction": chosen,
+                "weight": weight,
+                "jpegs": episode_jpegs,
+                "actions": episode_actions,
             })
-            previous = action
         if seen == len(episode_ids):
             break
         if kept_episodes % 20 == 0:
-            print(f"cached {kept_episodes} keyword {split} trajectories", flush=True)
+            print(f"cached {kept_episodes} {split} trajectories from {data_dir.name}", flush=True)
     if not samples:
-        raise RuntimeError(f"{split}: no training samples left after keyword and motion filters")
+        raise RuntimeError(f"{split}: no training samples left after filters in {data_dir}")
     return samples, {
         "episodes_in_split_list": seen,
-        "keyword_episodes": kept_episodes,
+        "kept_episodes": kept_episodes,
         "skipped_other_instructions": skipped_keyword,
         "skipped_still_steps": skipped_still,
-        "kept_steps": len(samples),
+        "kept_steps": sum(len(sample["actions"]) for sample in samples) if as_episodes else len(samples),
+        "kept_episodes_with_steps": len(samples) if as_episodes else kept_episodes,
         "keep_all_steps": keep_all_steps,
+        "gripper_pad": gripper_pad,
     }
+
+
+def parse_lora_targets(spec: str):
+    spec = spec.strip()
+    if spec == "all-linear":
+        return "all-linear"
+    return [item.strip() for item in spec.split(",") if item.strip()]
+
+
+def augment_image(image: Image.Image, rng: random.Random) -> Image.Image:
+    """OpenVLA image_aug: fixed-scale 0.9 crop plus brightness jitter."""
+    from PIL import ImageEnhance
+
+    width, height = image.size
+    crop_w = max(1, int(round(width * 0.9)))
+    crop_h = max(1, int(round(height * 0.9)))
+    left = rng.randint(0, max(0, width - crop_w))
+    top = rng.randint(0, max(0, height - crop_h))
+    cropped = image.crop((left, top, left + crop_w, top + crop_h)).resize((width, height), Image.BILINEAR)
+    return ImageEnhance.Brightness(cropped).enhance(1.0 + rng.uniform(-0.2, 0.2))
+
+
+def load_recipe_csv(
+    csv_path: Path,
+    split: str,
+    min_xyz: float,
+    min_rotation: float,
+    keep_all_steps: bool,
+    gripper_pad: int,
+    instruction_mix: float,
+    rng: random.Random,
+    as_episodes: bool = False,
+    require_keywords: bool = True,
+) -> tuple[list[dict], dict]:
+    grouped: dict[str, dict[int, dict]] = {}
+    with csv_path.open(encoding="utf-8-sig", newline="") as handle:
+        for row in csv.DictReader(handle):
+            grouped.setdefault(row["source"], {})[int(row["episode_index"])] = row
+    samples: list[dict] = []
+    filters: dict[str, dict] = {}
+    for source, meta in grouped.items():
+        data_dir = V5_SOURCE_DIRS.get(source)
+        if data_dir is None or not data_dir.exists():
+            print(f"skip source {source}: data dir missing", flush=True)
+            continue
+        part_samples, part_filter = load_split(
+            data_dir,
+            split,
+            set(meta),
+            min_xyz,
+            min_rotation,
+            keep_all_steps,
+            require_keywords,
+            gripper_pad,
+            meta,
+            instruction_mix,
+            rng,
+            as_episodes,
+        )
+        samples.extend(part_samples)
+        filters[source] = part_filter
+        print(f"loaded {len(part_samples)} items from {source}", flush=True)
+    if not samples:
+        raise RuntimeError(f"{csv_path}: no samples after v5 recipe filters")
+    return samples, filters
 
 
 def bridge_stats(model_dir: Path) -> dict:
@@ -188,8 +338,23 @@ class ActionTokenizer:
         return self.tokenizer.decode(token_ids)
 
 
-def build_example(sample: dict, processor, action_tokenizer: ActionTokenizer, stats: dict, device: str):
-    image = Image.open(io.BytesIO(sample["jpeg"])).convert("RGB")
+def build_example(
+    sample: dict,
+    processor,
+    action_tokenizer: ActionTokenizer,
+    stats: dict,
+    device: str,
+    *,
+    image_aug: bool = False,
+    aug_rng: random.Random | None = None,
+):
+    image = sample.get("image")
+    if image is None:
+        image = Image.open(io.BytesIO(sample["jpeg"])).convert("RGB")
+    else:
+        image = image.convert("RGB")
+    if image_aug:
+        image = augment_image(image, aug_rng or random.Random(0))
     normalized = normalize_action(sample["action"], stats)
     action_text = action_tokenizer.encode_action(normalized)
     prompt = f"In: What action should the robot take to {sample['instruction']}?\nOut: {action_text}</s>"
@@ -206,12 +371,30 @@ def build_example(sample: dict, processor, action_tokenizer: ActionTokenizer, st
     }
 
 
-def evaluate_loss(model, samples: list[dict], processor, action_tokenizer, stats: dict, device: str) -> float:
+def evaluate_loss(
+    model,
+    samples: list[dict],
+    processor,
+    action_tokenizer,
+    stats: dict,
+    device: str,
+    *,
+    image_aug: bool = False,
+    aug_rng: random.Random | None = None,
+) -> float:
     model.eval()
     losses = []
     with torch.inference_mode():
         for sample in samples:
-            batch = build_example(sample, processor, action_tokenizer, stats, device)
+            batch = build_example(
+                sample,
+                processor,
+                action_tokenizer,
+                stats,
+                device,
+                image_aug=image_aug,
+                aug_rng=aug_rng,
+            )
             with torch.autocast("cuda", dtype=torch.bfloat16):
                 output = model(
                     input_ids=batch["input_ids"],
@@ -255,45 +438,107 @@ def merge_adapter(base_dir: Path, adapter_dir: Path, output_dir: Path, device: s
 
 def main() -> None:
     args = parse_args()
-    args.output_dir.mkdir(parents=True, exist_ok=True)
-    args.log_path.parent.mkdir(parents=True, exist_ok=True)
     random.seed(args.seed)
     np.random.seed(args.seed)
     torch.manual_seed(args.seed)
 
+    if args.recipe in {"v5", "official"}:
+        args.train_csv = REPO_ROOT / "artifacts" / "openvla_bridge_split_v5" / "train.csv"
+        args.val_csv = REPO_ROOT / "artifacts" / "openvla_bridge_split_v5" / "val.csv"
+    if args.recipe == "v5":
+        if args.gripper_pad == 0:
+            args.gripper_pad = 2
+        if args.instruction_mix == 0.0:
+            args.instruction_mix = 0.5
+        args.output_dir = args.output_dir if args.output_dir != REPO_ROOT / "checkpoints" / "openvla_bridge_lora_v3" else REPO_ROOT / "checkpoints" / "openvla_bridge_lora_v5"
+        args.merged_dir = args.merged_dir if args.merged_dir != REPO_ROOT / "models" / "openvla-7b-bridge-lora-v3" else REPO_ROOT / "models" / "openvla-7b-bridge-lora-v5"
+        args.log_path = args.log_path if args.log_path != REPO_ROOT / "logs" / "openvla_bridge_lora_v3.jsonl" else REPO_ROOT / "logs" / "openvla_bridge_lora_v5.jsonl"
+    if args.recipe == "official":
+        args.instruction_mix = 0.0
+        args.gripper_pad = 0
+        if args.lora_rank == 8:
+            args.lora_rank = 32
+        if args.learning_rate == 1e-4:
+            args.learning_rate = 5e-4
+        if args.lora_alpha == 16 and args.lora_rank == 32:
+            pass
+        if args.lora_targets == "q_proj,v_proj":
+            args.lora_targets = "all-linear"
+        if not args.image_aug:
+            args.image_aug = True
+        if args.max_steps == 1200:
+            args.max_steps = 1200
+        args.output_dir = REPO_ROOT / "checkpoints" / "openvla_bridge_lora_v10_official"
+        args.merged_dir = REPO_ROOT / "models" / "openvla-7b-bridge-lora-v10"
+        args.log_path = REPO_ROOT / "logs" / "openvla_bridge_lora_v10_official.jsonl"
+
+    args.output_dir.mkdir(parents=True, exist_ok=True)
+    args.log_path.parent.mkdir(parents=True, exist_ok=True)
+
     print("loading Bridge trajectories", flush=True)
-    train_samples, train_filter = load_split(
-        args.data_dir,
-        "train",
-        read_episode_ids(args.train_csv),
-        args.min_xyz,
-        args.min_rotation,
-        args.keep_all_steps,
-    )
-    if args.extra_train_csv.exists() and args.extra_data_dir.exists():
-        extra_samples, extra_filter = load_split(
-            args.extra_data_dir,
+    rng = random.Random(args.seed)
+    if args.recipe in {"v5", "official"}:
+        require_keywords = args.recipe != "official"
+        train_samples, train_filter = load_recipe_csv(
+            args.train_csv,
             "train",
-            read_episode_ids(args.extra_train_csv),
             args.min_xyz,
             args.min_rotation,
             args.keep_all_steps,
+            args.gripper_pad,
+            args.instruction_mix,
+            rng,
+            require_keywords=require_keywords,
         )
-        train_samples.extend(extra_samples)
-        train_filter["extra"] = extra_filter
-        print(f"added extra keyword samples {len(extra_samples)}", flush=True)
-    val_samples, val_filter = load_split(
-        args.data_dir,
-        "val",
-        read_episode_ids(args.val_csv),
-        args.min_xyz,
-        args.min_rotation,
-        args.keep_all_steps,
-    )
+        val_samples, val_filter = load_recipe_csv(
+            args.val_csv,
+            "val",
+            args.min_xyz,
+            args.min_rotation,
+            args.keep_all_steps,
+            args.gripper_pad,
+            0.0,
+            rng,
+            require_keywords=require_keywords,
+        )
+    else:
+        train_samples, train_filter = load_split(
+            args.data_dir,
+            "train",
+            read_episode_ids(args.train_csv),
+            args.min_xyz,
+            args.min_rotation,
+            args.keep_all_steps,
+            True,
+            args.gripper_pad,
+        )
+        if args.extra_train_csv.exists() and args.extra_data_dir.exists():
+            extra_samples, extra_filter = load_split(
+                args.extra_data_dir,
+                "train",
+                read_episode_ids(args.extra_train_csv),
+                args.min_xyz,
+                args.min_rotation,
+                args.keep_all_steps,
+                True,
+                args.gripper_pad,
+            )
+            train_samples.extend(extra_samples)
+            train_filter["extra"] = extra_filter
+            print(f"added extra keyword samples {len(extra_samples)}", flush=True)
+        val_samples, val_filter = load_split(
+            args.data_dir,
+            "val",
+            read_episode_ids(args.val_csv),
+            args.min_xyz,
+            args.min_rotation,
+            args.keep_all_steps,
+            True,
+            args.gripper_pad,
+        )
     print(f"train samples {len(train_samples)} val samples {len(val_samples)}", flush=True)
     print(f"train filter {train_filter}", flush=True)
     print(f"val filter {val_filter}", flush=True)
-    rng = random.Random(args.seed)
     val_probe = rng.sample(val_samples, min(args.val_samples, len(val_samples)))
 
     stats = bridge_stats(args.model)
@@ -313,13 +558,14 @@ def main() -> None:
     for module_name in ("vision_backbone", "projector"):
         for parameter in getattr(model, module_name).parameters():
             parameter.requires_grad = False
+    lora_targets = parse_lora_targets(args.lora_targets)
     model = get_peft_model(
         model,
         LoraConfig(
             r=args.lora_rank,
-            lora_alpha=args.lora_alpha,
+            lora_alpha=min(args.lora_alpha, args.lora_rank),
             lora_dropout=0.0,
-            target_modules=LORA_TARGETS,
+            target_modules=lora_targets,
             bias="none",
             task_type="CAUSAL_LM",
             init_lora_weights="gaussian",
@@ -349,13 +595,17 @@ def main() -> None:
         "warmup_steps": args.warmup_steps,
         "lora_rank": args.lora_rank,
         "lora_alpha": args.lora_alpha,
-        "lora_targets": LORA_TARGETS,
+        "lora_targets": lora_targets if isinstance(lora_targets, list) else str(lora_targets),
+        "image_aug": args.image_aug,
         "precision": "base weights and forward bfloat16; trainable LoRA weights float32",
         "task_keywords": list(TASK_KEYWORDS),
         "min_xyz": args.min_xyz,
         "min_rotation": args.min_rotation,
         "keep_all_steps": args.keep_all_steps,
-        "motion_filter": "disabled; every timestep in a keyword trajectory is kept" if args.keep_all_steps else "translation norm >= min_xyz or rotation norm >= min_rotation or gripper change >= 0.5",
+        "recipe": args.recipe,
+        "gripper_pad": args.gripper_pad,
+        "instruction_mix": args.instruction_mix,
+        "motion_filter": "disabled; every timestep in a keyword trajectory is kept" if args.keep_all_steps else "translation/rotation/gripper change, plus still frames within gripper-pad of a gripper event",
         "train_filter": train_filter,
         "val_filter": val_filter,
         "early_stop_patience": args.early_stop_patience,
@@ -386,9 +636,21 @@ def main() -> None:
             if cursor >= len(order):
                 rng.shuffle(order)
                 cursor = 0
-            sample = train_samples[order[cursor]]
-            cursor += 1
-            batch = build_example(sample, processor, action_tokenizer, stats, args.device)
+            if args.recipe == "v5":
+                weights = [max(float(sample.get("weight") or 1.0), 1e-6) for sample in train_samples]
+                sample = train_samples[rng.choices(range(len(train_samples)), weights=weights, k=1)[0]]
+            else:
+                sample = train_samples[order[cursor]]
+                cursor += 1
+            batch = build_example(
+                sample,
+                processor,
+                action_tokenizer,
+                stats,
+                args.device,
+                image_aug=args.image_aug,
+                aug_rng=rng,
+            )
             with torch.autocast("cuda", dtype=torch.bfloat16):
                 output = model(
                     input_ids=batch["input_ids"],
@@ -412,7 +674,15 @@ def main() -> None:
             "elapsed_seconds": round(time.time() - started, 1),
         }
         if step % args.val_interval == 0 or step == args.max_steps:
-            val_loss = evaluate_loss(model, val_probe, processor, action_tokenizer, stats, args.device)
+            val_loss = evaluate_loss(
+                model,
+                val_probe,
+                processor,
+                action_tokenizer,
+                stats,
+                args.device,
+                image_aug=False,
+            )
             record["val_loss"] = val_loss
             record["mean_train_loss"] = running_loss / args.val_interval
             running_loss = 0.0

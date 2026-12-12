@@ -1,0 +1,432 @@
+﻿episode_index,instruction,steps,remote_name,shard_episode_index,match_level
+31,put the blue towel into the basket,22,bridge_dataset-train.tfrecord-00002-of-01024,31,near_t2
+63,pick up blue spoon and place on right side of towel,41,bridge_dataset-train.tfrecord-00010-of-01024,11,exact_t1
+144,put eggplant into pan,18,bridge_dataset-train.tfrecord-00011-of-01024,40,near_t2
+158,place the red spoon to the right of the yellow towel,46,bridge_dataset-train.tfrecord-00014-of-01024,2,near_t1
+175,take the apple out of the sink and put it in the yellow basket,48,bridge_dataset-train.tfrecord-00014-of-01024,19,near_t2
+194,pick up the spoon and put on the yellow towel,40,bridge_dataset-train.tfrecord-00014-of-01024,38,exact_t1
+233,put eggplant in pot or pan,23,bridge_dataset-train.tfrecord-00017-of-01024,25,near_t2
+291,pick up the blue spoon and place it on the orange towel,25,bridge_dataset-train.tfrecord-00021-of-01024,31,exact_t1
+362,put eggplant in pot or pan,23,bridge_dataset-train.tfrecord-00024-of-01024,50,near_t2
+407,put eggplant in pot or pan,23,bridge_dataset-train.tfrecord-00026-of-01024,43,near_t2
+428,put eggplant in pot or pan,17,bridge_dataset-train.tfrecord-00040-of-01024,12,near_t2
+516,put eggplant into pot or pan,20,bridge_dataset-train.tfrecord-00042-of-01024,48,near_t2
+534,put eggplant into pan,22,bridge_dataset-train.tfrecord-00034-of-01024,14,near_t2
+617,moved the blue spoon into the sliver basket,37,bridge_dataset-train.tfrecord-00043-of-01024,45,near_t2
+675,move the spoon onto the towel.,33,bridge_dataset-train.tfrecord-00036-of-01024,51,exact_t1
+679,put the blue cloth in the white basket,33,bridge_dataset-train.tfrecord-00062-of-01024,3,near_t2
+742,place the pot behind the towel and spoon,39,bridge_dataset-train.tfrecord-00056-of-01024,14,near_t1
+743,get the blue cloth inside the washing machine and put it in the basket,41,bridge_dataset-train.tfrecord-00056-of-01024,15,near_t2
+763,put the sauce in the silver basket,33,bridge_dataset-train.tfrecord-00056-of-01024,35,near_t2
+794,put eggplant in pot or pan,20,bridge_dataset-train.tfrecord-00052-of-01024,14,near_t2
+878,put the towel to the right of the spoon.,41,bridge_dataset-train.tfrecord-00063-of-01024,46,near_t1
+887,put eggplant in pot or pan,23,bridge_dataset-train.tfrecord-00058-of-01024,4,near_t2
+962,move red spoon to just below green towel,44,bridge_dataset-train.tfrecord-00076-of-01024,27,near_t1
+1018,put eggplant in pot or pan,23,bridge_dataset-train.tfrecord-00066-of-01024,31,near_t2
+1034,move eggplant to front left edge of counter in front can,48,bridge_dataset-train.tfrecord-00066-of-01024,47,near_t2
+1075,put eggplant in pot or pan,13,bridge_dataset-train.tfrecord-00077-of-01024,36,near_t2
+1086,moved green brocoli piece from inside the silver pot to the yellow basket,58,bridge_dataset-train.tfrecord-00077-of-01024,47,near_t2
+1125,move the blue towel in front of the pot and spoon,31,bridge_dataset-train.tfrecord-00083-of-01024,34,near_t1
+1178,put eggplant into pot or pan,22,bridge_dataset-train.tfrecord-00075-of-01024,35,near_t2
+1241,put eggplant into pot or pan,20,bridge_dataset-train.tfrecord-00073-of-01024,46,near_t2
+1259,put eggplant in pot or pan,17,bridge_dataset-train.tfrecord-00067-of-01024,12,near_t2
+1335,put the yellow cloth in the basket,43,bridge_dataset-train.tfrecord-00079-of-01024,36,near_t2
+1360,move the blue towel to the right near the red spoon.,22,bridge_dataset-train.tfrecord-00087-of-01024,9,near_t1
+1407,put eggplant in pot or pan,17,bridge_dataset-train.tfrecord-00090-of-01024,4,near_t2
+1486,move the spoon to the right of the blue towel.,38,bridge_dataset-train.tfrecord-00097-of-01024,31,near_t1
+1517,put eggplant into pot or pan,21,bridge_dataset-train.tfrecord-00092-of-01024,10,near_t2
+1584,put the eggplant in the metal pot.,38,bridge_dataset-train.tfrecord-00093-of-01024,25,near_t2
+1650,pick up the spoon and put on the yellow towel,37,bridge_dataset-train.tfrecord-00096-of-01024,39,exact_t1
+1697,put eggplant in pot or pan,18,bridge_dataset-train.tfrecord-00110-of-01024,34,near_t2
+1731,put eggplant into pan,22,bridge_dataset-train.tfrecord-00107-of-01024,16,near_t2
+1800,pick up the yellow towel and put near the spoon,38,bridge_dataset-train.tfrecord-00121-of-01024,33,near_t1
+1801,put eggplant in pot or pan,22,bridge_dataset-train.tfrecord-00121-of-01024,34,near_t2
+1869,move the spoon and drop onto orange towel,47,bridge_dataset-train.tfrecord-00126-of-01024,50,exact_t1
+1916,put eggplant in pot or pan,21,bridge_dataset-train.tfrecord-00133-of-01024,45,near_t2
+1936,picked the blue cloth from the basket and put it in te washing machine,36,bridge_dataset-train.tfrecord-00137-of-01024,13,near_t2
+1976,move the red basket and put it in the silver pot,50,bridge_dataset-train.tfrecord-00135-of-01024,2,near_t2
+2061,put eggplant into pan,20,bridge_dataset-train.tfrecord-00141-of-01024,35,near_t2
+2126,put the blue cloth in the basket,41,bridge_dataset-train.tfrecord-00139-of-01024,48,near_t2
+2166,put eggplant into pot or pan,18,bridge_dataset-train.tfrecord-00142-of-01024,36,near_t2
+2215,move the yellow spoon to the right of the towel,35,bridge_dataset-train.tfrecord-00146-of-01024,33,near_t1
+2267,place the yellow towel to the left of the measuring spoon.,42,bridge_dataset-train.tfrecord-00150-of-01024,33,near_t1
+2275,put the sushi in the silver basket,45,bridge_dataset-train.tfrecord-00150-of-01024,41,near_t2
+2299,put eggplant in pot or pan,18,bridge_dataset-train.tfrecord-00147-of-01024,13,near_t2
+2302,put eggplant in pot or pan,17,bridge_dataset-train.tfrecord-00147-of-01024,16,near_t2
+2303,take the green cloth from the washing machine and put it in the basket.,29,bridge_dataset-train.tfrecord-00147-of-01024,17,near_t2
+2381,move the spoon in front of the blue towel,39,bridge_dataset-train.tfrecord-00144-of-01024,43,near_t1
+2424,put the spoon on top of the orange towel,28,bridge_dataset-train.tfrecord-00153-of-01024,34,exact_t1
+2491,put eggplant in pot or pan,23,bridge_dataset-train.tfrecord-00165-of-01024,49,near_t2
+2514,move the blue towel in front of the yellow spoon.,18,bridge_dataset-train.tfrecord-00160-of-01024,20,near_t1
+2549,place the spoon on top of the towel,26,bridge_dataset-train.tfrecord-00164-of-01024,3,exact_t1
+2555,put eggplant in pot or pan,13,bridge_dataset-train.tfrecord-00164-of-01024,9,near_t2
+2624,put the purple cloth in the white basket,37,bridge_dataset-train.tfrecord-00174-of-01024,26,near_t2
+2651,put eggplant on plate and largepotato in pot or pan in sink,78,bridge_dataset-train.tfrecord-00171-of-01024,1,near_t2
+2674,put eggplant in pot or pan,14,bridge_dataset-train.tfrecord-00171-of-01024,24,near_t2
+2752,put eggplant in pot or pan,23,bridge_dataset-train.tfrecord-00176-of-01024,50,near_t2
+2800,"move spoon to front of cans, handle pointed away from blue towel.",34,bridge_dataset-train.tfrecord-00175-of-01024,46,near_t1
+2841,pick up orange cloth and place it inside basket,32,bridge_dataset-train.tfrecord-00177-of-01024,35,near_t2
+2862,moved the blue spoon in the middle of the table next to the eggplant,41,bridge_dataset-train.tfrecord-00188-of-01024,4,near_t2
+2897,move blue spoon onto towel,47,bridge_dataset-train.tfrecord-00188-of-01024,39,exact_t1
+2906,put eggplant in pot or pan,22,bridge_dataset-train.tfrecord-00188-of-01024,48,near_t2
+2917,put the yellow cloth in the white basket,40,bridge_dataset-train.tfrecord-00203-of-01024,7,near_t2
+2982,take the green object and put it inside the silver basket,32,bridge_dataset-train.tfrecord-00193-of-01024,20,near_t2
+3064,grab the yellow spoon and put it on top of the orange towel,45,bridge_dataset-train.tfrecord-00190-of-01024,50,exact_t1
+3115,move the blue cloth in the left side of the basket,26,bridge_dataset-train.tfrecord-00202-of-01024,49,near_t2
+3122,put eggplant into pan,23,bridge_dataset-train.tfrecord-00210-of-01024,4,near_t2
+3135,take the eggplant and put it inside the drawer,48,bridge_dataset-train.tfrecord-00210-of-01024,17,near_t2
+3185,puts blue cloth into a white basket,40,bridge_dataset-train.tfrecord-00207-of-01024,16,near_t2
+3249,put eggplant in pot or pan,17,bridge_dataset-train.tfrecord-00212-of-01024,28,near_t2
+3258,take the orange object out of the brown basket and move it in the lower center of the table,48,bridge_dataset-train.tfrecord-00212-of-01024,37,near_t2
+3307,take the blue cloth from the basket and put in the machine,36,bridge_dataset-train.tfrecord-00221-of-01024,34,near_t2
+3342,put eggplant into pan,20,bridge_dataset-train.tfrecord-00208-of-01024,17,near_t2
+3358,put the blue spoon on the top of the blue towel,41,bridge_dataset-train.tfrecord-00208-of-01024,33,exact_t1
+3362,place the green towel in the white basket,37,bridge_dataset-train.tfrecord-00208-of-01024,37,near_t2
+3375,put eggplant into pot or pan,23,bridge_dataset-train.tfrecord-00208-of-01024,50,near_t2
+3398,put eggplant into pan,21,bridge_dataset-train.tfrecord-00213-of-01024,21,near_t2
+3436,put the towel next to the spoon.,38,bridge_dataset-train.tfrecord-00219-of-01024,7,near_t1
+3496,put eggplant in pot or pan,23,bridge_dataset-train.tfrecord-00222-of-01024,15,near_t2
+3541,put eggplant into pan,21,bridge_dataset-train.tfrecord-00224-of-01024,8,near_t2
+3545,put eggplant into pan,20,bridge_dataset-train.tfrecord-00224-of-01024,12,near_t2
+3635,put eggplant in pot or pan,19,bridge_dataset-train.tfrecord-00223-of-01024,50,near_t2
+3660,take the orange cloth from the white basket and put it inside the washing machine,36,bridge_dataset-train.tfrecord-00230-of-01024,23,near_t2
+3728,put eggplant in pot or pan,23,bridge_dataset-train.tfrecord-00226-of-01024,39,near_t2
+3767,place the red spoon on top of the purple towel,31,bridge_dataset-train.tfrecord-00234-of-01024,26,exact_t1
+3829,put eggplant in pot or pan,23,bridge_dataset-train.tfrecord-00240-of-01024,36,near_t2
+3867,pick up the spoon and put on the green towel,33,bridge_dataset-train.tfrecord-00245-of-01024,22,exact_t1
+3938,move the basket to the left side in front of the washing machine,33,bridge_dataset-train.tfrecord-00247-of-01024,41,near_t2
+3957,take the blue cloth and put it in the white basket,39,bridge_dataset-train.tfrecord-00250-of-01024,8,near_t2
+3995,put the orange cloth inside the white plastic basket,46,bridge_dataset-train.tfrecord-00250-of-01024,46,near_t2
+3998,put eggplant in pot or pan,17,bridge_dataset-train.tfrecord-00250-of-01024,49,near_t2
+4031,place the spoon on the blue towel,34,bridge_dataset-train.tfrecord-00248-of-01024,30,exact_t1
+4053,put eggplant on plate and largepotato in pot or pan in sink,78,bridge_dataset-train.tfrecord-00260-of-01024,0,near_t2
+4138,put eggplant into pot or pan,23,bridge_dataset-train.tfrecord-00253-of-01024,33,near_t2
+4186,move the orange towel to the left of the blue spoon,42,bridge_dataset-train.tfrecord-00261-of-01024,29,near_t1
+4248,put the eggplant in the pot and move the blue fork to the left side of the stove,48,bridge_dataset-train.tfrecord-00259-of-01024,39,near_t2
+4260,put eggplant into pan,18,bridge_dataset-train.tfrecord-00259-of-01024,51,near_t2
+4301,put eggplant in pot or pan,23,bridge_dataset-train.tfrecord-00269-of-01024,40,near_t2
+4326,put the yellow cloth in the basket,32,bridge_dataset-train.tfrecord-00263-of-01024,13,near_t2
+4404,put eggplant into pan,21,bridge_dataset-train.tfrecord-00267-of-01024,39,near_t2
+4432,put eggplant into pan,19,bridge_dataset-train.tfrecord-00266-of-01024,15,near_t2
+4497,place the red spoon in front of the fish on the towel,34,bridge_dataset-train.tfrecord-00274-of-01024,28,exact_t1
+4512,put eggplant into pan,20,bridge_dataset-train.tfrecord-00274-of-01024,43,near_t2
+4528,move the spoon to the bottom part of the table between the can and the towel,36,bridge_dataset-train.tfrecord-00278-of-01024,7,near_t1
+4621,move the blue spoon to the left of the pot and towel,38,bridge_dataset-train.tfrecord-00276-of-01024,48,near_t1
+4644,put eggplant into pot or pan,21,bridge_dataset-train.tfrecord-00279-of-01024,19,near_t2
+4675,move the spoon on top of towel,28,bridge_dataset-train.tfrecord-00279-of-01024,50,exact_t1
+4704,take the blue cloth out from the machine and put it in the white basket,40,bridge_dataset-train.tfrecord-00283-of-01024,27,near_t2
+4734,put eggplant in pot or pan,18,bridge_dataset-train.tfrecord-00293-of-01024,6,near_t2
+4754,put eggplant into pot or pan,21,bridge_dataset-train.tfrecord-00293-of-01024,26,near_t2
+4792,put the green cloth in the white basket,48,bridge_dataset-train.tfrecord-00300-of-01024,12,near_t2
+4823,move spoon to just above towel,42,bridge_dataset-train.tfrecord-00300-of-01024,43,near_t1
+4875,"""take the apple out of the sink and put it in the yellow basket""",44,bridge_dataset-train.tfrecord-00294-of-01024,43,near_t2
+4902,put the eggplant inside the drawer,36,bridge_dataset-train.tfrecord-00313-of-01024,18,near_t2
+4972,put eggplant into pan,23,bridge_dataset-train.tfrecord-00311-of-01024,36,near_t2
+4991,put the orange towel in the white basket,45,bridge_dataset-train.tfrecord-00319-of-01024,3,near_t2
+5019,put eggplant into pot or pan,23,bridge_dataset-train.tfrecord-00319-of-01024,31,near_t2
+5063,put eggplant into pot or pan,21,bridge_dataset-train.tfrecord-00320-of-01024,24,near_t2
+5102,pic the object from sink and drop him in to yellow basket,46,bridge_dataset-train.tfrecord-00324-of-01024,11,near_t2
+5153,put the yellow cloth in the white basket,37,bridge_dataset-train.tfrecord-00332-of-01024,10,near_t2
+5246,"""take the apple out of the sink and put it in the yellow basket""",25,bridge_dataset-train.tfrecord-00326-of-01024,51,near_t2
+5265,put the blue cloth in the white basket,43,bridge_dataset-train.tfrecord-00328-of-01024,18,near_t2
+5313,place the spoon on the purple towel.,41,bridge_dataset-train.tfrecord-00336-of-01024,14,exact_t1
+5364,put eggplant in pot or pan,23,bridge_dataset-train.tfrecord-00340-of-01024,13,near_t2
+5414,put eggplant into pan,22,bridge_dataset-train.tfrecord-00338-of-01024,11,near_t2
+5485,move the blue towel to the right of the spoon,24,bridge_dataset-train.tfrecord-00335-of-01024,31,near_t1
+5506,put eggplant in pot or pan,19,bridge_dataset-train.tfrecord-00337-of-01024,0,near_t2
+5580,put eggplant into pan,21,bridge_dataset-train.tfrecord-00348-of-01024,22,near_t2
+5606,put the spoon to the right of the blue towel.,38,bridge_dataset-train.tfrecord-00348-of-01024,48,near_t1
+5659,put eggplant into pan,17,bridge_dataset-train.tfrecord-00351-of-01024,49,near_t2
+5678,set the spoon to the left of the towel,48,bridge_dataset-train.tfrecord-00361-of-01024,16,near_t1
+5714,put eggplant into pot or pan,20,bridge_dataset-train.tfrecord-00355-of-01024,0,near_t2
+5765,pick up the violet towel and put near the spoon,20,bridge_dataset-train.tfrecord-00355-of-01024,51,near_t1
+5787,put eggplant into pot or pan,23,bridge_dataset-train.tfrecord-00356-of-01024,21,near_t2
+5838,put eggplant in pot or pan,23,bridge_dataset-train.tfrecord-00354-of-01024,21,near_t2
+5913,put the yellow object inside the silver basket,27,bridge_dataset-train.tfrecord-00353-of-01024,44,near_t2
+5931,put eggplant in pot or pan,23,bridge_dataset-train.tfrecord-00369-of-01024,10,near_t2
+5970,put the eggplant in the drawer,38,bridge_dataset-train.tfrecord-00369-of-01024,49,near_t2
+6014,place the spoon on the blue towel.,31,bridge_dataset-train.tfrecord-00372-of-01024,41,exact_t1
+6067,put the towel close to the spoon.,25,bridge_dataset-train.tfrecord-00373-of-01024,42,near_t1
+6085,move the towel behind the spoon,26,bridge_dataset-train.tfrecord-00386-of-01024,8,near_t1
+6163,move the spoon to the right of the blue towel,38,bridge_dataset-train.tfrecord-00391-of-01024,34,near_t1
+6229,take the orange cloth and put inside the basket,34,bridge_dataset-train.tfrecord-00388-of-01024,48,near_t2
+6284,take the green cloth out of the plastic basket and put it in the washing machine.,31,bridge_dataset-train.tfrecord-00392-of-01024,51,near_t2
+6325,put eggplant in pot or pan,23,bridge_dataset-train.tfrecord-00404-of-01024,40,near_t2
+6340,slide the blue towel to the left center of the table in front of the spoon.,34,bridge_dataset-train.tfrecord-00398-of-01024,3,near_t1
+6417,take the eggplant out of the silver pot and put it in the upper left corner of the table,54,bridge_dataset-train.tfrecord-00399-of-01024,28,near_t2
+6447,put eggplant in pot or pan,23,bridge_dataset-train.tfrecord-00405-of-01024,6,near_t2
+6453,put the blue towel into the basket,33,bridge_dataset-train.tfrecord-00405-of-01024,12,near_t2
+6473,take the blue cloth in the white basket and wipe the washing machine,47,bridge_dataset-train.tfrecord-00405-of-01024,32,near_t2
+6542,move yellow cloth inside the basket,36,bridge_dataset-train.tfrecord-00418-of-01024,49,near_t2
+6551,move the spoon to the right of the purple towel,36,bridge_dataset-train.tfrecord-00415-of-01024,6,near_t1
+6598,put the silver pot in the yellow basket,52,bridge_dataset-train.tfrecord-00421-of-01024,1,near_t2
+6683,move the pot to the left adjacent to towel and spoon,37,bridge_dataset-train.tfrecord-00423-of-01024,34,near_t1
+6731,move towel to lower part of table between bowl and spoon,38,bridge_dataset-train.tfrecord-00424-of-01024,30,near_t1
+6791,pick up the orange towel and put near the spoon,48,bridge_dataset-train.tfrecord-00431-of-01024,38,near_t1
+6795,put eggplant into pot or pan,21,bridge_dataset-train.tfrecord-00431-of-01024,42,near_t2
+6810,put the silver pot in the yellow basket,56,bridge_dataset-train.tfrecord-00425-of-01024,5,near_t2
+6862,place the spoon on the towel.,24,bridge_dataset-train.tfrecord-00435-of-01024,5,exact_t1
+6890,take the yellow cloth out of the washing machine and put it in the white basket,43,bridge_dataset-train.tfrecord-00435-of-01024,33,near_t2
+6956,move the spoon between the bowl and the towel,27,bridge_dataset-train.tfrecord-00434-of-01024,47,near_t1
+6963,put eggplant into pot or pan,22,bridge_dataset-train.tfrecord-00437-of-01024,2,near_t2
+7046,move blue spoon to just below towel,35,bridge_dataset-train.tfrecord-00443-of-01024,33,near_t1
+7094,move the purple towel to the right of the red handled spoon.,34,bridge_dataset-train.tfrecord-00438-of-01024,29,near_t1
+7103,put eggplant in pot or pan,22,bridge_dataset-train.tfrecord-00438-of-01024,38,near_t2
+7129,take the orange cloth out of the basket and put it in the washing machine,35,bridge_dataset-train.tfrecord-00448-of-01024,12,near_t2
+7213,put eggplant into pot or pan,23,bridge_dataset-train.tfrecord-00444-of-01024,45,near_t2
+7224,move the silver basket in the left bottom corner of the counter,58,bridge_dataset-train.tfrecord-00450-of-01024,4,near_t2
+7296,put eggplant into pan,18,bridge_dataset-train.tfrecord-00453-of-01024,24,near_t2
+7342,put eggplant in pot or pan,16,bridge_dataset-train.tfrecord-00455-of-01024,18,near_t2
+7378,put the blue and white spatula into the yellow basket,44,bridge_dataset-train.tfrecord-00456-of-01024,2,near_t2
+7479,move blue spoon to above yellow towel,48,bridge_dataset-train.tfrecord-00461-of-01024,51,near_t1
+7508,remove the blue cloth from the basket and put it in the washer,38,bridge_dataset-train.tfrecord-00463-of-01024,28,near_t2
+7550,place the yellow towel in the white basket,31,bridge_dataset-train.tfrecord-00467-of-01024,18,near_t2
+7593,place the blue spoon between the pot and green towel,40,bridge_dataset-train.tfrecord-00465-of-01024,9,near_t1
+7653,takes the blue cloth and puts it inside the basket.,42,bridge_dataset-train.tfrecord-00468-of-01024,17,near_t2
+7654,put eggplant in pot or pan,14,bridge_dataset-train.tfrecord-00468-of-01024,18,near_t2
+7721,pick up the spoon and keep on white towel,40,bridge_dataset-train.tfrecord-00475-of-01024,33,exact_t1
+7775,place the purple towel to the left of the red spoon,29,bridge_dataset-train.tfrecord-00478-of-01024,35,near_t1
+7796,pick up spoon and place it on top of the towel.,32,bridge_dataset-train.tfrecord-00482-of-01024,4,exact_t1
+7870,move the spoon from the orange towel and place it on the table,33,bridge_dataset-train.tfrecord-00486-of-01024,26,exact_t1
+7927,put eggplant into pot or pan,22,bridge_dataset-train.tfrecord-00490-of-01024,31,near_t2
+7971,put eggplant into pot or pan,21,bridge_dataset-train.tfrecord-00491-of-01024,23,near_t2
+7987,move the blue spoon to the back corner of the orange towel,48,bridge_dataset-train.tfrecord-00491-of-01024,39,near_t1
+8000,put eggplant into pot or pan,21,bridge_dataset-train.tfrecord-00493-of-01024,0,near_t2
+8014,put the spoon on the towel.,28,bridge_dataset-train.tfrecord-00493-of-01024,14,exact_t1
+8067,put eggplant into pot or pan,20,bridge_dataset-train.tfrecord-00503-of-01024,15,near_t2
+8087,put eggplant in pot or pan,16,bridge_dataset-train.tfrecord-00503-of-01024,35,near_t2
+8138,put eggplant in pot or pan,23,bridge_dataset-train.tfrecord-00506-of-01024,34,near_t2
+8161,put eggplant in pot or pan,22,bridge_dataset-train.tfrecord-00500-of-01024,5,near_t2
+8235,moved the blue spoon in the silver basket,42,bridge_dataset-train.tfrecord-00499-of-01024,27,near_t2
+8245,place the blue spoon on top of the purple towel,36,bridge_dataset-train.tfrecord-00499-of-01024,37,exact_t1
+8263,take the purple cloth out of the washing machine and put it in the white basket,36,bridge_dataset-train.tfrecord-00505-of-01024,3,near_t2
+8335,move the eggplant and put it in the bowl.,48,bridge_dataset-train.tfrecord-00507-of-01024,23,near_t2
+8391,put eggplant into pan,23,bridge_dataset-train.tfrecord-00510-of-01024,27,near_t2
+8396,move towel in between bowl and blue spoon,25,bridge_dataset-train.tfrecord-00510-of-01024,32,near_t1
+8430,pick up the spoon and keep near to the white towel,30,bridge_dataset-train.tfrecord-00521-of-01024,14,near_t1
+8481,put eggplant into pot or pan,23,bridge_dataset-train.tfrecord-00522-of-01024,14,near_t2
+8517,move the spoon to the right of the towel.,48,bridge_dataset-train.tfrecord-00522-of-01024,50,near_t1
+8544,put eggplant into pan,23,bridge_dataset-train.tfrecord-00523-of-01024,25,near_t2
+8572,put eggplant in pot or pan,23,bridge_dataset-train.tfrecord-00532-of-01024,1,near_t2
+8591,pick up the white towel and put near the spoon,29,bridge_dataset-train.tfrecord-00532-of-01024,20,near_t1
+8598,put eggplant in pot or pan,19,bridge_dataset-train.tfrecord-00532-of-01024,27,near_t2
+8635,put eggplant in pot or pan,20,bridge_dataset-train.tfrecord-00540-of-01024,12,near_t2
+8672,pick up the green towel and put near the spoon,38,bridge_dataset-train.tfrecord-00540-of-01024,49,near_t1
+8681,put the blue spoon on the top of the green towel,20,bridge_dataset-train.tfrecord-00541-of-01024,6,exact_t1
+8734,put the blue cloth inside the white basket.,35,bridge_dataset-train.tfrecord-00538-of-01024,7,near_t2
+8818,put eggplant into pan,19,bridge_dataset-train.tfrecord-00543-of-01024,39,near_t2
+8866,put eggplant into pan,22,bridge_dataset-train.tfrecord-00549-of-01024,35,near_t2
+8868,put the eggplant in the middle of the spoon and fork,49,bridge_dataset-train.tfrecord-00549-of-01024,37,near_t2
+8871,put eggplant into pan,23,bridge_dataset-train.tfrecord-00549-of-01024,40,near_t2
+8895,move the yellow cloth inside the white basket and put it on the table.,36,bridge_dataset-train.tfrecord-00545-of-01024,12,near_t2
+8961,move the spoon and rest it to the left of the towel,40,bridge_dataset-train.tfrecord-00552-of-01024,26,near_t1
+9014,put eggplant into pan,20,bridge_dataset-train.tfrecord-00558-of-01024,27,near_t2
+9040,put eggplant in pot or pan,15,bridge_dataset-train.tfrecord-00557-of-01024,1,near_t2
+9050,remove the wooden spoon fried and put into the basket,43,bridge_dataset-train.tfrecord-00557-of-01024,11,near_t2
+9100,put spoon onto orange towel,29,bridge_dataset-train.tfrecord-00560-of-01024,10,exact_t1
+9143,put eggplant into pan,18,bridge_dataset-train.tfrecord-00556-of-01024,1,near_t2
+9171,put eggplant in pot or pan,22,bridge_dataset-train.tfrecord-00556-of-01024,29,near_t2
+9185,move the yellow spoon in front of the blue towel,45,bridge_dataset-train.tfrecord-00556-of-01024,43,near_t1
+9243,put eggplant into pan,22,bridge_dataset-train.tfrecord-00559-of-01024,49,near_t2
+9288,put the eggplant in the silver pot,32,bridge_dataset-train.tfrecord-00561-of-01024,42,near_t2
+9290,pick up blue spoon in place of a yellow towel,46,bridge_dataset-train.tfrecord-00561-of-01024,44,near_t1
+9341,take the green cloth and put it in the white basket,48,bridge_dataset-train.tfrecord-00572-of-01024,43,near_t2
+9396,grab the yellow cloth and put it in the basket on the left side,30,bridge_dataset-train.tfrecord-00577-of-01024,46,near_t2
+9411,move the spoon and place it just below the towel.,35,bridge_dataset-train.tfrecord-00576-of-01024,9,near_t1
+9490,take the plastic spatula and put it in the yellow basket,43,bridge_dataset-train.tfrecord-00586-of-01024,36,near_t2
+9544,put eggplant in pot or pan,17,bridge_dataset-train.tfrecord-00581-of-01024,38,near_t2
+9587,put the spoon on top of the purple towel.,31,bridge_dataset-train.tfrecord-00588-of-01024,29,exact_t1
+9636,pick the purple cloth out of the washing machine and put it in the white basket,31,bridge_dataset-train.tfrecord-00587-of-01024,26,near_t2
+9689,put the chopper inside the basket,47,bridge_dataset-train.tfrecord-00585-of-01024,27,near_t2
+9698,pick up the spoon and put near the violet towel,48,bridge_dataset-train.tfrecord-00585-of-01024,36,near_t1
+9699,take the blue cloth from the white basket and put it inside the machine.,41,bridge_dataset-train.tfrecord-00585-of-01024,37,near_t2
+9709,pick the green cloth and put it inside the white basket,38,bridge_dataset-train.tfrecord-00585-of-01024,47,near_t2
+9716,take the red spoon and place it on the black towel,45,bridge_dataset-train.tfrecord-00598-of-01024,2,exact_t1
+9769,put eggplant into pan,23,bridge_dataset-train.tfrecord-00596-of-01024,3,near_t2
+9856,put eggplant in pot or pan,15,bridge_dataset-train.tfrecord-00592-of-01024,38,near_t2
+9909,takes a red object from the silver basket and places it on the burner in the left,58,bridge_dataset-train.tfrecord-00593-of-01024,39,near_t2
+9913,move the spoon to the right of the towel and the mushroom,24,bridge_dataset-train.tfrecord-00593-of-01024,43,near_t1
+9954,take the cloth out the machine and put it in the basket,37,bridge_dataset-train.tfrecord-00601-of-01024,32,near_t2
+9977,place the purple eggplant in the orange container.,45,bridge_dataset-train.tfrecord-00607-of-01024,3,near_t2
+10031,put the eggplant inside the silver pot,46,bridge_dataset-train.tfrecord-00602-of-01024,5,near_t2
+10114,put the spoon on the dish towel,39,bridge_dataset-train.tfrecord-00604-of-01024,36,exact_t1
+10130,push the towel to the left of the blue spoon,22,bridge_dataset-train.tfrecord-00618-of-01024,0,near_t1
+10154,pick the yellow cloth from machine and place in the basket,33,bridge_dataset-train.tfrecord-00618-of-01024,24,near_t2
+10219,take an orange cloth from the basket and put it in the washing machine,40,bridge_dataset-train.tfrecord-00622-of-01024,37,near_t2
+10244,put the eggplant in the drawer,48,bridge_dataset-train.tfrecord-00616-of-01024,10,near_t2
+10249,pick up the eggplant and put it in the silver bowl.,39,bridge_dataset-train.tfrecord-00616-of-01024,15,near_t2
+10328,move the knife into the silver basket,58,bridge_dataset-train.tfrecord-00620-of-01024,42,near_t2
+10367,place the red spoon to the right of the towel,48,bridge_dataset-train.tfrecord-00625-of-01024,29,near_t1
+10400,put eggplant in pot or pan,22,bridge_dataset-train.tfrecord-00623-of-01024,10,near_t2
+10440,place the blue spoon on top of the orange towel,46,bridge_dataset-train.tfrecord-00623-of-01024,50,exact_t1
+10456,place the blue spoon to the left of the green towel,44,bridge_dataset-train.tfrecord-00624-of-01024,14,near_t1
+10523,moved the sushi from the pot to the basket in sink,54,bridge_dataset-train.tfrecord-00635-of-01024,29,near_t2
+10560,"""take the apple out of the sink and put it in the yellow basket""",34,bridge_dataset-train.tfrecord-00634-of-01024,14,near_t2
+10613,put eggplant in pot or pan,23,bridge_dataset-train.tfrecord-00633-of-01024,15,near_t2
+10660,put eggplant into pan,21,bridge_dataset-train.tfrecord-00638-of-01024,10,near_t2
+10708,take out the green cloth inside the washer and put it in the white basket,36,bridge_dataset-train.tfrecord-00643-of-01024,6,near_t2
+10789,move the spoon directly below the blue towel,44,bridge_dataset-train.tfrecord-00641-of-01024,35,near_t1
+10831,move red spoon to right of yellow towel,48,bridge_dataset-train.tfrecord-00646-of-01024,25,near_t1
+10906,put the orange towel in the white basket,48,bridge_dataset-train.tfrecord-00640-of-01024,48,near_t2
+10933,place the pot in front of the spoon on the green towel,42,bridge_dataset-train.tfrecord-00649-of-01024,23,exact_t1
+11002,move the objet in the basket,52,bridge_dataset-train.tfrecord-00648-of-01024,41,near_t2
+11045,place the spoon on top of the towel.,27,bridge_dataset-train.tfrecord-00652-of-01024,32,exact_t1
+11065,put the green cloth in the basket,30,bridge_dataset-train.tfrecord-00661-of-01024,0,near_t2
+11076,put the silver pot in the yellow basket,43,bridge_dataset-train.tfrecord-00661-of-01024,11,near_t2
+11087,put eggplant in pot or pan,21,bridge_dataset-train.tfrecord-00661-of-01024,22,near_t2
+11134,put eggplant in pot or pan,18,bridge_dataset-train.tfrecord-00657-of-01024,17,near_t2
+11216,put the laddle in the basket,58,bridge_dataset-train.tfrecord-00665-of-01024,47,near_t2
+11223,move the green towel between the microwave and spoon,28,bridge_dataset-train.tfrecord-00660-of-01024,2,near_t1
+11278,move blue spoon to the left of the orange towel.,48,bridge_dataset-train.tfrecord-00663-of-01024,5,near_t1
+11353,put the blue grape in a silver basket,34,bridge_dataset-train.tfrecord-00673-of-01024,28,near_t2
+11423,place the red spoon on top of the orange towel,44,bridge_dataset-train.tfrecord-00672-of-01024,46,exact_t1
+11457,take the blue spoon and put it above the purple towel,27,bridge_dataset-train.tfrecord-00674-of-01024,28,near_t1
+11481,put eggplant in pot or pan,16,bridge_dataset-train.tfrecord-00677-of-01024,0,near_t2
+11568,puts the orange cloth into the white basket,26,bridge_dataset-train.tfrecord-00685-of-01024,35,near_t2
+11610,put eggplant in pot or pan,21,bridge_dataset-train.tfrecord-00678-of-01024,26,near_t2
+11647,put red bottle in the basket,49,bridge_dataset-train.tfrecord-00686-of-01024,11,near_t2
+11698,take the eggplant and put it in the middle of the table,48,bridge_dataset-train.tfrecord-00681-of-01024,10,near_t2
+11775,put eggplant into pan,16,bridge_dataset-train.tfrecord-00687-of-01024,35,near_t2
+11835,place the green towel behind the blue spoon,32,bridge_dataset-train.tfrecord-00688-of-01024,43,near_t1
+11894,move the white basket in the left side of the table,32,bridge_dataset-train.tfrecord-00695-of-01024,50,near_t2
+11932,put eggplant on plate and spoon in pot or pan on stove,78,bridge_dataset-train.tfrecord-00699-of-01024,36,near_t2
+11953,put the yellow cloth in the white basket,30,bridge_dataset-train.tfrecord-00709-of-01024,5,near_t2
+11962,put eggplant in pot or pan,18,bridge_dataset-train.tfrecord-00709-of-01024,14,near_t2
+12051,put eggplant into pan,20,bridge_dataset-train.tfrecord-00700-of-01024,51,near_t2
+12064,take green cloth out of the basket and hold it in front of the dryer,48,bridge_dataset-train.tfrecord-00708-of-01024,12,near_t2
+12150,put the red spoon to the top of purple towel,31,bridge_dataset-train.tfrecord-00717-of-01024,46,near_t1
+12165,put eggplant into pan,23,bridge_dataset-train.tfrecord-00714-of-01024,9,near_t2
+12234,put eggplant in pot or pan,19,bridge_dataset-train.tfrecord-00728-of-01024,26,near_t2
+12236,move the blue towel in front of the spoon,24,bridge_dataset-train.tfrecord-00728-of-01024,28,near_t1
+12273,put eggplant into pot or pan,23,bridge_dataset-train.tfrecord-00733-of-01024,13,near_t2
+12345,put eggplant in pot or pan,18,bridge_dataset-train.tfrecord-00735-of-01024,33,near_t2
+12386,put eggplant in pot or pan,17,bridge_dataset-train.tfrecord-00743-of-01024,22,near_t2
+12421,put eggplant into pot or pan,23,bridge_dataset-train.tfrecord-00746-of-01024,5,near_t2
+12511,put eggplant into pan,21,bridge_dataset-train.tfrecord-00740-of-01024,43,near_t2
+12517,put the yellow cloth in the white basket,36,bridge_dataset-train.tfrecord-00740-of-01024,49,near_t2
+12536,put eggplant into pan,21,bridge_dataset-train.tfrecord-00753-of-01024,17,near_t2
+12606,took the blue spoon and put it on the orange towel,34,bridge_dataset-train.tfrecord-00759-of-01024,35,exact_t1
+12626,put eggplant in pot or pan,19,bridge_dataset-train.tfrecord-00758-of-01024,3,near_t2
+12684,put basket in front of the dryer,43,bridge_dataset-train.tfrecord-00752-of-01024,10,near_t2
+12696,put eggplant in pot or pan,23,bridge_dataset-train.tfrecord-00752-of-01024,22,near_t2
+12714,pick up the spoon and put near the violet towel,46,bridge_dataset-train.tfrecord-00752-of-01024,40,near_t1
+12741,moved the wooden spatula from the top of the yellow basket and put it inside,40,bridge_dataset-train.tfrecord-00755-of-01024,15,near_t2
+12759,put eggplant into pot or pan,22,bridge_dataset-train.tfrecord-00755-of-01024,33,near_t2
+12816,put the brown basket in the silver pot at the bottom right burner,51,bridge_dataset-train.tfrecord-00765-of-01024,38,near_t2
+12879,put the blue towel inside the white basket,48,bridge_dataset-train.tfrecord-00763-of-01024,49,near_t2
+12888,place the eggplant in the saucepan,32,bridge_dataset-train.tfrecord-00761-of-01024,6,near_t2
+12937,put eggplant in pot or pan,23,bridge_dataset-train.tfrecord-00766-of-01024,3,near_t2
+12964,take the blue cloth from the basket and put it in the washing machine,32,bridge_dataset-train.tfrecord-00766-of-01024,30,near_t2
+13037,move the basket in the left of table,36,bridge_dataset-train.tfrecord-00772-of-01024,51,near_t2
+13078,put the silver pot in the yellow basket,49,bridge_dataset-train.tfrecord-00775-of-01024,40,near_t2
+13095,put the purple cloth in the basket,32,bridge_dataset-train.tfrecord-00776-of-01024,5,near_t2
+13168,put eggplant in pot or pan,16,bridge_dataset-train.tfrecord-00782-of-01024,26,near_t2
+13244,put eggplant into pot or pan,20,bridge_dataset-train.tfrecord-00777-of-01024,50,near_t2
+13246,move the laundry basket in front of the washing machine,41,bridge_dataset-train.tfrecord-00789-of-01024,1,near_t2
+13341,put the green towel in the white basket,36,bridge_dataset-train.tfrecord-00785-of-01024,44,near_t2
+13354,move the green doily into the basket,33,bridge_dataset-train.tfrecord-00793-of-01024,5,near_t2
+13434,put eggplant into pan,16,bridge_dataset-train.tfrecord-00791-of-01024,33,near_t2
+13469,move the yellow spoon to the left of the blue towel,26,bridge_dataset-train.tfrecord-00798-of-01024,16,near_t1
+13508,move the yellow cloth in the white basket,28,bridge_dataset-train.tfrecord-00802-of-01024,3,near_t2
+13602,move the orange cloth from the white basket into the washer,48,bridge_dataset-train.tfrecord-00797-of-01024,45,near_t2
+13626,move the spoon and put it above the towel.,33,bridge_dataset-train.tfrecord-00801-of-01024,17,near_t1
+13641,pick up the spoon andput on the towel,42,bridge_dataset-train.tfrecord-00801-of-01024,32,exact_t1
+13643,pick the towel to the right of the spoon,29,bridge_dataset-train.tfrecord-00801-of-01024,34,near_t1
+13686,put eggplant in pot or pan,23,bridge_dataset-train.tfrecord-00807-of-01024,25,near_t2
+13715,put eggplant into pot or pan,23,bridge_dataset-train.tfrecord-00814-of-01024,2,near_t2
+13805,put eggplant in pot or pan,15,bridge_dataset-train.tfrecord-00809-of-01024,40,near_t2
+13815,put the purple cloth in the white basket,37,bridge_dataset-train.tfrecord-00809-of-01024,50,near_t2
+13860,move the can in front of the eggplant,31,bridge_dataset-train.tfrecord-00813-of-01024,43,near_t2
+13864,place the bowl between the blue spoon and green towel,33,bridge_dataset-train.tfrecord-00813-of-01024,47,near_t1
+13919,put eggplant in pot or pan,16,bridge_dataset-train.tfrecord-00818-of-01024,51,near_t2
+13936,put eggplant in pot or pan,23,bridge_dataset-train.tfrecord-00827-of-01024,16,near_t2
+14013,move the spoon to the right of the towel.,26,bridge_dataset-train.tfrecord-00830-of-01024,41,near_t1
+14033,put yellow cloth in basket,34,bridge_dataset-train.tfrecord-00834-of-01024,9,near_t2
+14056,pick up the spoon andput on the towel,46,bridge_dataset-train.tfrecord-00834-of-01024,32,exact_t1
+14095,move the pot in between the spoon and towel,36,bridge_dataset-train.tfrecord-00832-of-01024,19,near_t1
+14151,move the yellow spoon and place it on the orange towel,40,bridge_dataset-train.tfrecord-00829-of-01024,23,exact_t1
+14180,put eggplant in pot or pan,23,bridge_dataset-train.tfrecord-00850-of-01024,0,near_t2
+14265,take the green cloth out of the dryer and into the white basket,27,bridge_dataset-train.tfrecord-00847-of-01024,34,near_t2
+14272,take the blue cloth out of the white basket and put it in the washer,42,bridge_dataset-train.tfrecord-00847-of-01024,41,near_t2
+14308,put eggplant into pot or pan,23,bridge_dataset-train.tfrecord-00835-of-01024,25,near_t2
+14316,put eggplant in pot or pan,20,bridge_dataset-train.tfrecord-00835-of-01024,33,near_t2
+14385,put eggplant into pot or pan,23,bridge_dataset-train.tfrecord-00849-of-01024,50,near_t2
+14392,take the green cloth out and put it inside the basket,36,bridge_dataset-train.tfrecord-00853-of-01024,5,near_t2
+14433,put eggplant into pan,18,bridge_dataset-train.tfrecord-00853-of-01024,46,near_t2
+14469,put the green cloth in the white basket,39,bridge_dataset-train.tfrecord-00867-of-01024,30,near_t2
+14518,put the spoon on the towel,44,bridge_dataset-train.tfrecord-00860-of-01024,27,exact_t1
+14560,move the blue towel to the left of the yellow spoon,29,bridge_dataset-train.tfrecord-00868-of-01024,17,near_t1
+14607,put the eggplant in the middle of the spoon and carve,40,bridge_dataset-train.tfrecord-00877-of-01024,13,near_t2
+14672,put the orange cloth into the basket,36,bridge_dataset-train.tfrecord-00878-of-01024,26,near_t2
+14707,put the blue cloth in the basket,41,bridge_dataset-train.tfrecord-00885-of-01024,9,near_t2
+14764,move the towel between pot and spoon at the bottom,34,bridge_dataset-train.tfrecord-00873-of-01024,14,near_t1
+14767,move knife into basin take the eggplant and put it between the two right burners,38,bridge_dataset-train.tfrecord-00873-of-01024,17,near_t2
+14794,put eggplant in pot or pan,18,bridge_dataset-train.tfrecord-00873-of-01024,44,near_t2
+14845,slide the blue towel until it is at the bottom center of the table next to the spoon.,31,bridge_dataset-train.tfrecord-00882-of-01024,43,near_t1
+14870,put eggplant into pot or pan,17,bridge_dataset-train.tfrecord-00884-of-01024,16,near_t2
+14934,pick up the spoon and put on the blue towel,36,bridge_dataset-train.tfrecord-00888-of-01024,28,exact_t1
+14982,put eggplant in pot or pan,23,bridge_dataset-train.tfrecord-00895-of-01024,24,near_t2
+15033,moves the eggplant to the button in between the burners,23,bridge_dataset-train.tfrecord-00899-of-01024,23,near_t2
+15091,put eggplant into pot or pan,23,bridge_dataset-train.tfrecord-00901-of-01024,29,near_t2
+15131,put eggplant into pan,22,bridge_dataset-train.tfrecord-00893-of-01024,17,near_t2
+15176,"pick up the item on top of the yellow towel and move it towards the bottom right of the table, below the spoon.",36,bridge_dataset-train.tfrecord-00898-of-01024,10,exact_t1
+15229,move the spoon in front of the blue towel,29,bridge_dataset-train.tfrecord-00904-of-01024,11,near_t1
+15236,put eggplant into pot or pan,23,bridge_dataset-train.tfrecord-00904-of-01024,18,near_t2
+15271,move the spoon to the left of the towel,40,bridge_dataset-train.tfrecord-00907-of-01024,1,near_t1
+15343,place the spoon on the orange towel,34,bridge_dataset-train.tfrecord-00908-of-01024,21,exact_t1
+15350,take the yellow cloth out of the washing machine and put it inside the basket,40,bridge_dataset-train.tfrecord-00908-of-01024,28,near_t2
+15352,put eggplant into pot or pan,19,bridge_dataset-train.tfrecord-00908-of-01024,30,near_t2
+15389,place towel to the left of the red spoon,37,bridge_dataset-train.tfrecord-00911-of-01024,15,near_t1
+15418,put the blue spoon on top of the green towel,26,bridge_dataset-train.tfrecord-00911-of-01024,44,exact_t1
+15421,pick up the towel and put it behind the spoon,36,bridge_dataset-train.tfrecord-00911-of-01024,47,near_t1
+15437,put the yellow cloth in the basket,48,bridge_dataset-train.tfrecord-00909-of-01024,11,near_t2
+15510,pick up spoon and move it on top of the blue towel.,32,bridge_dataset-train.tfrecord-00925-of-01024,32,exact_t1
+15531,put the eggplant in the drawer,41,bridge_dataset-train.tfrecord-00921-of-01024,1,near_t2
+15558,put eggplant into pan,22,bridge_dataset-train.tfrecord-00921-of-01024,28,near_t2
+15616,move the yellow spoon behind the blue towel,25,bridge_dataset-train.tfrecord-00917-of-01024,34,near_t1
+15620,slide towel down and place it in between the spoon and the mushroom.,23,bridge_dataset-train.tfrecord-00917-of-01024,38,near_t1
+15672,put eggplant into pan,23,bridge_dataset-train.tfrecord-00913-of-01024,38,near_t2
+15686,put eggplant into pot or pan,20,bridge_dataset-train.tfrecord-00929-of-01024,0,near_t2
+15721,take the orange cloth out of the washing machine and put it inside the white basket,31,bridge_dataset-train.tfrecord-00929-of-01024,35,near_t2
+15739,put eggplant into pot or pan,23,bridge_dataset-train.tfrecord-00927-of-01024,1,near_t2
+15770,move towel above spoon,29,bridge_dataset-train.tfrecord-00927-of-01024,32,near_t1
+15809,put eggplant into pot or pan,23,bridge_dataset-train.tfrecord-00942-of-01024,19,near_t2
+15851,put eggplant in pot or pan,23,bridge_dataset-train.tfrecord-00940-of-01024,9,near_t2
+15932,put the red fork into the basket,49,bridge_dataset-train.tfrecord-00944-of-01024,38,near_t2
+15948,take the purple cloth out of the washing machine and put it in the white basket,40,bridge_dataset-train.tfrecord-00946-of-01024,2,near_t2
+15984,put eggplant in pot or pan,23,bridge_dataset-train.tfrecord-00946-of-01024,38,near_t2
+16017,place the blue spoon on top of the blue towel,38,bridge_dataset-train.tfrecord-00948-of-01024,19,exact_t1
+16035,put the knife from sink in the basket which is left side of the sink,58,bridge_dataset-train.tfrecord-00948-of-01024,37,near_t2
+16085,place the red spoon on the orange towel.,47,bridge_dataset-train.tfrecord-00953-of-01024,35,exact_t1
+16123,place the yellow towel behind the blue spoon,41,bridge_dataset-train.tfrecord-00951-of-01024,21,near_t1
+16182,moved the glass jar into the yellow basket,42,bridge_dataset-train.tfrecord-00962-of-01024,28,near_t2
+16188,move the blue cloth into the white basket,38,bridge_dataset-train.tfrecord-00962-of-01024,34,near_t2
+16255,move the silver with blue handle spoon to the top of the purple towel,25,bridge_dataset-train.tfrecord-00960-of-01024,49,near_t1
+16306,put eggplant into pot or pan,16,bridge_dataset-train.tfrecord-00952-of-01024,49,near_t2
+16316,put the green cloth inside the white basket,37,bridge_dataset-train.tfrecord-00963-of-01024,7,near_t2
+16399,put eggplant in pot or pan,16,bridge_dataset-train.tfrecord-00975-of-01024,38,near_t2
+16452,put the green cloth in the basket,39,bridge_dataset-train.tfrecord-00965-of-01024,39,near_t2
+16483,place the spoon on top of the towel.,32,bridge_dataset-train.tfrecord-00967-of-01024,18,exact_t1
+16527,place the red spoon on the orange towel,25,bridge_dataset-train.tfrecord-00972-of-01024,10,exact_t1
+16542,pick and move blue object into brown basket on lower right burner of a cooker,51,bridge_dataset-train.tfrecord-00972-of-01024,25,near_t2
+16619,put eggplant into pan,18,bridge_dataset-train.tfrecord-00977-of-01024,50,near_t2
+16643,move the blue thing at the center of the table near the purple spoon and the towel,35,bridge_dataset-train.tfrecord-00984-of-01024,22,near_t1
+16704,put eggplant in pot or pan,14,bridge_dataset-train.tfrecord-00989-of-01024,31,near_t2
+16754,put eggplant in pot or pan,17,bridge_dataset-train.tfrecord-00983-of-01024,29,near_t2
+16775,put eggplant in pot or pan,17,bridge_dataset-train.tfrecord-00983-of-01024,50,near_t2
+16787,put eggplant in pot or pan,23,bridge_dataset-train.tfrecord-00990-of-01024,10,near_t2
+16846,put eggplant in pot or pan,18,bridge_dataset-train.tfrecord-00982-of-01024,17,near_t2
+16920,put the eggplant inside the orange bowl,43,bridge_dataset-train.tfrecord-00992-of-01024,39,near_t2
+16938,take the object from the stremer and put into the grey basket.,58,bridge_dataset-train.tfrecord-00991-of-01024,5,near_t2
+16953,put the green towel in the white basket,38,bridge_dataset-train.tfrecord-00991-of-01024,20,near_t2
+17017,take the eggplant and put it in the red cup at the left,41,bridge_dataset-train.tfrecord-00993-of-01024,32,near_t2
+17086,put eggplant into pot or pan,22,bridge_dataset-train.tfrecord-01000-of-01024,49,near_t2
+17102,put eggplant in pot or pan,15,bridge_dataset-train.tfrecord-01005-of-01024,13,near_t2
+17108,place the red spoon behind the blue towel,43,bridge_dataset-train.tfrecord-01005-of-01024,19,near_t1
+17175,put eggplant into pan,19,bridge_dataset-train.tfrecord-01001-of-01024,34,near_t2
+17194,put eggplant in pot or pan,23,bridge_dataset-train.tfrecord-00999-of-01024,1,near_t2
+17210,put eggplant into pan,21,bridge_dataset-train.tfrecord-00999-of-01024,17,near_t2
+17251,put eggplant in pot or pan,17,bridge_dataset-train.tfrecord-01007-of-01024,6,near_t2
+17297,place the purple towel in-between the spoon and the handled bowl.,40,bridge_dataset-train.tfrecord-01023-of-01024,0,near_t1
+17400,put a green cloth into the white basket,27,bridge_dataset-train.tfrecord-01012-of-01024,51,near_t2
+17416,move the orange towel to the left of the blue spoon,34,bridge_dataset-train.tfrecord-01016-of-01024,15,near_t1

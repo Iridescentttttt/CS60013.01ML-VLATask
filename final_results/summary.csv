@@ -1,0 +1,10 @@
+model,done,spoon,eggplant,total,spoon_ok_layouts,eggplant_ok_layouts,dir
+base,True,2/10,1/10,3/20,18 22,0,final_results/base
+v1,True,0/10,0/10,0/20,,,final_results/v1
+v3,True,1/10,2/10,3/20,20,0 12,final_results/v3
+v4,True,0/10,0/10,0/20,,,final_results/v4
+v5,True,0/10,0/10,0/20,,,final_results/v5
+v6,True,4/10,1/10,5/20,16 18 20 22,18,final_results/v6
+v15_acc,True,0/10,0/10,0/20,,,final_results/v15_acc
+v18_trainacc,True,1/10,1/10,2/20,18,8,final_results/v18_trainacc
+v20_trainacc,True,7/10,4/10,11/20,6 12 14 16 18 20 22,0 10 18 22,final_results/v20_trainacc

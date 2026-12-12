@@ -1,0 +1,129 @@
+﻿source,split,episode_index,category,match_level,weight,instruction,canonical_instruction,steps
+course_subset,val,1,in_container,skill_container,1.0,put the corn in the silver pot,put the corn in the silver pot,34
+course_subset,val,7,in_container,skill_container,1.0,put pepper in pot or pan,put pepper in pot or pan,22
+course_subset,val,9,on_surface,skill_surface,1.0,put out the yellow figure on the cloth,put out the yellow figure on the cloth,41
+course_subset,val,10,in_container,skill_container,1.0,put pepper in pot or pan,put pepper in pot or pan,19
+course_subset,val,14,in_container,skill_container,1.0,put sweet potato in pot which is in sink,put sweet potato in pot which is in sink,14
+course_subset,val,20,in_container,skill_container,1.0,put knife in pot cardboard fence,put knife in pot cardboard fence,37
+course_subset,val,41,in_container,skill_container,1.0,put cup from anywhere into sink,put cup from anywhere into sink,23
+course_subset,val,45,in_container,skill_container,1.0,put cucumber in cup,put cucumber in cup,35
+course_subset,val,50,on_surface,skill_surface,1.0,unfold the cloth from left to right on table,unfold the cloth from left to right on table,37
+course_subset,val,56,on_surface,skill_surface,1.0,take the monkey from the top of the drawer and put it on the table,take the monkey from the top of the drawer and put it on the table,24
+course_subset,val,70,in_container,skill_container,1.0,put the sushi into the sliver pot,put the sushi into the sliver pot,33
+course_subset,val,72,in_container,skill_container,1.0,put pear in bowl,put pear in bowl,19
+course_subset,val,87,in_container,skill_container,1.0,pick up bowl and put in small4fbox,pick up bowl and put in small4fbox,23
+course_subset,val,110,on_surface,skill_surface,1.0,put the red object on the top of the yellow cloth,put the red object on the top of the yellow cloth,48
+course_subset,val,111,in_container,skill_container,1.0,put pepper in pot or pan,put pepper in pot or pan,13
+course_subset,val,112,in_container,near_t2,2.0,put eggplant into pan,put eggplant into pan,23
+course_subset,val,125,in_container,skill_container,1.0,place the white donut in the pot,place the white donut in the pot,32
+course_subset,val,136,on_surface,skill_surface,1.0,put apple on plate and stuffedlion in pot or pan on stove,put apple on plate and stuffedlion in pot or pan on stove,71
+course_subset,val,141,in_container,skill_container,1.0,put corn in pan which is on stove,put corn in pan which is on stove,22
+course_subset,val,142,in_container,near_t2,2.0,put eggplant in pot or pan,put eggplant in pot or pan,19
+course_subset,val,152,in_container,skill_container,1.0,put pan on stove and put stuffedduck in pan,put pan on stove and put stuffedduck in pan,68
+course_subset,val,159,in_container,skill_container,1.0,put pickle in pot or pan an put pot or pan on stove,put pickle in pot or pan an put pot or pan on stove,75
+course_subset,val,161,on_surface,skill_surface,1.0,put bowl on plate cardboard fence,put bowl on plate cardboard fence,25
+course_subset,val,171,in_container,skill_container,1.0,put corn in pan which is on stove,put corn in pan which is on stove,21
+course_subset,val,174,on_surface,skill_surface,1.0,"place spoon on orange cloth, positioned up and down.","place spoon on orange cloth, positioned up and down.",29
+course_subset,val,175,in_container,skill_container,1.0,put stuffedduck in pan,put stuffedduck in pan,41
+course_subset,val,176,on_surface,skill_surface,1.0,put potato on plate,put potato on plate,25
+course_subset,val,193,in_container,skill_container,1.0,flip pot upright in sink,flip pot upright in sink,21
+course_subset,val,195,in_container,skill_container,1.0,put sweet potato in pot which is in sink,put sweet potato in pot which is in sink,21
+course_subset,val,196,in_container,skill_container,1.0,picked up the black and white object and put it in the silver pot,picked up the black and white object and put it in the silver pot,20
+course_subset,val,209,in_container,skill_container,1.0,put redcube in pan and put pan on stove,put redcube in pan and put pan on stove,57
+course_subset,val,210,in_container,skill_container,1.0,put cup from anywhere into sink,put cup from anywhere into sink,23
+course_subset,val,211,in_container,skill_container,1.0,put carrot in pot or pan,put carrot in pot or pan,23
+course_subset,val,213,on_surface,skill_surface,1.0,put potato on plate,put potato on plate,24
+course_subset,val,219,in_container,skill_container,1.0,put pear in bowl,put pear in bowl,33
+course_subset,val,220,in_container,skill_container,1.0,pour almonds in pot,pour almonds in pot,38
+course_subset,val,223,in_container,skill_container,1.0,pour almonds in pot,pour almonds in pot,38
+course_subset,val,225,on_surface,skill_surface,1.0,move the yellow cloth on the table from bottom left to bottom right,move the yellow cloth on the table from bottom left to bottom right,30
+course_subset,val,237,in_container,skill_container,1.0,put the egg inside the pot.,put the egg inside the pot.,39
+course_subset,val,238,on_surface,skill_surface,1.0,put the orange figure on the top edge of the cloth,put the orange figure on the top edge of the cloth,38
+course_subset,val,252,on_surface,skill_surface,1.0,move the green cloth on the upper side of right,move the green cloth on the upper side of right,25
+course_subset,val,253,on_surface,skill_surface,1.0,put carrot on plate,put carrot on plate,28
+course_subset,val,257,on_surface,exact_t1,4.0,put the spoon on the dish towel,put the spoon on the towel,48
+course_subset,val,260,in_container,near_t2,2.0,put eggplant into pot.,put eggplant into pot.,26
+course_subset,val,262,on_surface,skill_surface,1.0,pick up the pot and move on top of the towel,pick up the pot and move on top of the towel,35
+course_subset,val,268,in_container,skill_container,1.0,flip pot upright which is in sink,flip pot upright which is in sink,18
+course_subset,val,269,in_container,near_t2,2.0,the red handkerchief is put in the plastic basket,the red handkerchief is put in the plastic basket,42
+course_subset,val,274,on_surface,skill_surface,1.0,move the chicken leg in the silver pot that place on the top of the orange towel,move the chicken leg in the silver pot that place on the top of the orange towel,47
+course_subset,val,276,in_container,skill_container,1.0,pour almonds in pot,pour almonds in pot,38
+course_subset,val,286,on_surface,skill_surface,1.0,placed the orange clothe on top of the stove,placed the orange clothe on top of the stove,33
+course_subset,val,287,on_surface,skill_surface,1.0,put the pot on the blue cloth.,put the pot on the blue cloth.,31
+course_subset,val,288,in_container,skill_container,1.0,place the red object inside the silver pot,place the red object inside the silver pot,58
+course_subset,val,291,on_surface,skill_surface,1.0,put the mushroom on top of the blue cloth.,put the mushroom on top of the blue cloth.,35
+course_subset,val,296,on_surface,skill_surface,1.0,place vessel on the blue cloth,place vessel on the blue cloth,41
+course_subset,val,310,in_container,skill_container,1.0,put cup from anywhere into sink,put cup from anywhere into sink,16
+course_subset,val,314,in_container,skill_container,1.0,put strawberry in pot,put strawberry in pot,20
+course_subset,val,320,in_container,skill_container,1.0,put the napkin in between the spoon and the bowl but slightly above them.,put the napkin in between the spoon and the bowl but slightly above them.,27
+course_subset,val,324,in_container,skill_container,1.0,put carrot in pot cardboard fence,put carrot in pot cardboard fence,31
+course_subset,val,333,on_surface,skill_surface,1.0,pick up the silver pot and place it on the blue towel.,pick up the silver pot and place it on the blue towel.,36
+course_subset,val,339,on_surface,skill_surface,1.0,put bowl on plate,put bowl on plate,29
+course_subset,val,341,in_container,skill_container,1.0,taken the polastic bowl put in the green towel,taken the polastic bowl put in the green towel,32
+course_subset,val,351,in_container,skill_container,1.0,place the mushroom into the pot,place the mushroom into the pot,39
+course_subset,val,353,on_surface,skill_surface,1.0,put carrot on plate,put carrot on plate,23
+course_subset,val,355,on_surface,skill_surface,1.0,put the green figure on the top edge of the cloth,put the green figure on the top edge of the cloth,40
+course_subset,val,356,on_surface,skill_surface,1.0,move the silver pot to bottom left side on the table,move the silver pot to bottom left side on the table,27
+course_subset,val,363,on_surface,skill_surface,1.0,put pear on plate and blueberry in pot or pan in sink,put pear on plate and blueberry in pot or pan in sink,78
+course_subset,val,364,in_container,skill_container,1.0,put pepper in pan,put pepper in pan,24
+course_subset,val,375,on_surface,skill_surface,1.0,put bread on plate and pear in pot or pan on stove,put bread on plate and pear in pot or pan on stove,64
+course_subset,val,377,in_container,skill_container,1.0,put pot in sink,put pot in sink,18
+course_subset,val,381,on_surface,skill_surface,1.0,put eggplant on plate,put eggplant on plate,23
+course_subset,val,383,on_surface,skill_surface,1.0,place the capsicum on the left edge of the table.,place the capsicum on the left edge of the table.,48
+course_subset,val,387,on_surface,skill_surface,1.0,place the pickle on top of the yellow towel,place the pickle on top of the yellow towel,30
+course_subset,val,388,in_container,skill_container,1.0,put pot or pan on stove and put cauliflower in pot or pan,put pot or pan on stove and put cauliflower in pot or pan,78
+course_subset,val,389,in_container,skill_container,1.0,put pot or pan on stove and put strawberry in pot or pan,put pot or pan on stove and put strawberry in pot or pan,78
+course_subset,val,390,in_container,skill_container,1.0,put pot or pan on stove and put egg in pot or pan,put pot or pan on stove and put egg in pot or pan,59
+course_subset,val,391,on_surface,skill_surface,1.0,put corn on plate,put corn on plate,28
+course_subset,val,393,on_surface,skill_surface,1.0,moved the corn on top of the green cloth,moved the corn on top of the green cloth,25
+course_subset,val,397,in_container,skill_container,1.0,put sweet potato in pot which is in sink,put sweet potato in pot which is in sink,21
+course_subset,val,405,on_surface,skill_surface,1.0,drop the mushroom on the blue towel.,drop the mushroom on the blue towel.,22
+course_subset,val,408,in_container,skill_container,1.0,put broccoli in pot or pan,put broccoli in pot or pan,25
+course_subset,val,421,on_surface,skill_surface,1.0,place the spoon on the left corner of the table.,place the spoon on the left corner of the table.,41
+course_subset,val,425,in_container,skill_container,1.0,put pan from sink into drying rack,put pan from sink into drying rack,23
+course_subset,val,428,in_container,skill_container,1.0,put pan in sink,put pan in sink,22
+course_subset,val,430,on_surface,skill_surface,1.0,put the yellow banana on the table from the top of the drawer,put the yellow banana on the table from the top of the drawer,35
+course_subset,val,431,in_container,skill_container,1.0,pour almonds in pot,pour almonds in pot,38
+course_subset,val,436,in_container,skill_container,1.0,put sushi in pot or pan,put sushi in pot or pan,23
+course_subset,val,442,in_container,skill_container,1.0,put cup into pot or pan,put cup into pot or pan,15
+course_subset,val,455,in_container,skill_container,1.0,put the sushi in between the pot and the lid,put the sushi in between the pot and the lid,26
+course_subset,val,461,in_container,skill_container,1.0,put cup from anywhere into sink,put cup from anywhere into sink,23
+course_subset,val,462,on_surface,skill_surface,1.0,move the utensil and place it on the center of the table.,move the utensil and place it on the center of the table.,48
+course_subset,val,465,in_container,skill_container,1.0,flip pot upright in sink,flip pot upright in sink,20
+course_subset,val,490,in_container,skill_container,1.0,put green squash in pot or pan,put green squash in pot or pan,23
+course_subset,val,498,on_surface,skill_surface,1.0,put the cone on the center of the table,put the cone on the center of the table,48
+course_subset,val,499,on_surface,skill_surface,1.0,take the rubber chicken and put it on the left side of the table,take the rubber chicken and put it on the left side of the table,28
+course_subset,val,506,in_container,skill_container,1.0,put strawberry in pot,put strawberry in pot,23
+course_subset,val,524,in_container,skill_container,1.0,put corn in pan which is on stove,put corn in pan which is on stove,21
+course_subset,val,528,in_container,skill_container,1.0,put pear in bowl,put pear in bowl,33
+course_subset,val,531,on_surface,skill_surface,1.0,put the silver pot on top of the purple cloth,put the silver pot on top of the purple cloth,35
+course_subset,val,542,in_container,skill_container,1.0,pour almonds in pot,pour almonds in pot,38
+course_subset,val,543,on_surface,skill_surface,1.0,place the metal pot on the purple cloth.,place the metal pot on the purple cloth.,41
+course_subset,val,544,on_surface,skill_surface,1.0,put eggplant on plate,put eggplant on plate,23
+course_subset,val,550,on_surface,skill_surface,1.0,put the silver bowl on top of the purple cloth,put the silver bowl on top of the purple cloth,30
+course_subset,val,554,in_container,skill_container,1.0,put can in pot,put can in pot,28
+course_subset,val,557,on_surface,skill_surface,1.0,place the red object on the edge of the cloth,place the red object on the edge of the cloth,27
+course_subset,val,559,in_container,skill_container,1.0,put pot or pan on stove and put blueberry in pot or pan,put pot or pan on stove and put blueberry in pot or pan,71
+course_subset,val,563,on_surface,skill_surface,1.0,put the bowl on the front left edge of the table,put the bowl on the front left edge of the table,36
+course_subset,val,564,in_container,skill_container,1.0,put spoon in pot,put spoon in pot,23
+course_subset,val,565,on_surface,skill_surface,1.0,pick up the red spoon and place it on the blue cloth,pick up the red spoon and place it on the blue cloth,34
+course_subset,val,566,on_surface,skill_surface,1.0,move the spatula and place it on the green cloth.,move the spatula and place it on the green cloth.,48
+course_subset,val,569,on_surface,skill_surface,1.0,take the bear out of the pot onto the middle of the table,take the bear out of the pot onto the middle of the table,56
+course_subset,val,570,on_surface,skill_surface,1.0,put mushroom on plate and fry in pot or pan in sink,put mushroom on plate and fry in pot or pan in sink,78
+course_subset,val,575,in_container,skill_container,1.0,"put mushroom in pot laying down, angled up and down.","put mushroom in pot laying down, angled up and down.",26
+course_subset,val,580,on_surface,skill_surface,1.0,pick orange toy from blue cloth and keep it on the vessel,pick orange toy from blue cloth and keep it on the vessel,27
+course_subset,val,581,on_surface,skill_surface,1.0,take the orange brush and put it on the top left corner of the table,take the orange brush and put it on the top left corner of the table,23
+course_subset,val,582,on_surface,skill_surface,1.0,pick the green cloth and place it on corner of the table,pick the green cloth and place it on corner of the table,37
+course_subset,val,583,in_container,skill_container,1.0,put pepper in pan,put pepper in pan,22
+course_subset,val,585,on_surface,skill_surface,1.0,put the red object on the bottom left of the table,put the red object on the bottom left of the table,29
+course_subset,val,593,on_surface,skill_surface,1.0,placing the green towel on the right side of the table,placing the green towel on the right side of the table,30
+course_subset,val,595,in_container,skill_container,1.0,put corn in pan which is on stove,put corn in pan which is on stove,21
+course_subset,val,598,in_container,skill_container,1.0,put pot or pan in sink,put pot or pan in sink,22
+course_subset,val,600,in_container,skill_container,1.0,flip pot upright in sink,flip pot upright in sink,19
+course_subset,val,602,in_container,skill_container,1.0,put the fork in the pot,put the fork in the pot,48
+course_subset,val,610,in_container,skill_container,1.0,put pot or pan in sink,put pot or pan in sink,23
+course_subset,val,615,in_container,skill_container,1.0,put potato in pot cardboard fence,put potato in pot cardboard fence,32
+course_subset,val,625,on_surface,skill_surface,1.0,move the pot and place it on top of the towel.,move the pot and place it on top of the towel.,30
+course_subset,val,626,in_container,skill_container,1.0,put the panda in the pot,put the panda in the pot,46
+course_subset,val,638,in_container,skill_container,1.0,put sushi in pot or pan,put sushi in pot or pan,23
+course_subset,val,640,in_container,skill_container,1.0,put potato in pot cardboard fence,put potato in pot cardboard fence,27

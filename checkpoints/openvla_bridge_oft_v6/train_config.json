@@ -1,0 +1,79 @@
+{
+  "base_model": "/home/lizhenkai/CS60013.01ML-VLATask/openvla/models/openvla-7b",
+  "recipe": "v5",
+  "method": "oft_lite_l1_chunk",
+  "train_trajectories": 1204,
+  "train_episodes_loaded": 1313,
+  "train_windows": 40455,
+  "val_trajectories": 128,
+  "val_episodes_loaded": 128,
+  "val_windows": 3881,
+  "max_steps": 1200,
+  "grad_accumulation_steps": 8,
+  "effective_batch_size": 8,
+  "learning_rate": 0.0001,
+  "head_lr": 0.0001,
+  "warmup_steps": 50,
+  "lora_rank": 8,
+  "lora_alpha": 16,
+  "lora_targets": [
+    "q_proj",
+    "v_proj"
+  ],
+  "chunk_size": 8,
+  "precision": "base weights and forward bfloat16; trainable LoRA and action head float32",
+  "gripper_pad": 2,
+  "instruction_mix": 0.5,
+  "train_filter": {
+    "course_subset": {
+      "episodes_in_split_list": 548,
+      "kept_episodes": 548,
+      "skipped_other_instructions": 0,
+      "skipped_still_steps": 1896,
+      "kept_steps": 16743,
+      "kept_episodes_with_steps": 548,
+      "keep_all_steps": false,
+      "gripper_pad": 2
+    },
+    "keyword_extra": {
+      "episodes_in_split_list": 765,
+      "kept_episodes": 765,
+      "skipped_other_instructions": 0,
+      "skipped_still_steps": 2603,
+      "kept_steps": 23712,
+      "kept_episodes_with_steps": 765,
+      "keep_all_steps": false,
+      "gripper_pad": 2
+    }
+  },
+  "val_filter": {
+    "course_subset": {
+      "episodes_in_split_list": 128,
+      "kept_episodes": 128,
+      "skipped_other_instructions": 0,
+      "skipped_still_steps": 386,
+      "kept_steps": 3881,
+      "kept_episodes_with_steps": 128,
+      "keep_all_steps": false,
+      "gripper_pad": 2
+    }
+  },
+  "early_stop_patience": 4,
+  "early_stop_delta": 0.005,
+  "normalization": "base checkpoint bridge_orig q01/q99, gripper unmasked",
+  "final_rule": "lowest validation L1 on normalized action chunks; SimplerEnv is not used",
+  "parameters": {
+    "total": 7545431488,
+    "trainable": 4194304,
+    "trainable_ratio": 0.0005558733130995199
+  },
+  "action_head_parameters": 17018936,
+  "oft": {
+    "hidden_size": 4096,
+    "chunk_size": 8,
+    "action_dim": 7,
+    "unnorm_key": "bridge_orig",
+    "inference": "receding_horizon_first_action"
+  },
+  "seed": 42
+}

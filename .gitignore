@@ -15,3 +15,11 @@ data/
 
 # v1 LoRA weight exceeds GitHub's 100MB file limit. Its config and log stay.
 checkpoints/openvla_bridge_lora/best_adapter/adapter_model.safetensors
+
+# 超过 GitHub 100MB，改用 Release / 网盘
+checkpoints/**/adapter_model.safetensors
+!checkpoints/openvla_bridge_lora_v2/best_adapter/adapter_model.safetensors
+!checkpoints/openvla_bridge_lora_v3/best_adapter/adapter_model.safetensors
+!checkpoints/openvla_bridge_lora_v4/best_adapter/adapter_model.safetensors
+!checkpoints/openvla_bridge_lora_v5/best_adapter/adapter_model.safetensors
+!checkpoints/openvla_bridge_oft_v6/best_adapter/adapter_model.safetensors

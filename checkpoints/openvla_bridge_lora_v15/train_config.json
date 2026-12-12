@@ -1,0 +1,24 @@
+{
+  "stage": "v15",
+  "method": "blogger_lora_discrete",
+  "base_model": "/home/lizhenkai/CS60013.01ML-VLATask/openvla/models/openvla-7b",
+  "init_adapter": "",
+  "drop_still": false,
+  "min_xyz": 0.005,
+  "min_rotation": 0.02,
+  "gripper_pad": 2,
+  "lora_rank": 32,
+  "lora_alpha": 16,
+  "lora_targets": "all-linear",
+  "learning_rate": 0.0005,
+  "grad_accumulation_steps": 16,
+  "max_steps": 2000,
+  "image_aug": true,
+  "wandb": false,
+  "normalization": "base checkpoint bridge_orig q01/q99",
+  "parameters": {
+    "total": 7652065472,
+    "trainable": 110828288,
+    "trainable_ratio": 0.014483447430701754
+  }
+}

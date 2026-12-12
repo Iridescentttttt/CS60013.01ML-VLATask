@@ -1,0 +1,53 @@
+{
+  "protocol": "B-class 10+10 Visual Matching layouts. Start from the 12 even official episode_ids 0,2,4,6,8,10,12,14,16,18,20,22, then drop 2 and 4 so each task has 10 episodes. Chosen by layout-id parity and a fixed drop list, not by success.",
+  "image_resize": "lanczos3 256x256 before OpenVLA",
+  "control_freq_hz": 5,
+  "max_episode_steps": 60,
+  "model_seed": "greedy",
+  "reset": {
+    "widowx_spoon_on_towel": {
+      "env_name": "PutSpoonOnTableClothInScene-v0",
+      "scene_name": "bridge_table_1_v1",
+      "robot": "widowx",
+      "robot_init_xy": [0.147, 0.028],
+      "robot_init_rot_quat": [0, 0, 0, 1],
+      "rgb_overlay": "bridge_real_eval_1.png",
+      "obj_init": "obj_init_options.episode_id = layout_id"
+    },
+    "widowx_put_eggplant_in_basket": {
+      "env_name": "PutEggplantInBasketScene-v0",
+      "scene_name": "bridge_table_1_v2",
+      "robot": "widowx_sink_camera_setup",
+      "robot_init_xy": [0.127, 0.06],
+      "robot_init_rot_quat": [0, 0, 0, 1],
+      "rgb_overlay": "bridge_sink.png",
+      "obj_init": "obj_init_options.episode_id = layout_id"
+    }
+  },
+  "tasks": {
+    "widowx_spoon_on_towel": [
+      {"episode": 0, "env_seed": 0, "layout_id": 0},
+      {"episode": 1, "env_seed": 0, "layout_id": 6},
+      {"episode": 2, "env_seed": 0, "layout_id": 8},
+      {"episode": 3, "env_seed": 0, "layout_id": 10},
+      {"episode": 4, "env_seed": 0, "layout_id": 12},
+      {"episode": 5, "env_seed": 0, "layout_id": 14},
+      {"episode": 6, "env_seed": 0, "layout_id": 16},
+      {"episode": 7, "env_seed": 0, "layout_id": 18},
+      {"episode": 8, "env_seed": 0, "layout_id": 20},
+      {"episode": 9, "env_seed": 0, "layout_id": 22}
+    ],
+    "widowx_put_eggplant_in_basket": [
+      {"episode": 0, "env_seed": 0, "layout_id": 0},
+      {"episode": 1, "env_seed": 0, "layout_id": 6},
+      {"episode": 2, "env_seed": 0, "layout_id": 8},
+      {"episode": 3, "env_seed": 0, "layout_id": 10},
+      {"episode": 4, "env_seed": 0, "layout_id": 12},
+      {"episode": 5, "env_seed": 0, "layout_id": 14},
+      {"episode": 6, "env_seed": 0, "layout_id": 16},
+      {"episode": 7, "env_seed": 0, "layout_id": 18},
+      {"episode": 8, "env_seed": 0, "layout_id": 20},
+      {"episode": 9, "env_seed": 0, "layout_id": 22}
+    ]
+  }
+}

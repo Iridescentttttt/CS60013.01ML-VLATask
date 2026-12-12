@@ -1,0 +1,4965 @@
+{
+  "scanned": [
+    "bridge_dataset-train.tfrecord-00000-of-01024",
+    "bridge_dataset-train.tfrecord-00001-of-01024",
+    "bridge_dataset-train.tfrecord-00002-of-01024",
+    "bridge_dataset-train.tfrecord-00003-of-01024",
+    "bridge_dataset-train.tfrecord-00004-of-01024",
+    "bridge_dataset-train.tfrecord-00005-of-01024",
+    "bridge_dataset-train.tfrecord-00006-of-01024",
+    "bridge_dataset-train.tfrecord-00007-of-01024",
+    "bridge_dataset-train.tfrecord-00008-of-01024",
+    "bridge_dataset-train.tfrecord-00009-of-01024",
+    "bridge_dataset-train.tfrecord-00010-of-01024",
+    "bridge_dataset-train.tfrecord-00011-of-01024",
+    "bridge_dataset-train.tfrecord-00013-of-01024",
+    "bridge_dataset-train.tfrecord-00014-of-01024",
+    "bridge_dataset-train.tfrecord-00015-of-01024",
+    "bridge_dataset-train.tfrecord-00016-of-01024",
+    "bridge_dataset-train.tfrecord-00017-of-01024",
+    "bridge_dataset-train.tfrecord-00018-of-01024",
+    "bridge_dataset-train.tfrecord-00019-of-01024",
+    "bridge_dataset-train.tfrecord-00020-of-01024",
+    "bridge_dataset-train.tfrecord-00021-of-01024",
+    "bridge_dataset-train.tfrecord-00022-of-01024",
+    "bridge_dataset-train.tfrecord-00023-of-01024",
+    "bridge_dataset-train.tfrecord-00024-of-01024",
+    "bridge_dataset-train.tfrecord-00025-of-01024",
+    "bridge_dataset-train.tfrecord-00026-of-01024",
+    "bridge_dataset-train.tfrecord-00028-of-01024",
+    "bridge_dataset-train.tfrecord-00027-of-01024",
+    "bridge_dataset-train.tfrecord-00040-of-01024",
+    "bridge_dataset-train.tfrecord-00030-of-01024",
+    "bridge_dataset-train.tfrecord-00032-of-01024",
+    "bridge_dataset-train.tfrecord-00039-of-01024",
+    "bridge_dataset-train.tfrecord-00033-of-01024",
+    "bridge_dataset-train.tfrecord-00035-of-01024",
+    "bridge_dataset-train.tfrecord-00038-of-01024",
+    "bridge_dataset-train.tfrecord-00042-of-01024",
+    "bridge_dataset-train.tfrecord-00029-of-01024",
+    "bridge_dataset-train.tfrecord-00037-of-01024",
+    "bridge_dataset-train.tfrecord-00041-of-01024",
+    "bridge_dataset-train.tfrecord-00034-of-01024",
+    "bridge_dataset-train.tfrecord-00043-of-01024",
+    "bridge_dataset-train.tfrecord-00036-of-01024",
+    "bridge_dataset-train.tfrecord-00064-of-01024",
+    "bridge_dataset-train.tfrecord-00062-of-01024",
+    "bridge_dataset-train.tfrecord-00047-of-01024",
+    "bridge_dataset-train.tfrecord-00050-of-01024",
+    "bridge_dataset-train.tfrecord-00055-of-01024",
+    "bridge_dataset-train.tfrecord-00045-of-01024",
+    "bridge_dataset-train.tfrecord-00044-of-01024",
+    "bridge_dataset-train.tfrecord-00056-of-01024",
+    "bridge_dataset-train.tfrecord-00046-of-01024",
+    "bridge_dataset-train.tfrecord-00057-of-01024",
+    "bridge_dataset-train.tfrecord-00052-of-01024",
+    "bridge_dataset-train.tfrecord-00048-of-01024",
+    "bridge_dataset-train.tfrecord-00059-of-01024",
+    "bridge_dataset-train.tfrecord-00063-of-01024",
+    "bridge_dataset-train.tfrecord-00058-of-01024",
+    "bridge_dataset-train.tfrecord-00060-of-01024",
+    "bridge_dataset-train.tfrecord-00068-of-01024",
+    "bridge_dataset-train.tfrecord-00074-of-01024",
+    "bridge_dataset-train.tfrecord-00081-of-01024",
+    "bridge_dataset-train.tfrecord-00076-of-01024",
+    "bridge_dataset-train.tfrecord-00066-of-01024",
+    "bridge_dataset-train.tfrecord-00071-of-01024",
+    "bridge_dataset-train.tfrecord-00077-of-01024",
+    "bridge_dataset-train.tfrecord-00083-of-01024",
+    "bridge_dataset-train.tfrecord-00069-of-01024",
+    "bridge_dataset-train.tfrecord-00070-of-01024",
+    "bridge_dataset-train.tfrecord-00075-of-01024",
+    "bridge_dataset-train.tfrecord-00073-of-01024",
+    "bridge_dataset-train.tfrecord-00067-of-01024",
+    "bridge_dataset-train.tfrecord-00079-of-01024",
+    "bridge_dataset-train.tfrecord-00080-of-01024",
+    "bridge_dataset-train.tfrecord-00082-of-01024",
+    "bridge_dataset-train.tfrecord-00087-of-01024",
+    "bridge_dataset-train.tfrecord-00089-of-01024",
+    "bridge_dataset-train.tfrecord-00090-of-01024",
+    "bridge_dataset-train.tfrecord-00084-of-01024",
+    "bridge_dataset-train.tfrecord-00085-of-01024",
+    "bridge_dataset-train.tfrecord-00086-of-01024",
+    "bridge_dataset-train.tfrecord-00094-of-01024",
+    "bridge_dataset-train.tfrecord-00097-of-01024",
+    "bridge_dataset-train.tfrecord-00088-of-01024",
+    "bridge_dataset-train.tfrecord-00091-of-01024",
+    "bridge_dataset-train.tfrecord-00092-of-01024",
+    "bridge_dataset-train.tfrecord-00093-of-01024",
+    "bridge_dataset-train.tfrecord-00101-of-01024",
+    "bridge_dataset-train.tfrecord-00098-of-01024",
+    "bridge_dataset-train.tfrecord-00096-of-01024",
+    "bridge_dataset-train.tfrecord-00099-of-01024",
+    "bridge_dataset-train.tfrecord-00105-of-01024",
+    "bridge_dataset-train.tfrecord-00100-of-01024",
+    "bridge_dataset-train.tfrecord-00102-of-01024",
+    "bridge_dataset-train.tfrecord-00108-of-01024",
+    "bridge_dataset-train.tfrecord-00111-of-01024",
+    "bridge_dataset-train.tfrecord-00106-of-01024",
+    "bridge_dataset-train.tfrecord-00103-of-01024",
+    "bridge_dataset-train.tfrecord-00110-of-01024",
+    "bridge_dataset-train.tfrecord-00115-of-01024",
+    "bridge_dataset-train.tfrecord-00109-of-01024",
+    "bridge_dataset-train.tfrecord-00117-of-01024",
+    "bridge_dataset-train.tfrecord-00113-of-01024",
+    "bridge_dataset-train.tfrecord-00112-of-01024",
+    "bridge_dataset-train.tfrecord-00107-of-01024",
+    "bridge_dataset-train.tfrecord-00114-of-01024",
+    "bridge_dataset-train.tfrecord-00120-of-01024",
+    "bridge_dataset-train.tfrecord-00116-of-01024",
+    "bridge_dataset-train.tfrecord-00119-of-01024",
+    "bridge_dataset-train.tfrecord-00124-of-01024",
+    "bridge_dataset-train.tfrecord-00121-of-01024",
+    "bridge_dataset-train.tfrecord-00128-of-01024",
+    "bridge_dataset-train.tfrecord-00123-of-01024",
+    "bridge_dataset-train.tfrecord-00122-of-01024",
+    "bridge_dataset-train.tfrecord-00126-of-01024",
+    "bridge_dataset-train.tfrecord-00132-of-01024",
+    "bridge_dataset-train.tfrecord-00134-of-01024",
+    "bridge_dataset-train.tfrecord-00133-of-01024",
+    "bridge_dataset-train.tfrecord-00127-of-01024",
+    "bridge_dataset-train.tfrecord-00129-of-01024",
+    "bridge_dataset-train.tfrecord-00130-of-01024",
+    "bridge_dataset-train.tfrecord-00125-of-01024",
+    "bridge_dataset-train.tfrecord-00131-of-01024",
+    "bridge_dataset-train.tfrecord-00137-of-01024",
+    "bridge_dataset-train.tfrecord-00135-of-01024",
+    "bridge_dataset-train.tfrecord-00140-of-01024",
+    "bridge_dataset-train.tfrecord-00141-of-01024",
+    "bridge_dataset-train.tfrecord-00139-of-01024",
+    "bridge_dataset-train.tfrecord-00143-of-01024",
+    "bridge_dataset-train.tfrecord-00152-of-01024",
+    "bridge_dataset-train.tfrecord-00142-of-01024",
+    "bridge_dataset-train.tfrecord-00151-of-01024",
+    "bridge_dataset-train.tfrecord-00146-of-01024",
+    "bridge_dataset-train.tfrecord-00148-of-01024",
+    "bridge_dataset-train.tfrecord-00145-of-01024",
+    "bridge_dataset-train.tfrecord-00150-of-01024",
+    "bridge_dataset-train.tfrecord-00147-of-01024",
+    "bridge_dataset-train.tfrecord-00144-of-01024",
+    "bridge_dataset-train.tfrecord-00153-of-01024",
+    "bridge_dataset-train.tfrecord-00155-of-01024",
+    "bridge_dataset-train.tfrecord-00149-of-01024",
+    "bridge_dataset-train.tfrecord-00156-of-01024",
+    "bridge_dataset-train.tfrecord-00158-of-01024",
+    "bridge_dataset-train.tfrecord-00163-of-01024",
+    "bridge_dataset-train.tfrecord-00165-of-01024",
+    "bridge_dataset-train.tfrecord-00157-of-01024",
+    "bridge_dataset-train.tfrecord-00159-of-01024",
+    "bridge_dataset-train.tfrecord-00162-of-01024",
+    "bridge_dataset-train.tfrecord-00160-of-01024",
+    "bridge_dataset-train.tfrecord-00154-of-01024",
+    "bridge_dataset-train.tfrecord-00161-of-01024",
+    "bridge_dataset-train.tfrecord-00166-of-01024",
+    "bridge_dataset-train.tfrecord-00169-of-01024",
+    "bridge_dataset-train.tfrecord-00164-of-01024",
+    "bridge_dataset-train.tfrecord-00168-of-01024",
+    "bridge_dataset-train.tfrecord-00167-of-01024",
+    "bridge_dataset-train.tfrecord-00170-of-01024",
+    "bridge_dataset-train.tfrecord-00174-of-01024",
+    "bridge_dataset-train.tfrecord-00171-of-01024",
+    "bridge_dataset-train.tfrecord-00183-of-01024",
+    "bridge_dataset-train.tfrecord-00181-of-01024",
+    "bridge_dataset-train.tfrecord-00179-of-01024",
+    "bridge_dataset-train.tfrecord-00176-of-01024",
+    "bridge_dataset-train.tfrecord-00173-of-01024",
+    "bridge_dataset-train.tfrecord-00175-of-01024",
+    "bridge_dataset-train.tfrecord-00172-of-01024",
+    "bridge_dataset-train.tfrecord-00177-of-01024",
+    "bridge_dataset-train.tfrecord-00180-of-01024",
+    "bridge_dataset-train.tfrecord-00185-of-01024",
+    "bridge_dataset-train.tfrecord-00184-of-01024",
+    "bridge_dataset-train.tfrecord-00186-of-01024",
+    "bridge_dataset-train.tfrecord-00189-of-01024",
+    "bridge_dataset-train.tfrecord-00187-of-01024",
+    "bridge_dataset-train.tfrecord-00188-of-01024",
+    "bridge_dataset-train.tfrecord-00192-of-01024",
+    "bridge_dataset-train.tfrecord-00201-of-01024",
+    "bridge_dataset-train.tfrecord-00203-of-01024",
+    "bridge_dataset-train.tfrecord-00200-of-01024",
+    "bridge_dataset-train.tfrecord-00193-of-01024",
+    "bridge_dataset-train.tfrecord-00190-of-01024",
+    "bridge_dataset-train.tfrecord-00202-of-01024",
+    "bridge_dataset-train.tfrecord-00205-of-01024",
+    "bridge_dataset-train.tfrecord-00195-of-01024",
+    "bridge_dataset-train.tfrecord-00198-of-01024",
+    "bridge_dataset-train.tfrecord-00210-of-01024",
+    "bridge_dataset-train.tfrecord-00207-of-01024",
+    "bridge_dataset-train.tfrecord-00212-of-01024",
+    "bridge_dataset-train.tfrecord-00206-of-01024",
+    "bridge_dataset-train.tfrecord-00215-of-01024",
+    "bridge_dataset-train.tfrecord-00221-of-01024",
+    "bridge_dataset-train.tfrecord-00208-of-01024",
+    "bridge_dataset-train.tfrecord-00220-of-01024",
+    "bridge_dataset-train.tfrecord-00213-of-01024",
+    "bridge_dataset-train.tfrecord-00216-of-01024",
+    "bridge_dataset-train.tfrecord-00219-of-01024",
+    "bridge_dataset-train.tfrecord-00222-of-01024",
+    "bridge_dataset-train.tfrecord-00217-of-01024",
+    "bridge_dataset-train.tfrecord-00224-of-01024",
+    "bridge_dataset-train.tfrecord-00223-of-01024",
+    "bridge_dataset-train.tfrecord-00229-of-01024",
+    "bridge_dataset-train.tfrecord-00233-of-01024",
+    "bridge_dataset-train.tfrecord-00231-of-01024",
+    "bridge_dataset-train.tfrecord-00225-of-01024",
+    "bridge_dataset-train.tfrecord-00230-of-01024",
+    "bridge_dataset-train.tfrecord-00232-of-01024",
+    "bridge_dataset-train.tfrecord-00226-of-01024",
+    "bridge_dataset-train.tfrecord-00235-of-01024",
+    "bridge_dataset-train.tfrecord-00242-of-01024",
+    "bridge_dataset-train.tfrecord-00239-of-01024",
+    "bridge_dataset-train.tfrecord-00234-of-01024",
+    "bridge_dataset-train.tfrecord-00240-of-01024",
+    "bridge_dataset-train.tfrecord-00238-of-01024",
+    "bridge_dataset-train.tfrecord-00249-of-01024",
+    "bridge_dataset-train.tfrecord-00237-of-01024",
+    "bridge_dataset-train.tfrecord-00244-of-01024",
+    "bridge_dataset-train.tfrecord-00241-of-01024",
+    "bridge_dataset-train.tfrecord-00245-of-01024",
+    "bridge_dataset-train.tfrecord-00247-of-01024",
+    "bridge_dataset-train.tfrecord-00254-of-01024",
+    "bridge_dataset-train.tfrecord-00250-of-01024",
+    "bridge_dataset-train.tfrecord-00251-of-01024",
+    "bridge_dataset-train.tfrecord-00258-of-01024",
+    "bridge_dataset-train.tfrecord-00248-of-01024",
+    "bridge_dataset-train.tfrecord-00260-of-01024",
+    "bridge_dataset-train.tfrecord-00262-of-01024",
+    "bridge_dataset-train.tfrecord-00256-of-01024",
+    "bridge_dataset-train.tfrecord-00253-of-01024",
+    "bridge_dataset-train.tfrecord-00252-of-01024",
+    "bridge_dataset-train.tfrecord-00261-of-01024",
+    "bridge_dataset-train.tfrecord-00259-of-01024",
+    "bridge_dataset-train.tfrecord-00265-of-01024",
+    "bridge_dataset-train.tfrecord-00264-of-01024",
+    "bridge_dataset-train.tfrecord-00269-of-01024",
+    "bridge_dataset-train.tfrecord-00263-of-01024",
+    "bridge_dataset-train.tfrecord-00267-of-01024",
+    "bridge_dataset-train.tfrecord-00270-of-01024",
+    "bridge_dataset-train.tfrecord-00272-of-01024",
+    "bridge_dataset-train.tfrecord-00268-of-01024",
+    "bridge_dataset-train.tfrecord-00271-of-01024",
+    "bridge_dataset-train.tfrecord-00266-of-01024",
+    "bridge_dataset-train.tfrecord-00277-of-01024",
+    "bridge_dataset-train.tfrecord-00273-of-01024",
+    "bridge_dataset-train.tfrecord-00274-of-01024",
+    "bridge_dataset-train.tfrecord-00278-of-01024",
+    "bridge_dataset-train.tfrecord-00276-of-01024",
+    "bridge_dataset-train.tfrecord-00279-of-01024",
+    "bridge_dataset-train.tfrecord-00280-of-01024",
+    "bridge_dataset-train.tfrecord-00284-of-01024",
+    "bridge_dataset-train.tfrecord-00283-of-01024",
+    "bridge_dataset-train.tfrecord-00281-of-01024",
+    "bridge_dataset-train.tfrecord-00293-of-01024",
+    "bridge_dataset-train.tfrecord-00287-of-01024",
+    "bridge_dataset-train.tfrecord-00286-of-01024",
+    "bridge_dataset-train.tfrecord-00288-of-01024",
+    "bridge_dataset-train.tfrecord-00297-of-01024",
+    "bridge_dataset-train.tfrecord-00290-of-01024",
+    "bridge_dataset-train.tfrecord-00299-of-01024",
+    "bridge_dataset-train.tfrecord-00291-of-01024",
+    "bridge_dataset-train.tfrecord-00300-of-01024",
+    "bridge_dataset-train.tfrecord-00298-of-01024",
+    "bridge_dataset-train.tfrecord-00306-of-01024",
+    "bridge_dataset-train.tfrecord-00309-of-01024",
+    "bridge_dataset-train.tfrecord-00294-of-01024",
+    "bridge_dataset-train.tfrecord-00303-of-01024",
+    "bridge_dataset-train.tfrecord-00308-of-01024",
+    "bridge_dataset-train.tfrecord-00312-of-01024",
+    "bridge_dataset-train.tfrecord-00315-of-01024",
+    "bridge_dataset-train.tfrecord-00301-of-01024",
+    "bridge_dataset-train.tfrecord-00310-of-01024",
+    "bridge_dataset-train.tfrecord-00313-of-01024",
+    "bridge_dataset-train.tfrecord-00311-of-01024",
+    "bridge_dataset-train.tfrecord-00314-of-01024",
+    "bridge_dataset-train.tfrecord-00316-of-01024",
+    "bridge_dataset-train.tfrecord-00319-of-01024",
+    "bridge_dataset-train.tfrecord-00318-of-01024",
+    "bridge_dataset-train.tfrecord-00321-of-01024",
+    "bridge_dataset-train.tfrecord-00320-of-01024",
+    "bridge_dataset-train.tfrecord-00317-of-01024",
+    "bridge_dataset-train.tfrecord-00325-of-01024",
+    "bridge_dataset-train.tfrecord-00324-of-01024",
+    "bridge_dataset-train.tfrecord-00323-of-01024",
+    "bridge_dataset-train.tfrecord-00332-of-01024",
+    "bridge_dataset-train.tfrecord-00327-of-01024",
+    "bridge_dataset-train.tfrecord-00326-of-01024",
+    "bridge_dataset-train.tfrecord-00328-of-01024",
+    "bridge_dataset-train.tfrecord-00333-of-01024",
+    "bridge_dataset-train.tfrecord-00329-of-01024",
+    "bridge_dataset-train.tfrecord-00330-of-01024",
+    "bridge_dataset-train.tfrecord-00334-of-01024",
+    "bridge_dataset-train.tfrecord-00331-of-01024",
+    "bridge_dataset-train.tfrecord-00336-of-01024",
+    "bridge_dataset-train.tfrecord-00340-of-01024",
+    "bridge_dataset-train.tfrecord-00338-of-01024",
+    "bridge_dataset-train.tfrecord-00339-of-01024",
+    "bridge_dataset-train.tfrecord-00335-of-01024",
+    "bridge_dataset-train.tfrecord-00337-of-01024",
+    "bridge_dataset-train.tfrecord-00347-of-01024",
+    "bridge_dataset-train.tfrecord-00341-of-01024",
+    "bridge_dataset-train.tfrecord-00348-of-01024",
+    "bridge_dataset-train.tfrecord-00344-of-01024",
+    "bridge_dataset-train.tfrecord-00349-of-01024",
+    "bridge_dataset-train.tfrecord-00342-of-01024",
+    "bridge_dataset-train.tfrecord-00351-of-01024",
+    "bridge_dataset-train.tfrecord-00343-of-01024",
+    "bridge_dataset-train.tfrecord-00361-of-01024",
+    "bridge_dataset-train.tfrecord-00357-of-01024",
+    "bridge_dataset-train.tfrecord-00355-of-01024",
+    "bridge_dataset-train.tfrecord-00350-of-01024",
+    "bridge_dataset-train.tfrecord-00356-of-01024",
+    "bridge_dataset-train.tfrecord-00354-of-01024",
+    "bridge_dataset-train.tfrecord-00353-of-01024",
+    "bridge_dataset-train.tfrecord-00365-of-01024",
+    "bridge_dataset-train.tfrecord-00362-of-01024",
+    "bridge_dataset-train.tfrecord-00360-of-01024",
+    "bridge_dataset-train.tfrecord-00359-of-01024",
+    "bridge_dataset-train.tfrecord-00366-of-01024",
+    "bridge_dataset-train.tfrecord-00367-of-01024",
+    "bridge_dataset-train.tfrecord-00363-of-01024",
+    "bridge_dataset-train.tfrecord-00364-of-01024",
+    "bridge_dataset-train.tfrecord-00369-of-01024",
+    "bridge_dataset-train.tfrecord-00370-of-01024",
+    "bridge_dataset-train.tfrecord-00372-of-01024",
+    "bridge_dataset-train.tfrecord-00371-of-01024",
+    "bridge_dataset-train.tfrecord-00382-of-01024",
+    "bridge_dataset-train.tfrecord-00376-of-01024",
+    "bridge_dataset-train.tfrecord-00373-of-01024",
+    "bridge_dataset-train.tfrecord-00374-of-01024",
+    "bridge_dataset-train.tfrecord-00384-of-01024",
+    "bridge_dataset-train.tfrecord-00375-of-01024",
+    "bridge_dataset-train.tfrecord-00379-of-01024",
+    "bridge_dataset-train.tfrecord-00377-of-01024",
+    "bridge_dataset-train.tfrecord-00386-of-01024",
+    "bridge_dataset-train.tfrecord-00380-of-01024",
+    "bridge_dataset-train.tfrecord-00390-of-01024",
+    "bridge_dataset-train.tfrecord-00391-of-01024",
+    "bridge_dataset-train.tfrecord-00378-of-01024",
+    "bridge_dataset-train.tfrecord-00385-of-01024",
+    "bridge_dataset-train.tfrecord-00396-of-01024",
+    "bridge_dataset-train.tfrecord-00388-of-01024",
+    "bridge_dataset-train.tfrecord-00392-of-01024",
+    "bridge_dataset-train.tfrecord-00397-of-01024",
+    "bridge_dataset-train.tfrecord-00401-of-01024",
+    "bridge_dataset-train.tfrecord-00394-of-01024",
+    "bridge_dataset-train.tfrecord-00400-of-01024",
+    "bridge_dataset-train.tfrecord-00406-of-01024",
+    "bridge_dataset-train.tfrecord-00404-of-01024",
+    "bridge_dataset-train.tfrecord-00403-of-01024",
+    "bridge_dataset-train.tfrecord-00398-of-01024",
+    "bridge_dataset-train.tfrecord-00402-of-01024",
+    "bridge_dataset-train.tfrecord-00399-of-01024",
+    "bridge_dataset-train.tfrecord-00405-of-01024",
+    "bridge_dataset-train.tfrecord-00418-of-01024",
+    "bridge_dataset-train.tfrecord-00408-of-01024",
+    "bridge_dataset-train.tfrecord-00413-of-01024",
+    "bridge_dataset-train.tfrecord-00411-of-01024",
+    "bridge_dataset-train.tfrecord-00414-of-01024",
+    "bridge_dataset-train.tfrecord-00416-of-01024",
+    "bridge_dataset-train.tfrecord-00415-of-01024",
+    "bridge_dataset-train.tfrecord-00419-of-01024",
+    "bridge_dataset-train.tfrecord-00412-of-01024",
+    "bridge_dataset-train.tfrecord-00410-of-01024",
+    "bridge_dataset-train.tfrecord-00427-of-01024",
+    "bridge_dataset-train.tfrecord-00420-of-01024",
+    "bridge_dataset-train.tfrecord-00421-of-01024",
+    "bridge_dataset-train.tfrecord-00428-of-01024",
+    "bridge_dataset-train.tfrecord-00426-of-01024",
+    "bridge_dataset-train.tfrecord-00423-of-01024",
+    "bridge_dataset-train.tfrecord-00422-of-01024",
+    "bridge_dataset-train.tfrecord-00424-of-01024",
+    "bridge_dataset-train.tfrecord-00431-of-01024",
+    "bridge_dataset-train.tfrecord-00425-of-01024",
+    "bridge_dataset-train.tfrecord-00429-of-01024",
+    "bridge_dataset-train.tfrecord-00432-of-01024",
+    "bridge_dataset-train.tfrecord-00430-of-01024",
+    "bridge_dataset-train.tfrecord-00435-of-01024",
+    "bridge_dataset-train.tfrecord-00433-of-01024",
+    "bridge_dataset-train.tfrecord-00434-of-01024",
+    "bridge_dataset-train.tfrecord-00436-of-01024",
+    "bridge_dataset-train.tfrecord-00440-of-01024",
+    "bridge_dataset-train.tfrecord-00437-of-01024",
+    "bridge_dataset-train.tfrecord-00441-of-01024",
+    "bridge_dataset-train.tfrecord-00446-of-01024",
+    "bridge_dataset-train.tfrecord-00442-of-01024",
+    "bridge_dataset-train.tfrecord-00443-of-01024",
+    "bridge_dataset-train.tfrecord-00449-of-01024",
+    "bridge_dataset-train.tfrecord-00438-of-01024",
+    "bridge_dataset-train.tfrecord-00448-of-01024",
+    "bridge_dataset-train.tfrecord-00445-of-01024",
+    "bridge_dataset-train.tfrecord-00452-of-01024",
+    "bridge_dataset-train.tfrecord-00444-of-01024",
+    "bridge_dataset-train.tfrecord-00450-of-01024",
+    "bridge_dataset-train.tfrecord-00453-of-01024",
+    "bridge_dataset-train.tfrecord-00454-of-01024",
+    "bridge_dataset-train.tfrecord-00458-of-01024",
+    "bridge_dataset-train.tfrecord-00460-of-01024",
+    "bridge_dataset-train.tfrecord-00455-of-01024",
+    "bridge_dataset-train.tfrecord-00459-of-01024",
+    "bridge_dataset-train.tfrecord-00456-of-01024",
+    "bridge_dataset-train.tfrecord-00461-of-01024",
+    "bridge_dataset-train.tfrecord-00463-of-01024",
+    "bridge_dataset-train.tfrecord-00470-of-01024",
+    "bridge_dataset-train.tfrecord-00464-of-01024",
+    "bridge_dataset-train.tfrecord-00466-of-01024",
+    "bridge_dataset-train.tfrecord-00471-of-01024",
+    "bridge_dataset-train.tfrecord-00469-of-01024",
+    "bridge_dataset-train.tfrecord-00467-of-01024",
+    "bridge_dataset-train.tfrecord-00465-of-01024",
+    "bridge_dataset-train.tfrecord-00468-of-01024",
+    "bridge_dataset-train.tfrecord-00462-of-01024",
+    "bridge_dataset-train.tfrecord-00472-of-01024",
+    "bridge_dataset-train.tfrecord-00480-of-01024",
+    "bridge_dataset-train.tfrecord-00477-of-01024",
+    "bridge_dataset-train.tfrecord-00475-of-01024",
+    "bridge_dataset-train.tfrecord-00473-of-01024",
+    "bridge_dataset-train.tfrecord-00478-of-01024",
+    "bridge_dataset-train.tfrecord-00479-of-01024",
+    "bridge_dataset-train.tfrecord-00484-of-01024",
+    "bridge_dataset-train.tfrecord-00482-of-01024",
+    "bridge_dataset-train.tfrecord-00481-of-01024",
+    "bridge_dataset-train.tfrecord-00483-of-01024",
+    "bridge_dataset-train.tfrecord-00489-of-01024",
+    "bridge_dataset-train.tfrecord-00486-of-01024",
+    "bridge_dataset-train.tfrecord-00490-of-01024",
+    "bridge_dataset-train.tfrecord-00488-of-01024",
+    "bridge_dataset-train.tfrecord-00496-of-01024",
+    "bridge_dataset-train.tfrecord-00491-of-01024",
+    "bridge_dataset-train.tfrecord-00487-of-01024",
+    "bridge_dataset-train.tfrecord-00494-of-01024",
+    "bridge_dataset-train.tfrecord-00493-of-01024",
+    "bridge_dataset-train.tfrecord-00492-of-01024",
+    "bridge_dataset-train.tfrecord-00498-of-01024",
+    "bridge_dataset-train.tfrecord-00495-of-01024",
+    "bridge_dataset-train.tfrecord-00497-of-01024",
+    "bridge_dataset-train.tfrecord-00503-of-01024",
+    "bridge_dataset-train.tfrecord-00506-of-01024",
+    "bridge_dataset-train.tfrecord-00508-of-01024",
+    "bridge_dataset-train.tfrecord-00504-of-01024",
+    "bridge_dataset-train.tfrecord-00500-of-01024",
+    "bridge_dataset-train.tfrecord-00499-of-01024",
+    "bridge_dataset-train.tfrecord-00505-of-01024",
+    "bridge_dataset-train.tfrecord-00507-of-01024",
+    "bridge_dataset-train.tfrecord-00510-of-01024",
+    "bridge_dataset-train.tfrecord-00513-of-01024",
+    "bridge_dataset-train.tfrecord-00512-of-01024",
+    "bridge_dataset-train.tfrecord-00517-of-01024",
+    "bridge_dataset-train.tfrecord-00511-of-01024",
+    "bridge_dataset-train.tfrecord-00519-of-01024",
+    "bridge_dataset-train.tfrecord-00509-of-01024",
+    "bridge_dataset-train.tfrecord-00521-of-01024",
+    "bridge_dataset-train.tfrecord-00522-of-01024",
+    "bridge_dataset-train.tfrecord-00523-of-01024",
+    "bridge_dataset-train.tfrecord-00516-of-01024",
+    "bridge_dataset-train.tfrecord-00520-of-01024",
+    "bridge_dataset-train.tfrecord-00518-of-01024",
+    "bridge_dataset-train.tfrecord-00525-of-01024",
+    "bridge_dataset-train.tfrecord-00528-of-01024",
+    "bridge_dataset-train.tfrecord-00524-of-01024",
+    "bridge_dataset-train.tfrecord-00527-of-01024",
+    "bridge_dataset-train.tfrecord-00526-of-01024",
+    "bridge_dataset-train.tfrecord-00536-of-01024",
+    "bridge_dataset-train.tfrecord-00531-of-01024",
+    "bridge_dataset-train.tfrecord-00537-of-01024",
+    "bridge_dataset-train.tfrecord-00535-of-01024",
+    "bridge_dataset-train.tfrecord-00532-of-01024",
+    "bridge_dataset-train.tfrecord-00530-of-01024",
+    "bridge_dataset-train.tfrecord-00534-of-01024",
+    "bridge_dataset-train.tfrecord-00533-of-01024",
+    "bridge_dataset-train.tfrecord-00540-of-01024",
+    "bridge_dataset-train.tfrecord-00541-of-01024",
+    "bridge_dataset-train.tfrecord-00539-of-01024",
+    "bridge_dataset-train.tfrecord-00538-of-01024",
+    "bridge_dataset-train.tfrecord-00542-of-01024",
+    "bridge_dataset-train.tfrecord-00548-of-01024",
+    "bridge_dataset-train.tfrecord-00546-of-01024",
+    "bridge_dataset-train.tfrecord-00543-of-01024",
+    "bridge_dataset-train.tfrecord-00547-of-01024",
+    "bridge_dataset-train.tfrecord-00549-of-01024",
+    "bridge_dataset-train.tfrecord-00550-of-01024",
+    "bridge_dataset-train.tfrecord-00544-of-01024",
+    "bridge_dataset-train.tfrecord-00545-of-01024",
+    "bridge_dataset-train.tfrecord-00552-of-01024",
+    "bridge_dataset-train.tfrecord-00553-of-01024",
+    "bridge_dataset-train.tfrecord-00558-of-01024",
+    "bridge_dataset-train.tfrecord-00557-of-01024",
+    "bridge_dataset-train.tfrecord-00564-of-01024",
+    "bridge_dataset-train.tfrecord-00560-of-01024",
+    "bridge_dataset-train.tfrecord-00562-of-01024",
+    "bridge_dataset-train.tfrecord-00556-of-01024",
+    "bridge_dataset-train.tfrecord-00555-of-01024",
+    "bridge_dataset-train.tfrecord-00566-of-01024",
+    "bridge_dataset-train.tfrecord-00559-of-01024",
+    "bridge_dataset-train.tfrecord-00565-of-01024",
+    "bridge_dataset-train.tfrecord-00571-of-01024",
+    "bridge_dataset-train.tfrecord-00561-of-01024",
+    "bridge_dataset-train.tfrecord-00572-of-01024",
+    "bridge_dataset-train.tfrecord-00568-of-01024",
+    "bridge_dataset-train.tfrecord-00567-of-01024",
+    "bridge_dataset-train.tfrecord-00570-of-01024",
+    "bridge_dataset-train.tfrecord-00575-of-01024",
+    "bridge_dataset-train.tfrecord-00573-of-01024",
+    "bridge_dataset-train.tfrecord-00577-of-01024",
+    "bridge_dataset-train.tfrecord-00574-of-01024",
+    "bridge_dataset-train.tfrecord-00576-of-01024",
+    "bridge_dataset-train.tfrecord-00579-of-01024",
+    "bridge_dataset-train.tfrecord-00583-of-01024",
+    "bridge_dataset-train.tfrecord-00586-of-01024",
+    "bridge_dataset-train.tfrecord-00589-of-01024",
+    "bridge_dataset-train.tfrecord-00580-of-01024",
+    "bridge_dataset-train.tfrecord-00581-of-01024",
+    "bridge_dataset-train.tfrecord-00578-of-01024",
+    "bridge_dataset-train.tfrecord-00588-of-01024",
+    "bridge_dataset-train.tfrecord-00587-of-01024",
+    "bridge_dataset-train.tfrecord-00582-of-01024",
+    "bridge_dataset-train.tfrecord-00590-of-01024",
+    "bridge_dataset-train.tfrecord-00585-of-01024",
+    "bridge_dataset-train.tfrecord-00598-of-01024",
+    "bridge_dataset-train.tfrecord-00596-of-01024",
+    "bridge_dataset-train.tfrecord-00592-of-01024",
+    "bridge_dataset-train.tfrecord-00593-of-01024",
+    "bridge_dataset-train.tfrecord-00601-of-01024",
+    "bridge_dataset-train.tfrecord-00607-of-01024",
+    "bridge_dataset-train.tfrecord-00599-of-01024",
+    "bridge_dataset-train.tfrecord-00600-of-01024",
+    "bridge_dataset-train.tfrecord-00605-of-01024",
+    "bridge_dataset-train.tfrecord-00608-of-01024",
+    "bridge_dataset-train.tfrecord-00602-of-01024",
+    "bridge_dataset-train.tfrecord-00604-of-01024",
+    "bridge_dataset-train.tfrecord-00612-of-01024",
+    "bridge_dataset-train.tfrecord-00611-of-01024",
+    "bridge_dataset-train.tfrecord-00610-of-01024",
+    "bridge_dataset-train.tfrecord-00603-of-01024",
+    "bridge_dataset-train.tfrecord-00615-of-01024",
+    "bridge_dataset-train.tfrecord-00618-of-01024",
+    "bridge_dataset-train.tfrecord-00609-of-01024",
+    "bridge_dataset-train.tfrecord-00619-of-01024",
+    "bridge_dataset-train.tfrecord-00614-of-01024",
+    "bridge_dataset-train.tfrecord-00613-of-01024",
+    "bridge_dataset-train.tfrecord-00622-of-01024",
+    "bridge_dataset-train.tfrecord-00616-of-01024",
+    "bridge_dataset-train.tfrecord-00617-of-01024",
+    "bridge_dataset-train.tfrecord-00620-of-01024",
+    "bridge_dataset-train.tfrecord-00626-of-01024",
+    "bridge_dataset-train.tfrecord-00625-of-01024",
+    "bridge_dataset-train.tfrecord-00621-of-01024",
+    "bridge_dataset-train.tfrecord-00623-of-01024",
+    "bridge_dataset-train.tfrecord-00627-of-01024",
+    "bridge_dataset-train.tfrecord-00624-of-01024",
+    "bridge_dataset-train.tfrecord-00632-of-01024",
+    "bridge_dataset-train.tfrecord-00631-of-01024",
+    "bridge_dataset-train.tfrecord-00630-of-01024",
+    "bridge_dataset-train.tfrecord-00635-of-01024",
+    "bridge_dataset-train.tfrecord-00634-of-01024",
+    "bridge_dataset-train.tfrecord-00628-of-01024",
+    "bridge_dataset-train.tfrecord-00637-of-01024",
+    "bridge_dataset-train.tfrecord-00633-of-01024",
+    "bridge_dataset-train.tfrecord-00638-of-01024",
+    "bridge_dataset-train.tfrecord-00639-of-01024",
+    "bridge_dataset-train.tfrecord-00642-of-01024",
+    "bridge_dataset-train.tfrecord-00643-of-01024",
+    "bridge_dataset-train.tfrecord-00641-of-01024",
+    "bridge_dataset-train.tfrecord-00645-of-01024",
+    "bridge_dataset-train.tfrecord-00646-of-01024",
+    "bridge_dataset-train.tfrecord-00640-of-01024",
+    "bridge_dataset-train.tfrecord-00651-of-01024",
+    "bridge_dataset-train.tfrecord-00644-of-01024",
+    "bridge_dataset-train.tfrecord-00654-of-01024",
+    "bridge_dataset-train.tfrecord-00649-of-01024",
+    "bridge_dataset-train.tfrecord-00647-of-01024",
+    "bridge_dataset-train.tfrecord-00648-of-01024",
+    "bridge_dataset-train.tfrecord-00652-of-01024",
+    "bridge_dataset-train.tfrecord-00661-of-01024",
+    "bridge_dataset-train.tfrecord-00655-of-01024",
+    "bridge_dataset-train.tfrecord-00656-of-01024",
+    "bridge_dataset-train.tfrecord-00657-of-01024",
+    "bridge_dataset-train.tfrecord-00659-of-01024",
+    "bridge_dataset-train.tfrecord-00653-of-01024",
+    "bridge_dataset-train.tfrecord-00662-of-01024",
+    "bridge_dataset-train.tfrecord-00665-of-01024",
+    "bridge_dataset-train.tfrecord-00664-of-01024",
+    "bridge_dataset-train.tfrecord-00658-of-01024",
+    "bridge_dataset-train.tfrecord-00666-of-01024",
+    "bridge_dataset-train.tfrecord-00675-of-01024",
+    "bridge_dataset-train.tfrecord-00660-of-01024",
+    "bridge_dataset-train.tfrecord-00668-of-01024",
+    "bridge_dataset-train.tfrecord-00669-of-01024",
+    "bridge_dataset-train.tfrecord-00663-of-01024",
+    "bridge_dataset-train.tfrecord-00673-of-01024",
+    "bridge_dataset-train.tfrecord-00672-of-01024",
+    "bridge_dataset-train.tfrecord-00674-of-01024",
+    "bridge_dataset-train.tfrecord-00671-of-01024",
+    "bridge_dataset-train.tfrecord-00677-of-01024",
+    "bridge_dataset-train.tfrecord-00667-of-01024",
+    "bridge_dataset-train.tfrecord-00685-of-01024",
+    "bridge_dataset-train.tfrecord-00682-of-01024",
+    "bridge_dataset-train.tfrecord-00679-of-01024",
+    "bridge_dataset-train.tfrecord-00678-of-01024",
+    "bridge_dataset-train.tfrecord-00686-of-01024",
+    "bridge_dataset-train.tfrecord-00683-of-01024",
+    "bridge_dataset-train.tfrecord-00681-of-01024",
+    "bridge_dataset-train.tfrecord-00670-of-01024",
+    "bridge_dataset-train.tfrecord-00687-of-01024",
+    "bridge_dataset-train.tfrecord-00688-of-01024",
+    "bridge_dataset-train.tfrecord-00691-of-01024",
+    "bridge_dataset-train.tfrecord-00692-of-01024",
+    "bridge_dataset-train.tfrecord-00695-of-01024",
+    "bridge_dataset-train.tfrecord-00696-of-01024",
+    "bridge_dataset-train.tfrecord-00690-of-01024",
+    "bridge_dataset-train.tfrecord-00693-of-01024",
+    "bridge_dataset-train.tfrecord-00689-of-01024",
+    "bridge_dataset-train.tfrecord-00698-of-01024",
+    "bridge_dataset-train.tfrecord-00701-of-01024",
+    "bridge_dataset-train.tfrecord-00706-of-01024",
+    "bridge_dataset-train.tfrecord-00699-of-01024",
+    "bridge_dataset-train.tfrecord-00707-of-01024",
+    "bridge_dataset-train.tfrecord-00709-of-01024",
+    "bridge_dataset-train.tfrecord-00703-of-01024",
+    "bridge_dataset-train.tfrecord-00700-of-01024",
+    "bridge_dataset-train.tfrecord-00702-of-01024",
+    "bridge_dataset-train.tfrecord-00697-of-01024",
+    "bridge_dataset-train.tfrecord-00710-of-01024",
+    "bridge_dataset-train.tfrecord-00716-of-01024",
+    "bridge_dataset-train.tfrecord-00708-of-01024",
+    "bridge_dataset-train.tfrecord-00717-of-01024",
+    "bridge_dataset-train.tfrecord-00718-of-01024",
+    "bridge_dataset-train.tfrecord-00711-of-01024",
+    "bridge_dataset-train.tfrecord-00715-of-01024",
+    "bridge_dataset-train.tfrecord-00714-of-01024",
+    "bridge_dataset-train.tfrecord-00713-of-01024",
+    "bridge_dataset-train.tfrecord-00722-of-01024",
+    "bridge_dataset-train.tfrecord-00720-of-01024",
+    "bridge_dataset-train.tfrecord-00725-of-01024",
+    "bridge_dataset-train.tfrecord-00721-of-01024",
+    "bridge_dataset-train.tfrecord-00727-of-01024",
+    "bridge_dataset-train.tfrecord-00730-of-01024",
+    "bridge_dataset-train.tfrecord-00728-of-01024",
+    "bridge_dataset-train.tfrecord-00723-of-01024",
+    "bridge_dataset-train.tfrecord-00724-of-01024",
+    "bridge_dataset-train.tfrecord-00733-of-01024",
+    "bridge_dataset-train.tfrecord-00732-of-01024",
+    "bridge_dataset-train.tfrecord-00731-of-01024",
+    "bridge_dataset-train.tfrecord-00729-of-01024",
+    "bridge_dataset-train.tfrecord-00738-of-01024",
+    "bridge_dataset-train.tfrecord-00741-of-01024",
+    "bridge_dataset-train.tfrecord-00736-of-01024",
+    "bridge_dataset-train.tfrecord-00742-of-01024",
+    "bridge_dataset-train.tfrecord-00734-of-01024",
+    "bridge_dataset-train.tfrecord-00735-of-01024",
+    "bridge_dataset-train.tfrecord-00739-of-01024",
+    "bridge_dataset-train.tfrecord-00737-of-01024",
+    "bridge_dataset-train.tfrecord-00743-of-01024",
+    "bridge_dataset-train.tfrecord-00746-of-01024",
+    "bridge_dataset-train.tfrecord-00747-of-01024",
+    "bridge_dataset-train.tfrecord-00745-of-01024",
+    "bridge_dataset-train.tfrecord-00744-of-01024",
+    "bridge_dataset-train.tfrecord-00740-of-01024",
+    "bridge_dataset-train.tfrecord-00748-of-01024",
+    "bridge_dataset-train.tfrecord-00749-of-01024",
+    "bridge_dataset-train.tfrecord-00750-of-01024",
+    "bridge_dataset-train.tfrecord-00753-of-01024",
+    "bridge_dataset-train.tfrecord-00759-of-01024",
+    "bridge_dataset-train.tfrecord-00758-of-01024",
+    "bridge_dataset-train.tfrecord-00752-of-01024",
+    "bridge_dataset-train.tfrecord-00751-of-01024",
+    "bridge_dataset-train.tfrecord-00755-of-01024",
+    "bridge_dataset-train.tfrecord-00765-of-01024",
+    "bridge_dataset-train.tfrecord-00764-of-01024",
+    "bridge_dataset-train.tfrecord-00763-of-01024",
+    "bridge_dataset-train.tfrecord-00754-of-01024",
+    "bridge_dataset-train.tfrecord-00757-of-01024",
+    "bridge_dataset-train.tfrecord-00756-of-01024",
+    "bridge_dataset-train.tfrecord-00761-of-01024",
+    "bridge_dataset-train.tfrecord-00766-of-01024",
+    "bridge_dataset-train.tfrecord-00768-of-01024",
+    "bridge_dataset-train.tfrecord-00767-of-01024",
+    "bridge_dataset-train.tfrecord-00780-of-01024",
+    "bridge_dataset-train.tfrecord-00781-of-01024",
+    "bridge_dataset-train.tfrecord-00773-of-01024",
+    "bridge_dataset-train.tfrecord-00772-of-01024",
+    "bridge_dataset-train.tfrecord-00775-of-01024",
+    "bridge_dataset-train.tfrecord-00778-of-01024",
+    "bridge_dataset-train.tfrecord-00776-of-01024",
+    "bridge_dataset-train.tfrecord-00769-of-01024",
+    "bridge_dataset-train.tfrecord-00784-of-01024",
+    "bridge_dataset-train.tfrecord-00782-of-01024",
+    "bridge_dataset-train.tfrecord-00783-of-01024",
+    "bridge_dataset-train.tfrecord-00777-of-01024",
+    "bridge_dataset-train.tfrecord-00789-of-01024",
+    "bridge_dataset-train.tfrecord-00786-of-01024",
+    "bridge_dataset-train.tfrecord-00785-of-01024",
+    "bridge_dataset-train.tfrecord-00794-of-01024",
+    "bridge_dataset-train.tfrecord-00793-of-01024",
+    "bridge_dataset-train.tfrecord-00792-of-01024",
+    "bridge_dataset-train.tfrecord-00791-of-01024",
+    "bridge_dataset-train.tfrecord-00796-of-01024",
+    "bridge_dataset-train.tfrecord-00798-of-01024",
+    "bridge_dataset-train.tfrecord-00799-of-01024",
+    "bridge_dataset-train.tfrecord-00802-of-01024",
+    "bridge_dataset-train.tfrecord-00790-of-01024",
+    "bridge_dataset-train.tfrecord-00800-of-01024",
+    "bridge_dataset-train.tfrecord-00803-of-01024",
+    "bridge_dataset-train.tfrecord-00797-of-01024",
+    "bridge_dataset-train.tfrecord-00801-of-01024",
+    "bridge_dataset-train.tfrecord-00804-of-01024",
+    "bridge_dataset-train.tfrecord-00806-of-01024",
+    "bridge_dataset-train.tfrecord-00805-of-01024",
+    "bridge_dataset-train.tfrecord-00807-of-01024",
+    "bridge_dataset-train.tfrecord-00814-of-01024",
+    "bridge_dataset-train.tfrecord-00812-of-01024",
+    "bridge_dataset-train.tfrecord-00808-of-01024",
+    "bridge_dataset-train.tfrecord-00810-of-01024",
+    "bridge_dataset-train.tfrecord-00809-of-01024",
+    "bridge_dataset-train.tfrecord-00816-of-01024",
+    "bridge_dataset-train.tfrecord-00811-of-01024",
+    "bridge_dataset-train.tfrecord-00813-of-01024",
+    "bridge_dataset-train.tfrecord-00817-of-01024",
+    "bridge_dataset-train.tfrecord-00823-of-01024",
+    "bridge_dataset-train.tfrecord-00822-of-01024",
+    "bridge_dataset-train.tfrecord-00818-of-01024",
+    "bridge_dataset-train.tfrecord-00821-of-01024",
+    "bridge_dataset-train.tfrecord-00827-of-01024",
+    "bridge_dataset-train.tfrecord-00828-of-01024",
+    "bridge_dataset-train.tfrecord-00836-of-01024",
+    "bridge_dataset-train.tfrecord-00831-of-01024",
+    "bridge_dataset-train.tfrecord-00824-of-01024",
+    "bridge_dataset-train.tfrecord-00838-of-01024",
+    "bridge_dataset-train.tfrecord-00837-of-01024",
+    "bridge_dataset-train.tfrecord-00830-of-01024",
+    "bridge_dataset-train.tfrecord-00834-of-01024",
+    "bridge_dataset-train.tfrecord-00832-of-01024",
+    "bridge_dataset-train.tfrecord-00843-of-01024",
+    "bridge_dataset-train.tfrecord-00833-of-01024",
+    "bridge_dataset-train.tfrecord-00829-of-01024",
+    "bridge_dataset-train.tfrecord-00850-of-01024",
+    "bridge_dataset-train.tfrecord-00839-of-01024",
+    "bridge_dataset-train.tfrecord-00847-of-01024",
+    "bridge_dataset-train.tfrecord-00844-of-01024",
+    "bridge_dataset-train.tfrecord-00835-of-01024",
+    "bridge_dataset-train.tfrecord-00841-of-01024",
+    "bridge_dataset-train.tfrecord-00849-of-01024",
+    "bridge_dataset-train.tfrecord-00853-of-01024",
+    "bridge_dataset-train.tfrecord-00851-of-01024",
+    "bridge_dataset-train.tfrecord-00855-of-01024",
+    "bridge_dataset-train.tfrecord-00848-of-01024",
+    "bridge_dataset-train.tfrecord-00856-of-01024",
+    "bridge_dataset-train.tfrecord-00852-of-01024",
+    "bridge_dataset-train.tfrecord-00861-of-01024",
+    "bridge_dataset-train.tfrecord-00854-of-01024",
+    "bridge_dataset-train.tfrecord-00858-of-01024",
+    "bridge_dataset-train.tfrecord-00867-of-01024",
+    "bridge_dataset-train.tfrecord-00860-of-01024",
+    "bridge_dataset-train.tfrecord-00857-of-01024",
+    "bridge_dataset-train.tfrecord-00862-of-01024",
+    "bridge_dataset-train.tfrecord-00868-of-01024",
+    "bridge_dataset-train.tfrecord-00865-of-01024",
+    "bridge_dataset-train.tfrecord-00863-of-01024",
+    "bridge_dataset-train.tfrecord-00877-of-01024",
+    "bridge_dataset-train.tfrecord-00878-of-01024",
+    "bridge_dataset-train.tfrecord-00885-of-01024",
+    "bridge_dataset-train.tfrecord-00873-of-01024",
+    "bridge_dataset-train.tfrecord-00872-of-01024",
+    "bridge_dataset-train.tfrecord-00879-of-01024",
+    "bridge_dataset-train.tfrecord-00871-of-01024",
+    "bridge_dataset-train.tfrecord-00866-of-01024",
+    "bridge_dataset-train.tfrecord-00869-of-01024",
+    "bridge_dataset-train.tfrecord-00880-of-01024",
+    "bridge_dataset-train.tfrecord-00886-of-01024",
+    "bridge_dataset-train.tfrecord-00883-of-01024",
+    "bridge_dataset-train.tfrecord-00882-of-01024",
+    "bridge_dataset-train.tfrecord-00881-of-01024",
+    "bridge_dataset-train.tfrecord-00884-of-01024",
+    "bridge_dataset-train.tfrecord-00874-of-01024",
+    "bridge_dataset-train.tfrecord-00888-of-01024",
+    "bridge_dataset-train.tfrecord-00894-of-01024",
+    "bridge_dataset-train.tfrecord-00889-of-01024",
+    "bridge_dataset-train.tfrecord-00895-of-01024",
+    "bridge_dataset-train.tfrecord-00892-of-01024",
+    "bridge_dataset-train.tfrecord-00899-of-01024",
+    "bridge_dataset-train.tfrecord-00901-of-01024",
+    "bridge_dataset-train.tfrecord-00893-of-01024",
+    "bridge_dataset-train.tfrecord-00898-of-01024",
+    "bridge_dataset-train.tfrecord-00904-of-01024",
+    "bridge_dataset-train.tfrecord-00907-of-01024",
+    "bridge_dataset-train.tfrecord-00896-of-01024",
+    "bridge_dataset-train.tfrecord-00908-of-01024",
+    "bridge_dataset-train.tfrecord-00911-of-01024",
+    "bridge_dataset-train.tfrecord-00910-of-01024",
+    "bridge_dataset-train.tfrecord-00912-of-01024",
+    "bridge_dataset-train.tfrecord-00909-of-01024",
+    "bridge_dataset-train.tfrecord-00902-of-01024",
+    "bridge_dataset-train.tfrecord-00914-of-01024",
+    "bridge_dataset-train.tfrecord-00925-of-01024",
+    "bridge_dataset-train.tfrecord-00922-of-01024",
+    "bridge_dataset-train.tfrecord-00921-of-01024",
+    "bridge_dataset-train.tfrecord-00917-of-01024",
+    "bridge_dataset-train.tfrecord-00915-of-01024",
+    "bridge_dataset-train.tfrecord-00913-of-01024",
+    "bridge_dataset-train.tfrecord-00920-of-01024",
+    "bridge_dataset-train.tfrecord-00916-of-01024",
+    "bridge_dataset-train.tfrecord-00926-of-01024",
+    "bridge_dataset-train.tfrecord-00928-of-01024",
+    "bridge_dataset-train.tfrecord-00929-of-01024",
+    "bridge_dataset-train.tfrecord-00927-of-01024",
+    "bridge_dataset-train.tfrecord-00924-of-01024",
+    "bridge_dataset-train.tfrecord-00942-of-01024",
+    "bridge_dataset-train.tfrecord-00931-of-01024",
+    "bridge_dataset-train.tfrecord-00933-of-01024",
+    "bridge_dataset-train.tfrecord-00932-of-01024",
+    "bridge_dataset-train.tfrecord-00934-of-01024",
+    "bridge_dataset-train.tfrecord-00940-of-01024",
+    "bridge_dataset-train.tfrecord-00937-of-01024",
+    "bridge_dataset-train.tfrecord-00944-of-01024",
+    "bridge_dataset-train.tfrecord-00943-of-01024",
+    "bridge_dataset-train.tfrecord-00945-of-01024",
+    "bridge_dataset-train.tfrecord-00946-of-01024",
+    "bridge_dataset-train.tfrecord-00948-of-01024",
+    "bridge_dataset-train.tfrecord-00947-of-01024",
+    "bridge_dataset-train.tfrecord-00953-of-01024",
+    "bridge_dataset-train.tfrecord-00949-of-01024",
+    "bridge_dataset-train.tfrecord-00958-of-01024",
+    "bridge_dataset-train.tfrecord-00951-of-01024",
+    "bridge_dataset-train.tfrecord-00950-of-01024",
+    "bridge_dataset-train.tfrecord-00955-of-01024",
+    "bridge_dataset-train.tfrecord-00957-of-01024",
+    "bridge_dataset-train.tfrecord-00959-of-01024",
+    "bridge_dataset-train.tfrecord-00962-of-01024",
+    "bridge_dataset-train.tfrecord-00960-of-01024",
+    "bridge_dataset-train.tfrecord-00961-of-01024",
+    "bridge_dataset-train.tfrecord-00956-of-01024",
+    "bridge_dataset-train.tfrecord-00964-of-01024",
+    "bridge_dataset-train.tfrecord-00952-of-01024",
+    "bridge_dataset-train.tfrecord-00963-of-01024",
+    "bridge_dataset-train.tfrecord-00975-of-01024",
+    "bridge_dataset-train.tfrecord-00965-of-01024",
+    "bridge_dataset-train.tfrecord-00968-of-01024",
+    "bridge_dataset-train.tfrecord-00971-of-01024",
+    "bridge_dataset-train.tfrecord-00970-of-01024",
+    "bridge_dataset-train.tfrecord-00967-of-01024",
+    "bridge_dataset-train.tfrecord-00972-of-01024",
+    "bridge_dataset-train.tfrecord-00969-of-01024",
+    "bridge_dataset-train.tfrecord-00979-of-01024",
+    "bridge_dataset-train.tfrecord-00978-of-01024",
+    "bridge_dataset-train.tfrecord-00974-of-01024",
+    "bridge_dataset-train.tfrecord-00980-of-01024",
+    "bridge_dataset-train.tfrecord-00973-of-01024",
+    "bridge_dataset-train.tfrecord-00976-of-01024",
+    "bridge_dataset-train.tfrecord-00977-of-01024",
+    "bridge_dataset-train.tfrecord-00981-of-01024",
+    "bridge_dataset-train.tfrecord-00985-of-01024",
+    "bridge_dataset-train.tfrecord-00986-of-01024",
+    "bridge_dataset-train.tfrecord-00984-of-01024",
+    "bridge_dataset-train.tfrecord-00989-of-01024",
+    "bridge_dataset-train.tfrecord-00983-of-01024",
+    "bridge_dataset-train.tfrecord-00990-of-01024",
+    "bridge_dataset-train.tfrecord-00988-of-01024",
+    "bridge_dataset-train.tfrecord-00982-of-01024",
+    "bridge_dataset-train.tfrecord-00992-of-01024",
+    "bridge_dataset-train.tfrecord-00987-of-01024",
+    "bridge_dataset-train.tfrecord-00991-of-01024",
+    "bridge_dataset-train.tfrecord-00997-of-01024",
+    "bridge_dataset-train.tfrecord-00994-of-01024",
+    "bridge_dataset-train.tfrecord-00993-of-01024",
+    "bridge_dataset-train.tfrecord-01000-of-01024",
+    "bridge_dataset-train.tfrecord-00996-of-01024",
+    "bridge_dataset-train.tfrecord-01003-of-01024",
+    "bridge_dataset-train.tfrecord-00995-of-01024",
+    "bridge_dataset-train.tfrecord-00998-of-01024",
+    "bridge_dataset-train.tfrecord-01005-of-01024",
+    "bridge_dataset-train.tfrecord-01001-of-01024",
+    "bridge_dataset-train.tfrecord-01004-of-01024",
+    "bridge_dataset-train.tfrecord-01011-of-01024",
+    "bridge_dataset-train.tfrecord-00999-of-01024",
+    "bridge_dataset-train.tfrecord-01009-of-01024",
+    "bridge_dataset-train.tfrecord-01006-of-01024",
+    "bridge_dataset-train.tfrecord-01007-of-01024",
+    "bridge_dataset-train.tfrecord-01013-of-01024",
+    "bridge_dataset-train.tfrecord-01010-of-01024",
+    "bridge_dataset-train.tfrecord-01018-of-01024",
+    "bridge_dataset-train.tfrecord-01017-of-01024",
+    "bridge_dataset-train.tfrecord-01023-of-01024",
+    "bridge_dataset-train.tfrecord-01020-of-01024",
+    "bridge_dataset-train.tfrecord-01012-of-01024",
+    "bridge_dataset-train.tfrecord-01022-of-01024",
+    "bridge_dataset-train.tfrecord-01015-of-01024",
+    "bridge_dataset-train.tfrecord-01016-of-01024",
+    "bridge_dataset-train.tfrecord-01021-of-01024"
+  ],
+  "kept": [
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00002-of-01024",
+      "remote_index": 2,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00000-of-pending",
+      "bytes": 117475363,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00010-of-01024",
+      "remote_index": 10,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00001-of-pending",
+      "bytes": 111551190,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "exact_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00011-of-01024",
+      "remote_index": 11,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00002-of-pending",
+      "bytes": 126922376,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00014-of-01024",
+      "remote_index": 14,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00003-of-pending",
+      "bytes": 115143209,
+      "shard_length": 52,
+      "hits": 3,
+      "levels": [
+        "exact_t1",
+        "near_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00017-of-01024",
+      "remote_index": 17,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00004-of-pending",
+      "bytes": 115292696,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00021-of-01024",
+      "remote_index": 21,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00005-of-pending",
+      "bytes": 109936605,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "exact_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00024-of-01024",
+      "remote_index": 24,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00006-of-pending",
+      "bytes": 129514051,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00026-of-01024",
+      "remote_index": 26,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00007-of-pending",
+      "bytes": 107853533,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00040-of-01024",
+      "remote_index": 40,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00008-of-pending",
+      "bytes": 101871368,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00042-of-01024",
+      "remote_index": 42,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00009-of-pending",
+      "bytes": 110487316,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00034-of-01024",
+      "remote_index": 34,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00010-of-pending",
+      "bytes": 115588132,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00043-of-01024",
+      "remote_index": 43,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00011-of-pending",
+      "bytes": 114121548,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00036-of-01024",
+      "remote_index": 36,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00012-of-pending",
+      "bytes": 111635121,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "exact_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00062-of-01024",
+      "remote_index": 62,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00013-of-pending",
+      "bytes": 102700624,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00056-of-01024",
+      "remote_index": 56,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00014-of-pending",
+      "bytes": 94805203,
+      "shard_length": 52,
+      "hits": 3,
+      "levels": [
+        "near_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00052-of-01024",
+      "remote_index": 52,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00015-of-pending",
+      "bytes": 112459961,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00063-of-01024",
+      "remote_index": 63,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00016-of-pending",
+      "bytes": 121909763,
+      "shard_length": 51,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00058-of-01024",
+      "remote_index": 58,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00017-of-pending",
+      "bytes": 112130164,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00076-of-01024",
+      "remote_index": 76,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00018-of-pending",
+      "bytes": 98900541,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00066-of-01024",
+      "remote_index": 66,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00019-of-pending",
+      "bytes": 112787482,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00077-of-01024",
+      "remote_index": 77,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00020-of-pending",
+      "bytes": 119356666,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00083-of-01024",
+      "remote_index": 83,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00021-of-pending",
+      "bytes": 111219692,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00075-of-01024",
+      "remote_index": 75,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00022-of-pending",
+      "bytes": 111973179,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00073-of-01024",
+      "remote_index": 73,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00023-of-pending",
+      "bytes": 123801297,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00067-of-01024",
+      "remote_index": 67,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00024-of-pending",
+      "bytes": 124592380,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00079-of-01024",
+      "remote_index": 79,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00025-of-pending",
+      "bytes": 106210357,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00087-of-01024",
+      "remote_index": 87,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00026-of-pending",
+      "bytes": 100365611,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00090-of-01024",
+      "remote_index": 90,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00027-of-pending",
+      "bytes": 100492086,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00097-of-01024",
+      "remote_index": 97,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00028-of-pending",
+      "bytes": 114713464,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00092-of-01024",
+      "remote_index": 92,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00029-of-pending",
+      "bytes": 121757306,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00093-of-01024",
+      "remote_index": 93,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00030-of-pending",
+      "bytes": 123610946,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00096-of-01024",
+      "remote_index": 96,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00031-of-pending",
+      "bytes": 120390488,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "exact_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00110-of-01024",
+      "remote_index": 110,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00032-of-pending",
+      "bytes": 113645933,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00107-of-01024",
+      "remote_index": 107,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00033-of-pending",
+      "bytes": 127045105,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00121-of-01024",
+      "remote_index": 121,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00034-of-pending",
+      "bytes": 124346563,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00126-of-01024",
+      "remote_index": 126,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00035-of-pending",
+      "bytes": 107688547,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "exact_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00133-of-01024",
+      "remote_index": 133,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00036-of-pending",
+      "bytes": 106033051,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00137-of-01024",
+      "remote_index": 137,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00037-of-pending",
+      "bytes": 112008312,
+      "shard_length": 51,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00135-of-01024",
+      "remote_index": 135,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00038-of-pending",
+      "bytes": 96421209,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00141-of-01024",
+      "remote_index": 141,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00039-of-pending",
+      "bytes": 109877047,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00139-of-01024",
+      "remote_index": 139,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00040-of-pending",
+      "bytes": 116217403,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00142-of-01024",
+      "remote_index": 142,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00041-of-pending",
+      "bytes": 127042263,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00146-of-01024",
+      "remote_index": 146,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00042-of-pending",
+      "bytes": 124959105,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00150-of-01024",
+      "remote_index": 150,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00043-of-pending",
+      "bytes": 110009700,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00147-of-01024",
+      "remote_index": 147,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00044-of-pending",
+      "bytes": 121920494,
+      "shard_length": 52,
+      "hits": 3,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00144-of-01024",
+      "remote_index": 144,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00045-of-pending",
+      "bytes": 121286244,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00153-of-01024",
+      "remote_index": 153,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00046-of-pending",
+      "bytes": 109406250,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "exact_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00165-of-01024",
+      "remote_index": 165,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00047-of-pending",
+      "bytes": 106506834,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00160-of-01024",
+      "remote_index": 160,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00048-of-pending",
+      "bytes": 111652747,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00164-of-01024",
+      "remote_index": 164,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00049-of-pending",
+      "bytes": 113831548,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "exact_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00174-of-01024",
+      "remote_index": 174,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00050-of-pending",
+      "bytes": 102161193,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00171-of-01024",
+      "remote_index": 171,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00051-of-pending",
+      "bytes": 113956305,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00176-of-01024",
+      "remote_index": 176,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00052-of-pending",
+      "bytes": 125222143,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00175-of-01024",
+      "remote_index": 175,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00053-of-pending",
+      "bytes": 122445470,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00177-of-01024",
+      "remote_index": 177,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00054-of-pending",
+      "bytes": 119831022,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00188-of-01024",
+      "remote_index": 188,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00055-of-pending",
+      "bytes": 107756299,
+      "shard_length": 52,
+      "hits": 3,
+      "levels": [
+        "exact_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00203-of-01024",
+      "remote_index": 203,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00056-of-pending",
+      "bytes": 96228163,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00193-of-01024",
+      "remote_index": 193,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00057-of-pending",
+      "bytes": 113907609,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00190-of-01024",
+      "remote_index": 190,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00058-of-pending",
+      "bytes": 117881588,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "exact_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00202-of-01024",
+      "remote_index": 202,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00059-of-pending",
+      "bytes": 105668250,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00210-of-01024",
+      "remote_index": 210,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00060-of-pending",
+      "bytes": 124044251,
+      "shard_length": 51,
+      "hits": 2,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00207-of-01024",
+      "remote_index": 207,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00061-of-pending",
+      "bytes": 113931183,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00212-of-01024",
+      "remote_index": 212,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00062-of-pending",
+      "bytes": 121360700,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00221-of-01024",
+      "remote_index": 221,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00063-of-pending",
+      "bytes": 113164294,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00208-of-01024",
+      "remote_index": 208,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00064-of-pending",
+      "bytes": 115757750,
+      "shard_length": 52,
+      "hits": 4,
+      "levels": [
+        "exact_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00213-of-01024",
+      "remote_index": 213,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00065-of-pending",
+      "bytes": 117878559,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00219-of-01024",
+      "remote_index": 219,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00066-of-pending",
+      "bytes": 109243913,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00222-of-01024",
+      "remote_index": 222,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00067-of-pending",
+      "bytes": 126362670,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00224-of-01024",
+      "remote_index": 224,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00068-of-pending",
+      "bytes": 106151300,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00223-of-01024",
+      "remote_index": 223,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00069-of-pending",
+      "bytes": 109120449,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00230-of-01024",
+      "remote_index": 230,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00070-of-pending",
+      "bytes": 115527138,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00226-of-01024",
+      "remote_index": 226,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00071-of-pending",
+      "bytes": 120387024,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00234-of-01024",
+      "remote_index": 234,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00072-of-pending",
+      "bytes": 109068946,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "exact_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00240-of-01024",
+      "remote_index": 240,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00073-of-pending",
+      "bytes": 101534054,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00245-of-01024",
+      "remote_index": 245,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00074-of-pending",
+      "bytes": 101358378,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "exact_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00247-of-01024",
+      "remote_index": 247,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00075-of-pending",
+      "bytes": 106825578,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00250-of-01024",
+      "remote_index": 250,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00076-of-pending",
+      "bytes": 102668892,
+      "shard_length": 52,
+      "hits": 3,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00248-of-01024",
+      "remote_index": 248,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00077-of-pending",
+      "bytes": 118149977,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "exact_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00260-of-01024",
+      "remote_index": 260,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00078-of-pending",
+      "bytes": 128940228,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00253-of-01024",
+      "remote_index": 253,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00079-of-pending",
+      "bytes": 123643317,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00261-of-01024",
+      "remote_index": 261,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00080-of-pending",
+      "bytes": 122162422,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00259-of-01024",
+      "remote_index": 259,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00081-of-pending",
+      "bytes": 115514988,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00269-of-01024",
+      "remote_index": 269,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00082-of-pending",
+      "bytes": 110897710,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00263-of-01024",
+      "remote_index": 263,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00083-of-pending",
+      "bytes": 115102061,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00267-of-01024",
+      "remote_index": 267,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00084-of-pending",
+      "bytes": 116459685,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00266-of-01024",
+      "remote_index": 266,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00085-of-pending",
+      "bytes": 145607691,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00274-of-01024",
+      "remote_index": 274,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00086-of-pending",
+      "bytes": 113180072,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "exact_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00278-of-01024",
+      "remote_index": 278,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00087-of-pending",
+      "bytes": 113576720,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00276-of-01024",
+      "remote_index": 276,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00088-of-pending",
+      "bytes": 118649958,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00279-of-01024",
+      "remote_index": 279,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00089-of-pending",
+      "bytes": 107854816,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "exact_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00283-of-01024",
+      "remote_index": 283,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00090-of-pending",
+      "bytes": 127967202,
+      "shard_length": 51,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00293-of-01024",
+      "remote_index": 293,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00091-of-pending",
+      "bytes": 121302337,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00300-of-01024",
+      "remote_index": 300,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00092-of-pending",
+      "bytes": 118196707,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00294-of-01024",
+      "remote_index": 294,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00093-of-pending",
+      "bytes": 124305133,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00313-of-01024",
+      "remote_index": 313,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00094-of-pending",
+      "bytes": 127924193,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00311-of-01024",
+      "remote_index": 311,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00095-of-pending",
+      "bytes": 117731087,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00319-of-01024",
+      "remote_index": 319,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00096-of-pending",
+      "bytes": 109938371,
+      "shard_length": 51,
+      "hits": 2,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00320-of-01024",
+      "remote_index": 320,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00097-of-pending",
+      "bytes": 102277947,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00324-of-01024",
+      "remote_index": 324,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00098-of-pending",
+      "bytes": 130152241,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00332-of-01024",
+      "remote_index": 332,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00099-of-pending",
+      "bytes": 115917516,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00326-of-01024",
+      "remote_index": 326,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00100-of-pending",
+      "bytes": 122779675,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00328-of-01024",
+      "remote_index": 328,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00101-of-pending",
+      "bytes": 110527390,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00336-of-01024",
+      "remote_index": 336,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00102-of-pending",
+      "bytes": 116110389,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "exact_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00340-of-01024",
+      "remote_index": 340,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00103-of-pending",
+      "bytes": 117109771,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00338-of-01024",
+      "remote_index": 338,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00104-of-pending",
+      "bytes": 120217357,
+      "shard_length": 51,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00335-of-01024",
+      "remote_index": 335,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00105-of-pending",
+      "bytes": 132041948,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00337-of-01024",
+      "remote_index": 337,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00106-of-pending",
+      "bytes": 111543775,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00348-of-01024",
+      "remote_index": 348,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00107-of-pending",
+      "bytes": 127097396,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00351-of-01024",
+      "remote_index": 351,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00108-of-pending",
+      "bytes": 107168435,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00361-of-01024",
+      "remote_index": 361,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00109-of-pending",
+      "bytes": 114804683,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00355-of-01024",
+      "remote_index": 355,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00110-of-pending",
+      "bytes": 101764796,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00356-of-01024",
+      "remote_index": 356,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00111-of-pending",
+      "bytes": 127267815,
+      "shard_length": 51,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00354-of-01024",
+      "remote_index": 354,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00112-of-pending",
+      "bytes": 107392107,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00353-of-01024",
+      "remote_index": 353,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00113-of-pending",
+      "bytes": 108286614,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00369-of-01024",
+      "remote_index": 369,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00114-of-pending",
+      "bytes": 122662568,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00372-of-01024",
+      "remote_index": 372,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00115-of-pending",
+      "bytes": 109230483,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "exact_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00373-of-01024",
+      "remote_index": 373,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00116-of-pending",
+      "bytes": 128402863,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00386-of-01024",
+      "remote_index": 386,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00117-of-pending",
+      "bytes": 107987617,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00391-of-01024",
+      "remote_index": 391,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00118-of-pending",
+      "bytes": 112566458,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00388-of-01024",
+      "remote_index": 388,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00119-of-pending",
+      "bytes": 117091509,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00392-of-01024",
+      "remote_index": 392,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00120-of-pending",
+      "bytes": 107487814,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00404-of-01024",
+      "remote_index": 404,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00121-of-pending",
+      "bytes": 107494032,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00398-of-01024",
+      "remote_index": 398,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00122-of-pending",
+      "bytes": 126490110,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00399-of-01024",
+      "remote_index": 399,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00123-of-pending",
+      "bytes": 142715824,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00405-of-01024",
+      "remote_index": 405,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00124-of-pending",
+      "bytes": 109199795,
+      "shard_length": 52,
+      "hits": 3,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00418-of-01024",
+      "remote_index": 418,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00125-of-pending",
+      "bytes": 114256030,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00415-of-01024",
+      "remote_index": 415,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00126-of-pending",
+      "bytes": 112431302,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00421-of-01024",
+      "remote_index": 421,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00127-of-pending",
+      "bytes": 124252404,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00423-of-01024",
+      "remote_index": 423,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00128-of-pending",
+      "bytes": 127037964,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00424-of-01024",
+      "remote_index": 424,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00129-of-pending",
+      "bytes": 116461867,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00431-of-01024",
+      "remote_index": 431,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00130-of-pending",
+      "bytes": 97266512,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00425-of-01024",
+      "remote_index": 425,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00131-of-pending",
+      "bytes": 121938546,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00435-of-01024",
+      "remote_index": 435,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00132-of-pending",
+      "bytes": 119461923,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "exact_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00434-of-01024",
+      "remote_index": 434,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00133-of-pending",
+      "bytes": 135426378,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00437-of-01024",
+      "remote_index": 437,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00134-of-pending",
+      "bytes": 111615784,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00443-of-01024",
+      "remote_index": 443,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00135-of-pending",
+      "bytes": 108378037,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00438-of-01024",
+      "remote_index": 438,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00136-of-pending",
+      "bytes": 119946190,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00448-of-01024",
+      "remote_index": 448,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00137-of-pending",
+      "bytes": 100166443,
+      "shard_length": 51,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00444-of-01024",
+      "remote_index": 444,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00138-of-pending",
+      "bytes": 134246581,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00450-of-01024",
+      "remote_index": 450,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00139-of-pending",
+      "bytes": 116000643,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00453-of-01024",
+      "remote_index": 453,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00140-of-pending",
+      "bytes": 110951939,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00455-of-01024",
+      "remote_index": 455,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00141-of-pending",
+      "bytes": 108551149,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00456-of-01024",
+      "remote_index": 456,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00142-of-pending",
+      "bytes": 133768932,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00461-of-01024",
+      "remote_index": 461,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00143-of-pending",
+      "bytes": 118660302,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00463-of-01024",
+      "remote_index": 463,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00144-of-pending",
+      "bytes": 113200419,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00467-of-01024",
+      "remote_index": 467,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00145-of-pending",
+      "bytes": 110197754,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00465-of-01024",
+      "remote_index": 465,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00146-of-pending",
+      "bytes": 116343055,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00468-of-01024",
+      "remote_index": 468,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00147-of-pending",
+      "bytes": 114181564,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00475-of-01024",
+      "remote_index": 475,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00148-of-pending",
+      "bytes": 127777677,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "exact_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00478-of-01024",
+      "remote_index": 478,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00149-of-pending",
+      "bytes": 102072257,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00482-of-01024",
+      "remote_index": 482,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00150-of-pending",
+      "bytes": 105368864,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "exact_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00486-of-01024",
+      "remote_index": 486,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00151-of-pending",
+      "bytes": 134451982,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "exact_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00490-of-01024",
+      "remote_index": 490,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00152-of-pending",
+      "bytes": 97602954,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00491-of-01024",
+      "remote_index": 491,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00153-of-pending",
+      "bytes": 108826430,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00493-of-01024",
+      "remote_index": 493,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00154-of-pending",
+      "bytes": 119732948,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "exact_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00503-of-01024",
+      "remote_index": 503,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00155-of-pending",
+      "bytes": 102762097,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00506-of-01024",
+      "remote_index": 506,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00156-of-pending",
+      "bytes": 113845628,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00500-of-01024",
+      "remote_index": 500,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00157-of-pending",
+      "bytes": 117501935,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00499-of-01024",
+      "remote_index": 499,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00158-of-pending",
+      "bytes": 115391775,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "exact_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00505-of-01024",
+      "remote_index": 505,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00159-of-pending",
+      "bytes": 122108642,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00507-of-01024",
+      "remote_index": 507,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00160-of-pending",
+      "bytes": 107814206,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00510-of-01024",
+      "remote_index": 510,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00161-of-pending",
+      "bytes": 115149005,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00521-of-01024",
+      "remote_index": 521,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00162-of-pending",
+      "bytes": 125270554,
+      "shard_length": 51,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00522-of-01024",
+      "remote_index": 522,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00163-of-pending",
+      "bytes": 120859050,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00523-of-01024",
+      "remote_index": 523,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00164-of-pending",
+      "bytes": 109415438,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00532-of-01024",
+      "remote_index": 532,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00165-of-pending",
+      "bytes": 118291596,
+      "shard_length": 52,
+      "hits": 3,
+      "levels": [
+        "near_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00540-of-01024",
+      "remote_index": 540,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00166-of-pending",
+      "bytes": 118584966,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00541-of-01024",
+      "remote_index": 541,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00167-of-pending",
+      "bytes": 100851835,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "exact_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00538-of-01024",
+      "remote_index": 538,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00168-of-pending",
+      "bytes": 113690851,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00543-of-01024",
+      "remote_index": 543,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00169-of-pending",
+      "bytes": 110046838,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00549-of-01024",
+      "remote_index": 549,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00170-of-pending",
+      "bytes": 122173552,
+      "shard_length": 52,
+      "hits": 3,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00545-of-01024",
+      "remote_index": 545,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00171-of-pending",
+      "bytes": 103262459,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00552-of-01024",
+      "remote_index": 552,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00172-of-pending",
+      "bytes": 91737621,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00558-of-01024",
+      "remote_index": 558,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00173-of-pending",
+      "bytes": 98842311,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00557-of-01024",
+      "remote_index": 557,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00174-of-pending",
+      "bytes": 114111560,
+      "shard_length": 51,
+      "hits": 2,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00560-of-01024",
+      "remote_index": 560,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00175-of-pending",
+      "bytes": 121992345,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "exact_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00556-of-01024",
+      "remote_index": 556,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00176-of-pending",
+      "bytes": 109252784,
+      "shard_length": 52,
+      "hits": 3,
+      "levels": [
+        "near_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00559-of-01024",
+      "remote_index": 559,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00177-of-pending",
+      "bytes": 113621996,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00561-of-01024",
+      "remote_index": 561,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00178-of-pending",
+      "bytes": 119504708,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00572-of-01024",
+      "remote_index": 572,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00179-of-pending",
+      "bytes": 124964687,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00577-of-01024",
+      "remote_index": 577,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00180-of-pending",
+      "bytes": 101953510,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00576-of-01024",
+      "remote_index": 576,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00181-of-pending",
+      "bytes": 122306428,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00586-of-01024",
+      "remote_index": 586,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00182-of-pending",
+      "bytes": 100239019,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00581-of-01024",
+      "remote_index": 581,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00183-of-pending",
+      "bytes": 125291381,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00588-of-01024",
+      "remote_index": 588,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00184-of-pending",
+      "bytes": 107569532,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "exact_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00587-of-01024",
+      "remote_index": 587,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00185-of-pending",
+      "bytes": 114450128,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00585-of-01024",
+      "remote_index": 585,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00186-of-pending",
+      "bytes": 114523394,
+      "shard_length": 52,
+      "hits": 4,
+      "levels": [
+        "near_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00598-of-01024",
+      "remote_index": 598,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00187-of-pending",
+      "bytes": 113561381,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "exact_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00596-of-01024",
+      "remote_index": 596,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00188-of-pending",
+      "bytes": 117202326,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00592-of-01024",
+      "remote_index": 592,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00189-of-pending",
+      "bytes": 112887656,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00593-of-01024",
+      "remote_index": 593,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00190-of-pending",
+      "bytes": 110417504,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00601-of-01024",
+      "remote_index": 601,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00191-of-pending",
+      "bytes": 120772597,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00607-of-01024",
+      "remote_index": 607,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00192-of-pending",
+      "bytes": 97777644,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00602-of-01024",
+      "remote_index": 602,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00193-of-pending",
+      "bytes": 105937193,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00604-of-01024",
+      "remote_index": 604,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00194-of-pending",
+      "bytes": 118270740,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "exact_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00618-of-01024",
+      "remote_index": 618,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00195-of-pending",
+      "bytes": 96627166,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00622-of-01024",
+      "remote_index": 622,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00196-of-pending",
+      "bytes": 106374042,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00616-of-01024",
+      "remote_index": 616,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00197-of-pending",
+      "bytes": 107793950,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00620-of-01024",
+      "remote_index": 620,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00198-of-pending",
+      "bytes": 110896833,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00625-of-01024",
+      "remote_index": 625,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00199-of-pending",
+      "bytes": 105224121,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00623-of-01024",
+      "remote_index": 623,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00200-of-pending",
+      "bytes": 115160988,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "exact_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00624-of-01024",
+      "remote_index": 624,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00201-of-pending",
+      "bytes": 130127661,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00635-of-01024",
+      "remote_index": 635,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00202-of-pending",
+      "bytes": 105225314,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00634-of-01024",
+      "remote_index": 634,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00203-of-pending",
+      "bytes": 98846202,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00633-of-01024",
+      "remote_index": 633,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00204-of-pending",
+      "bytes": 118067967,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00638-of-01024",
+      "remote_index": 638,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00205-of-pending",
+      "bytes": 125173124,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00643-of-01024",
+      "remote_index": 643,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00206-of-pending",
+      "bytes": 120592038,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00641-of-01024",
+      "remote_index": 641,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00207-of-pending",
+      "bytes": 110519691,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00646-of-01024",
+      "remote_index": 646,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00208-of-pending",
+      "bytes": 105118977,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00640-of-01024",
+      "remote_index": 640,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00209-of-pending",
+      "bytes": 111294812,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00649-of-01024",
+      "remote_index": 649,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00210-of-pending",
+      "bytes": 108999147,
+      "shard_length": 51,
+      "hits": 1,
+      "levels": [
+        "exact_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00648-of-01024",
+      "remote_index": 648,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00211-of-pending",
+      "bytes": 117317251,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00652-of-01024",
+      "remote_index": 652,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00212-of-pending",
+      "bytes": 102658801,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "exact_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00661-of-01024",
+      "remote_index": 661,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00213-of-pending",
+      "bytes": 98493365,
+      "shard_length": 52,
+      "hits": 3,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00657-of-01024",
+      "remote_index": 657,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00214-of-pending",
+      "bytes": 112464456,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00665-of-01024",
+      "remote_index": 665,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00215-of-pending",
+      "bytes": 113330104,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00660-of-01024",
+      "remote_index": 660,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00216-of-pending",
+      "bytes": 141952154,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00663-of-01024",
+      "remote_index": 663,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00217-of-pending",
+      "bytes": 125039940,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00673-of-01024",
+      "remote_index": 673,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00218-of-pending",
+      "bytes": 104894859,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00672-of-01024",
+      "remote_index": 672,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00219-of-pending",
+      "bytes": 89798238,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "exact_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00674-of-01024",
+      "remote_index": 674,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00220-of-pending",
+      "bytes": 100346883,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00677-of-01024",
+      "remote_index": 677,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00221-of-pending",
+      "bytes": 112262631,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00685-of-01024",
+      "remote_index": 685,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00222-of-pending",
+      "bytes": 108019923,
+      "shard_length": 51,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00678-of-01024",
+      "remote_index": 678,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00223-of-pending",
+      "bytes": 124320971,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00686-of-01024",
+      "remote_index": 686,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00224-of-pending",
+      "bytes": 107105543,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00681-of-01024",
+      "remote_index": 681,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00225-of-pending",
+      "bytes": 118322787,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00687-of-01024",
+      "remote_index": 687,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00226-of-pending",
+      "bytes": 117688692,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00688-of-01024",
+      "remote_index": 688,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00227-of-pending",
+      "bytes": 119781899,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00695-of-01024",
+      "remote_index": 695,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00228-of-pending",
+      "bytes": 112730956,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00699-of-01024",
+      "remote_index": 699,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00229-of-pending",
+      "bytes": 124476279,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00709-of-01024",
+      "remote_index": 709,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00230-of-pending",
+      "bytes": 113127955,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00700-of-01024",
+      "remote_index": 700,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00231-of-pending",
+      "bytes": 131001693,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00708-of-01024",
+      "remote_index": 708,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00232-of-pending",
+      "bytes": 121180382,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00717-of-01024",
+      "remote_index": 717,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00233-of-pending",
+      "bytes": 108825942,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00714-of-01024",
+      "remote_index": 714,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00234-of-pending",
+      "bytes": 120555802,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00728-of-01024",
+      "remote_index": 728,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00235-of-pending",
+      "bytes": 108942529,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00733-of-01024",
+      "remote_index": 733,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00236-of-pending",
+      "bytes": 109205562,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00735-of-01024",
+      "remote_index": 735,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00237-of-pending",
+      "bytes": 121277781,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00743-of-01024",
+      "remote_index": 743,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00238-of-pending",
+      "bytes": 107317113,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00746-of-01024",
+      "remote_index": 746,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00239-of-pending",
+      "bytes": 98421075,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00740-of-01024",
+      "remote_index": 740,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00240-of-pending",
+      "bytes": 111061749,
+      "shard_length": 51,
+      "hits": 2,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00753-of-01024",
+      "remote_index": 753,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00241-of-pending",
+      "bytes": 110805757,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00759-of-01024",
+      "remote_index": 759,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00242-of-pending",
+      "bytes": 122319997,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "exact_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00758-of-01024",
+      "remote_index": 758,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00243-of-pending",
+      "bytes": 110685589,
+      "shard_length": 51,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00752-of-01024",
+      "remote_index": 752,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00244-of-pending",
+      "bytes": 135872029,
+      "shard_length": 52,
+      "hits": 3,
+      "levels": [
+        "near_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00755-of-01024",
+      "remote_index": 755,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00245-of-pending",
+      "bytes": 123535760,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00765-of-01024",
+      "remote_index": 765,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00246-of-pending",
+      "bytes": 99372163,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00763-of-01024",
+      "remote_index": 763,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00247-of-pending",
+      "bytes": 115577103,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00761-of-01024",
+      "remote_index": 761,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00248-of-pending",
+      "bytes": 113433760,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00766-of-01024",
+      "remote_index": 766,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00249-of-pending",
+      "bytes": 113401242,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00772-of-01024",
+      "remote_index": 772,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00250-of-pending",
+      "bytes": 114890708,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00775-of-01024",
+      "remote_index": 775,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00251-of-pending",
+      "bytes": 108902785,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00776-of-01024",
+      "remote_index": 776,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00252-of-pending",
+      "bytes": 113354478,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00782-of-01024",
+      "remote_index": 782,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00253-of-pending",
+      "bytes": 117192928,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00777-of-01024",
+      "remote_index": 777,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00254-of-pending",
+      "bytes": 111330344,
+      "shard_length": 51,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00789-of-01024",
+      "remote_index": 789,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00255-of-pending",
+      "bytes": 112173403,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00785-of-01024",
+      "remote_index": 785,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00256-of-pending",
+      "bytes": 117227056,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00793-of-01024",
+      "remote_index": 793,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00257-of-pending",
+      "bytes": 123447906,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00791-of-01024",
+      "remote_index": 791,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00258-of-pending",
+      "bytes": 114931221,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00798-of-01024",
+      "remote_index": 798,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00259-of-pending",
+      "bytes": 115021885,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00802-of-01024",
+      "remote_index": 802,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00260-of-pending",
+      "bytes": 101718685,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00797-of-01024",
+      "remote_index": 797,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00261-of-pending",
+      "bytes": 112994080,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00801-of-01024",
+      "remote_index": 801,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00262-of-pending",
+      "bytes": 111990179,
+      "shard_length": 52,
+      "hits": 3,
+      "levels": [
+        "exact_t1",
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00807-of-01024",
+      "remote_index": 807,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00263-of-pending",
+      "bytes": 96591080,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00814-of-01024",
+      "remote_index": 814,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00264-of-pending",
+      "bytes": 99719196,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00809-of-01024",
+      "remote_index": 809,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00265-of-pending",
+      "bytes": 131005694,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00813-of-01024",
+      "remote_index": 813,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00266-of-pending",
+      "bytes": 111436429,
+      "shard_length": 51,
+      "hits": 2,
+      "levels": [
+        "near_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00818-of-01024",
+      "remote_index": 818,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00267-of-pending",
+      "bytes": 109787521,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00827-of-01024",
+      "remote_index": 827,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00268-of-pending",
+      "bytes": 116372116,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00830-of-01024",
+      "remote_index": 830,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00269-of-pending",
+      "bytes": 121346803,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00834-of-01024",
+      "remote_index": 834,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00270-of-pending",
+      "bytes": 100925590,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "exact_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00832-of-01024",
+      "remote_index": 832,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00271-of-pending",
+      "bytes": 111600376,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00829-of-01024",
+      "remote_index": 829,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00272-of-pending",
+      "bytes": 121357043,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "exact_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00850-of-01024",
+      "remote_index": 850,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00273-of-pending",
+      "bytes": 89844248,
+      "shard_length": 51,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00847-of-01024",
+      "remote_index": 847,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00274-of-pending",
+      "bytes": 122419117,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00835-of-01024",
+      "remote_index": 835,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00275-of-pending",
+      "bytes": 120388688,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00849-of-01024",
+      "remote_index": 849,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00276-of-pending",
+      "bytes": 110023575,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00853-of-01024",
+      "remote_index": 853,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00277-of-pending",
+      "bytes": 118240078,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00867-of-01024",
+      "remote_index": 867,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00278-of-pending",
+      "bytes": 104599458,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00860-of-01024",
+      "remote_index": 860,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00279-of-pending",
+      "bytes": 126838473,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "exact_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00868-of-01024",
+      "remote_index": 868,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00280-of-pending",
+      "bytes": 109457394,
+      "shard_length": 51,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00877-of-01024",
+      "remote_index": 877,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00281-of-pending",
+      "bytes": 107370615,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00878-of-01024",
+      "remote_index": 878,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00282-of-pending",
+      "bytes": 110218586,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00885-of-01024",
+      "remote_index": 885,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00283-of-pending",
+      "bytes": 111892004,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00873-of-01024",
+      "remote_index": 873,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00284-of-pending",
+      "bytes": 126195000,
+      "shard_length": 52,
+      "hits": 3,
+      "levels": [
+        "near_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00882-of-01024",
+      "remote_index": 882,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00285-of-pending",
+      "bytes": 99883401,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00884-of-01024",
+      "remote_index": 884,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00286-of-pending",
+      "bytes": 121822489,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00888-of-01024",
+      "remote_index": 888,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00287-of-pending",
+      "bytes": 127199387,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "exact_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00895-of-01024",
+      "remote_index": 895,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00288-of-pending",
+      "bytes": 113695006,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00899-of-01024",
+      "remote_index": 899,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00289-of-pending",
+      "bytes": 107040850,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00901-of-01024",
+      "remote_index": 901,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00290-of-pending",
+      "bytes": 116103475,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00893-of-01024",
+      "remote_index": 893,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00291-of-pending",
+      "bytes": 112874428,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00898-of-01024",
+      "remote_index": 898,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00292-of-pending",
+      "bytes": 119031620,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "exact_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00904-of-01024",
+      "remote_index": 904,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00293-of-pending",
+      "bytes": 105988331,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00907-of-01024",
+      "remote_index": 907,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00294-of-pending",
+      "bytes": 96544045,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00908-of-01024",
+      "remote_index": 908,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00295-of-pending",
+      "bytes": 105815835,
+      "shard_length": 52,
+      "hits": 3,
+      "levels": [
+        "exact_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00911-of-01024",
+      "remote_index": 911,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00296-of-pending",
+      "bytes": 122728743,
+      "shard_length": 52,
+      "hits": 3,
+      "levels": [
+        "exact_t1",
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00909-of-01024",
+      "remote_index": 909,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00297-of-pending",
+      "bytes": 97941638,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00925-of-01024",
+      "remote_index": 925,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00298-of-pending",
+      "bytes": 102227249,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "exact_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00921-of-01024",
+      "remote_index": 921,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00299-of-pending",
+      "bytes": 115717296,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00917-of-01024",
+      "remote_index": 917,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00300-of-pending",
+      "bytes": 116829044,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00913-of-01024",
+      "remote_index": 913,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00301-of-pending",
+      "bytes": 122118338,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00929-of-01024",
+      "remote_index": 929,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00302-of-pending",
+      "bytes": 112580667,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00927-of-01024",
+      "remote_index": 927,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00303-of-pending",
+      "bytes": 98029597,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00942-of-01024",
+      "remote_index": 942,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00304-of-pending",
+      "bytes": 122877755,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00940-of-01024",
+      "remote_index": 940,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00305-of-pending",
+      "bytes": 97246038,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00944-of-01024",
+      "remote_index": 944,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00306-of-pending",
+      "bytes": 110615714,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00946-of-01024",
+      "remote_index": 946,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00307-of-pending",
+      "bytes": 115598979,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00948-of-01024",
+      "remote_index": 948,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00308-of-pending",
+      "bytes": 117084164,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "exact_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00953-of-01024",
+      "remote_index": 953,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00309-of-pending",
+      "bytes": 106128794,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "exact_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00951-of-01024",
+      "remote_index": 951,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00310-of-pending",
+      "bytes": 115371039,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00962-of-01024",
+      "remote_index": 962,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00311-of-pending",
+      "bytes": 117386386,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00960-of-01024",
+      "remote_index": 960,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00312-of-pending",
+      "bytes": 97751954,
+      "shard_length": 51,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00952-of-01024",
+      "remote_index": 952,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00313-of-pending",
+      "bytes": 125542037,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00963-of-01024",
+      "remote_index": 963,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00314-of-pending",
+      "bytes": 107654326,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00975-of-01024",
+      "remote_index": 975,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00315-of-pending",
+      "bytes": 107920420,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00965-of-01024",
+      "remote_index": 965,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00316-of-pending",
+      "bytes": 113983207,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00967-of-01024",
+      "remote_index": 967,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00317-of-pending",
+      "bytes": 106418038,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "exact_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00972-of-01024",
+      "remote_index": 972,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00318-of-pending",
+      "bytes": 110681331,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "exact_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00977-of-01024",
+      "remote_index": 977,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00319-of-pending",
+      "bytes": 122969320,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00984-of-01024",
+      "remote_index": 984,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00320-of-pending",
+      "bytes": 115790377,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00989-of-01024",
+      "remote_index": 989,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00321-of-pending",
+      "bytes": 111162102,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00983-of-01024",
+      "remote_index": 983,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00322-of-pending",
+      "bytes": 108569590,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00990-of-01024",
+      "remote_index": 990,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00323-of-pending",
+      "bytes": 124873934,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00982-of-01024",
+      "remote_index": 982,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00324-of-pending",
+      "bytes": 123512696,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00992-of-01024",
+      "remote_index": 992,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00325-of-pending",
+      "bytes": 125941834,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00991-of-01024",
+      "remote_index": 991,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00326-of-pending",
+      "bytes": 101099711,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00993-of-01024",
+      "remote_index": 993,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00327-of-pending",
+      "bytes": 131768670,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-01000-of-01024",
+      "remote_index": 1000,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00328-of-pending",
+      "bytes": 108306758,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-01005-of-01024",
+      "remote_index": 1005,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00329-of-pending",
+      "bytes": 100428145,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t1",
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-01001-of-01024",
+      "remote_index": 1001,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00330-of-pending",
+      "bytes": 108936389,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-00999-of-01024",
+      "remote_index": 999,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00331-of-pending",
+      "bytes": 122779952,
+      "shard_length": 52,
+      "hits": 2,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-01007-of-01024",
+      "remote_index": 1007,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00332-of-pending",
+      "bytes": 108150934,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-01023-of-01024",
+      "remote_index": 1023,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00333-of-pending",
+      "bytes": 104218569,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-01012-of-01024",
+      "remote_index": 1012,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00334-of-pending",
+      "bytes": 114001253,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t2"
+      ]
+    },
+    {
+      "remote_name": "bridge_dataset-train.tfrecord-01016-of-01024",
+      "remote_index": 1016,
+      "remote_total": 1024,
+      "local_name": "bridge_dataset-train.tfrecord-00335-of-pending",
+      "bytes": 112686258,
+      "shard_length": 52,
+      "hits": 1,
+      "levels": [
+        "near_t1"
+      ]
+    }
+  ],
+  "kept_bytes": 38283990102
+}

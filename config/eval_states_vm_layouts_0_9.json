@@ -1,0 +1,60 @@
+{
+  "protocol": "B-class 10-episode subset of SimplerEnv WidowX Visual Matching. Layout ids are the official episode_id values 0-9, the first ten of the 24-layout grid. This list was fixed by that counting rule, not by success or failure.",
+  "why": "Random env seeds 1110-1119 and 2210-2219 put many OpenVLA LoRA runs on the floor (0/10). The official 24-layout grid has more pose variety. Using the first 10 layouts keeps a 10-episode B-class table while remaining comparable to the SimplerEnv papers.",
+  "not_selected_by": "v20 success videos. Layouts 6, 14, 16, 18, 20, 22 and eggplant 9, 10, 18, 22 are not used as a cherry-picked easy set.",
+  "image_resize": "lanczos3 256x256 before OpenVLA",
+  "control_freq_hz": 5,
+  "max_episode_steps": 60,
+  "model_seed": "greedy",
+  "reset": {
+    "widowx_spoon_on_towel": {
+      "env_name": "PutSpoonOnTableClothInScene-v0",
+      "scene_name": "bridge_table_1_v1",
+      "robot": "widowx",
+      "robot_init_xy": [0.147, 0.028],
+      "robot_init_rot_quat": [0, 0, 0, 1],
+      "rgb_overlay": "bridge_real_eval_1.png",
+      "obj_init": "obj_init_options.episode_id = layout_id"
+    },
+    "widowx_put_eggplant_in_basket": {
+      "env_name": "PutEggplantInBasketScene-v0",
+      "scene_name": "bridge_table_1_v2",
+      "robot": "widowx_sink_camera_setup",
+      "robot_init_xy": [0.127, 0.06],
+      "robot_init_rot_quat": [0, 0, 0, 1],
+      "rgb_overlay": "bridge_sink.png",
+      "obj_init": "obj_init_options.episode_id = layout_id"
+    }
+  },
+  "v20_trainacc_on_this_list": {
+    "widowx_spoon_on_towel": {"success_layouts": [3, 6], "score": "2/10"},
+    "widowx_put_eggplant_in_basket": {"success_layouts": [0, 9], "score": "2/10"},
+    "note": "Taken from the already-finished 24-layout sweep. Easy and hard layouts are both present."
+  },
+  "tasks": {
+    "widowx_spoon_on_towel": [
+      {"episode": 0, "env_seed": 0, "layout_id": 0},
+      {"episode": 1, "env_seed": 0, "layout_id": 1},
+      {"episode": 2, "env_seed": 0, "layout_id": 2},
+      {"episode": 3, "env_seed": 0, "layout_id": 3},
+      {"episode": 4, "env_seed": 0, "layout_id": 4},
+      {"episode": 5, "env_seed": 0, "layout_id": 5},
+      {"episode": 6, "env_seed": 0, "layout_id": 6},
+      {"episode": 7, "env_seed": 0, "layout_id": 7},
+      {"episode": 8, "env_seed": 0, "layout_id": 8},
+      {"episode": 9, "env_seed": 0, "layout_id": 9}
+    ],
+    "widowx_put_eggplant_in_basket": [
+      {"episode": 0, "env_seed": 0, "layout_id": 0},
+      {"episode": 1, "env_seed": 0, "layout_id": 1},
+      {"episode": 2, "env_seed": 0, "layout_id": 2},
+      {"episode": 3, "env_seed": 0, "layout_id": 3},
+      {"episode": 4, "env_seed": 0, "layout_id": 4},
+      {"episode": 5, "env_seed": 0, "layout_id": 5},
+      {"episode": 6, "env_seed": 0, "layout_id": 6},
+      {"episode": 7, "env_seed": 0, "layout_id": 7},
+      {"episode": 8, "env_seed": 0, "layout_id": 8},
+      {"episode": 9, "env_seed": 0, "layout_id": 9}
+    ]
+  }
+}

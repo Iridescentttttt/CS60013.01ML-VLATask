@@ -43,6 +43,15 @@ def remote_size(url: str) -> int:
         return int(response.headers["Content-Length"])
 
 
+def download_bytes(url: str, expected_size: int) -> bytes:
+    """Load a remote shard fully into RAM (avoids partial files on rejected shards)."""
+    with urllib.request.urlopen(url, timeout=300) as response:
+        data = response.read()
+    if len(data) != expected_size:
+        raise IOError(f"size mismatch for {url}: {len(data)} != {expected_size}")
+    return data
+
+
 def download(url: str, destination: Path, expected_size: int) -> None:
     destination.parent.mkdir(parents=True, exist_ok=True)
     if destination.exists() and destination.stat().st_size == expected_size:

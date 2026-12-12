@@ -1,0 +1,430 @@
+{
+  "protocol": "config/eval_states_vm_layouts_even10.json",
+  "layouts": [
+    0,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22
+  ],
+  "dropped": [
+    2,
+    4
+  ],
+  "image_size": 256,
+  "control_freq": 5,
+  "max_episode_steps": 60,
+  "models": [
+    {
+      "model": "base",
+      "checkpoint": "base",
+      "episodes": 20,
+      "successes": 3,
+      "per_task": {
+        "widowx_spoon_on_towel": {
+          "successes": 2,
+          "episodes": 10,
+          "success_layouts": [
+            18,
+            22
+          ],
+          "fail_layouts": [
+            0,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            20
+          ]
+        },
+        "widowx_put_eggplant_in_basket": {
+          "successes": 1,
+          "episodes": 10,
+          "success_layouts": [
+            0
+          ],
+          "fail_layouts": [
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22
+          ]
+        }
+      },
+      "dir": "final_results/base",
+      "done": true
+    },
+    {
+      "model": "v1",
+      "checkpoint": "v1",
+      "episodes": 20,
+      "successes": 0,
+      "per_task": {
+        "widowx_spoon_on_towel": {
+          "successes": 0,
+          "episodes": 10,
+          "success_layouts": [],
+          "fail_layouts": [
+            0,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22
+          ]
+        },
+        "widowx_put_eggplant_in_basket": {
+          "successes": 0,
+          "episodes": 10,
+          "success_layouts": [],
+          "fail_layouts": [
+            0,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22
+          ]
+        }
+      },
+      "dir": "final_results/v1",
+      "done": true
+    },
+    {
+      "model": "v3",
+      "checkpoint": "v3",
+      "episodes": 20,
+      "successes": 3,
+      "per_task": {
+        "widowx_spoon_on_towel": {
+          "successes": 1,
+          "episodes": 10,
+          "success_layouts": [
+            20
+          ],
+          "fail_layouts": [
+            0,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            22
+          ]
+        },
+        "widowx_put_eggplant_in_basket": {
+          "successes": 2,
+          "episodes": 10,
+          "success_layouts": [
+            0,
+            12
+          ],
+          "fail_layouts": [
+            6,
+            8,
+            10,
+            14,
+            16,
+            18,
+            20,
+            22
+          ]
+        }
+      },
+      "dir": "final_results/v3",
+      "done": true
+    },
+    {
+      "model": "v4",
+      "checkpoint": "v4",
+      "episodes": 20,
+      "successes": 0,
+      "per_task": {
+        "widowx_spoon_on_towel": {
+          "successes": 0,
+          "episodes": 10,
+          "success_layouts": [],
+          "fail_layouts": [
+            0,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22
+          ]
+        },
+        "widowx_put_eggplant_in_basket": {
+          "successes": 0,
+          "episodes": 10,
+          "success_layouts": [],
+          "fail_layouts": [
+            0,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22
+          ]
+        }
+      },
+      "dir": "final_results/v4",
+      "done": true
+    },
+    {
+      "model": "v5",
+      "checkpoint": "v5",
+      "episodes": 20,
+      "successes": 0,
+      "per_task": {
+        "widowx_spoon_on_towel": {
+          "successes": 0,
+          "episodes": 10,
+          "success_layouts": [],
+          "fail_layouts": [
+            0,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22
+          ]
+        },
+        "widowx_put_eggplant_in_basket": {
+          "successes": 0,
+          "episodes": 10,
+          "success_layouts": [],
+          "fail_layouts": [
+            0,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22
+          ]
+        }
+      },
+      "dir": "final_results/v5",
+      "done": true
+    },
+    {
+      "model": "v6",
+      "checkpoint": "v6",
+      "episodes": 20,
+      "successes": 5,
+      "per_task": {
+        "widowx_spoon_on_towel": {
+          "successes": 4,
+          "episodes": 10,
+          "success_layouts": [
+            16,
+            18,
+            20,
+            22
+          ],
+          "fail_layouts": [
+            0,
+            6,
+            8,
+            10,
+            12,
+            14
+          ]
+        },
+        "widowx_put_eggplant_in_basket": {
+          "successes": 1,
+          "episodes": 10,
+          "success_layouts": [
+            18
+          ],
+          "fail_layouts": [
+            0,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            20,
+            22
+          ]
+        }
+      },
+      "dir": "final_results/v6",
+      "done": true
+    },
+    {
+      "model": "v15_acc",
+      "checkpoint": "v15_acc",
+      "episodes": 20,
+      "successes": 0,
+      "per_task": {
+        "widowx_spoon_on_towel": {
+          "successes": 0,
+          "episodes": 10,
+          "success_layouts": [],
+          "fail_layouts": [
+            0,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22
+          ]
+        },
+        "widowx_put_eggplant_in_basket": {
+          "successes": 0,
+          "episodes": 10,
+          "success_layouts": [],
+          "fail_layouts": [
+            0,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22
+          ]
+        }
+      },
+      "dir": "final_results/v15_acc",
+      "done": true
+    },
+    {
+      "model": "v18_trainacc",
+      "checkpoint": "v18_trainacc",
+      "episodes": 20,
+      "successes": 2,
+      "per_task": {
+        "widowx_spoon_on_towel": {
+          "successes": 1,
+          "episodes": 10,
+          "success_layouts": [
+            18
+          ],
+          "fail_layouts": [
+            0,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            20,
+            22
+          ]
+        },
+        "widowx_put_eggplant_in_basket": {
+          "successes": 1,
+          "episodes": 10,
+          "success_layouts": [
+            8
+          ],
+          "fail_layouts": [
+            0,
+            6,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22
+          ]
+        }
+      },
+      "dir": "final_results/v18_trainacc",
+      "done": true
+    },
+    {
+      "model": "v20_trainacc",
+      "checkpoint": "v20_trainacc",
+      "episodes": 20,
+      "successes": 11,
+      "per_task": {
+        "widowx_spoon_on_towel": {
+          "successes": 7,
+          "episodes": 10,
+          "success_layouts": [
+            6,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22
+          ],
+          "fail_layouts": [
+            0,
+            8,
+            10
+          ]
+        },
+        "widowx_put_eggplant_in_basket": {
+          "successes": 4,
+          "episodes": 10,
+          "success_layouts": [
+            0,
+            10,
+            18,
+            22
+          ],
+          "fail_layouts": [
+            6,
+            8,
+            12,
+            14,
+            16,
+            20
+          ]
+        }
+      },
+      "dir": "final_results/v20_trainacc",
+      "done": true
+    }
+  ]
+}

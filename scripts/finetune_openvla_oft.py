@@ -67,8 +67,21 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--chunk-size", type=int, default=8)
     parser.add_argument("--val-interval", type=int, default=50)
     parser.add_argument("--val-samples", type=int, default=64)
-    parser.add_argument("--early-stop-patience", type=int, default=4)
+    parser.add_argument(
+        "--early-stop-patience",
+        type=int,
+        default=4,
+        help="Stop after this many non-improving val checks. Set 0 to disable.",
+    )
     parser.add_argument("--early-stop-delta", type=float, default=0.005)
+    parser.add_argument(
+        "--task-only",
+        action="store_true",
+        help="Keep exact/near or spoon/towel/eggplant/basket trajectories (v17/v20 pool).",
+    )
+    parser.add_argument("--save-train-acc", action="store_true")
+    parser.add_argument("--save-final", action="store_true")
+    parser.add_argument("--no-merge", action="store_true")
     parser.add_argument("--min-xyz", type=float, default=0.005)
     parser.add_argument("--min-rotation", type=float, default=0.02)
     parser.add_argument("--gripper-pad", type=int, default=2)
@@ -213,8 +226,9 @@ def main() -> None:
     args.output_dir.mkdir(parents=True, exist_ok=True)
     args.log_path.parent.mkdir(parents=True, exist_ok=True)
 
-    print("loading v5 Bridge episodes for OFT chunks", flush=True)
+    print("loading Bridge episodes for OFT chunks", flush=True)
     rng = random.Random(args.seed)
+    require_keywords = False if args.task_only else args.require_keywords
     train_episodes, train_filter = load_recipe_csv(
         args.train_csv,
         "train",
@@ -225,7 +239,8 @@ def main() -> None:
         args.instruction_mix,
         rng,
         True,
-        args.require_keywords,
+        require_keywords,
+        args.task_only,
     )
     val_episodes, val_filter = load_recipe_csv(
         args.val_csv,
@@ -237,7 +252,8 @@ def main() -> None:
         0.0,
         rng,
         True,
-        args.require_keywords,
+        require_keywords,
+        args.task_only,
     )
     stats = bridge_stats(args.model)
     train_samples = expand_chunks(train_episodes, args.chunk_size, stats)
@@ -310,7 +326,8 @@ def main() -> None:
     }
     config = {
         "base_model": str(args.model),
-        "recipe": "v5",
+        "recipe": "task_only" if args.task_only else "v5",
+        "task_only": bool(args.task_only),
         "method": "oft_lite_l1_chunk_history_gripper" if args.history_frames or args.use_gripper_state else "oft_lite_l1_chunk",
         "history_frames": int(args.history_frames),
         "use_gripper_state": bool(args.use_gripper_state),
@@ -337,8 +354,16 @@ def main() -> None:
         "val_filter": val_filter,
         "early_stop_patience": args.early_stop_patience,
         "early_stop_delta": args.early_stop_delta,
+        "save_train_acc": args.save_train_acc,
+        "save_final": args.save_final,
         "normalization": "base checkpoint bridge_orig q01/q99, gripper unmasked",
-        "final_rule": "lowest validation L1 on normalized action chunks; SimplerEnv is not used",
+        "final_rule": (
+            "lowest validation L1"
+            + ("; highest train 256-bin accuracy" if args.save_train_acc else "")
+            + ("; final step adapter" if args.save_final else "")
+            + ("; early stop disabled" if args.early_stop_patience <= 0 else "; early stop when val L1 stalls")
+            + "; SimplerEnv is not used"
+        ),
         "parameters": parameter_count,
         "action_head_parameters": head_params,
         "oft": oft_meta,
@@ -348,7 +373,12 @@ def main() -> None:
 
     model.train()
     best_val = float("inf")
+    best_val_step = 0
     best_dir = args.output_dir / "best_adapter"
+    best_train_acc = -1.0
+    best_train_acc_step = 0
+    train_acc_dir = args.output_dir / "best_train_acc_adapter"
+    final_dir = args.output_dir / "final_adapter"
     stall = 0
     log_file = args.log_path.open("w", encoding="utf-8")
     running_loss = 0.0
@@ -368,34 +398,40 @@ def main() -> None:
                 loss = F.l1_loss(pred[0], target) / args.grad_accumulation_steps
             loss.backward()
             accumulated += float(loss.item() * args.grad_accumulation_steps)
-            if step % args.val_interval == 0 or step == args.max_steps:
-                accuracies.append(bin_accuracy(
-                    pred[0].detach().float().cpu().numpy(),
-                    target.detach().float().cpu().numpy(),
-                ))
+            accuracies.append(bin_accuracy(
+                pred[0].detach().float().cpu().numpy(),
+                target.detach().float().cpu().numpy(),
+            ))
         trainable = list(lora_params) + list(action_head.parameters())
         torch.nn.utils.clip_grad_norm_(trainable, 1.0)
         warmup_scale = min(1.0, step / max(args.warmup_steps, 1))
         optimizer.param_groups[0]["lr"] = args.learning_rate * warmup_scale
         optimizer.param_groups[1]["lr"] = args.head_lr * warmup_scale
         optimizer.step()
+        train_acc = float(np.mean(accuracies)) if accuracies else 0.0
         running_loss += accumulated / args.grad_accumulation_steps
         record = {
             "step": step,
             "train_loss": accumulated / args.grad_accumulation_steps,
+            "action_accuracy": train_acc,
             "learning_rate": optimizer.param_groups[0]["lr"],
             "head_lr": optimizer.param_groups[1]["lr"],
             "elapsed_seconds": round(time.time() - started, 1),
         }
+        if args.save_train_acc and train_acc > best_train_acc:
+            best_train_acc = train_acc
+            best_train_acc_step = step
+            save_oft(model, action_head, processor, train_acc_dir, oft_meta)
+            record["saved_best_train_acc"] = True
         if step % args.val_interval == 0 or step == args.max_steps:
             val_loss, val_acc = evaluate_l1(model, action_head, val_probe, processor, args.device, args.history_frames)
             record["val_loss"] = val_loss
-            record["action_accuracy"] = float(np.mean(accuracies)) if accuracies else 0.0
             record["val_action_accuracy"] = val_acc
-            record["mean_train_loss"] = running_loss / args.val_interval
+            record["mean_train_loss"] = running_loss / max(1, args.val_interval)
             running_loss = 0.0
             if val_loss < best_val - args.early_stop_delta:
                 best_val = val_loss
+                best_val_step = step
                 stall = 0
                 save_oft(model, action_head, processor, best_dir, oft_meta)
                 record["saved_best"] = True
@@ -403,30 +439,74 @@ def main() -> None:
                 stall += 1
                 record["stall"] = stall
             print(
-                f"step {step} train {record['train_loss']:.4f} acc {record['action_accuracy']:.3f} "
+                f"step {step} train {record['train_loss']:.4f} acc {train_acc:.3f} "
                 f"val {val_loss:.4f} val_acc {val_acc:.3f} best {best_val:.4f} stall {stall}",
                 flush=True,
             )
-            if stall >= args.early_stop_patience:
+            if args.early_stop_patience > 0 and stall >= args.early_stop_patience:
                 print(f"early stop at step {step}", flush=True)
+                if args.save_final:
+                    save_oft(model, action_head, processor, final_dir, oft_meta)
+                    record["saved_final"] = True
                 log_file.write(json.dumps(record) + "\n")
                 log_file.flush()
                 log_file.close()
-                print(f"best validation L1 {best_val:.4f} at {best_dir}", flush=True)
-                del model
-                torch.cuda.empty_cache()
-                merge_oft(args.model, best_dir, args.merged_dir)
+                _finish_oft(
+                    args, model, best_dir, best_val, best_val_step,
+                    train_acc_dir, best_train_acc, best_train_acc_step, final_dir,
+                )
                 return
         elif step % 10 == 0:
-            print(f"step {step} train {record['train_loss']:.4f}", flush=True)
+            print(f"step {step} train {record['train_loss']:.4f} acc {train_acc:.3f}", flush=True)
         log_file.write(json.dumps(record) + "\n")
         log_file.flush()
 
+    if args.save_final:
+        save_oft(model, action_head, processor, final_dir, oft_meta)
+        print(f"final adapter saved at step {args.max_steps}: {final_dir}", flush=True)
     log_file.close()
-    print(f"best validation L1 {best_val:.4f} at {best_dir}", flush=True)
+    _finish_oft(
+        args, model, best_dir, best_val, best_val_step,
+        train_acc_dir, best_train_acc, best_train_acc_step, final_dir,
+    )
+
+
+def _finish_oft(
+    args,
+    model,
+    best_dir: Path,
+    best_val: float,
+    best_val_step: int,
+    train_acc_dir: Path,
+    best_train_acc: float,
+    best_train_acc_step: int,
+    final_dir: Path,
+) -> None:
+    selection = {
+        "best_val_loss": None if best_val == float("inf") else best_val,
+        "best_val_loss_step": best_val_step,
+        "best_train_action_accuracy": None if best_train_acc < 0 else best_train_acc,
+        "best_train_action_accuracy_step": best_train_acc_step,
+        "final_adapter": str(final_dir) if args.save_final and final_dir.exists() else None,
+        "best_train_acc_adapter": str(train_acc_dir) if args.save_train_acc and train_acc_dir.exists() else None,
+        "best_adapter": str(best_dir) if best_dir.exists() else None,
+        "accuracy_note": "train/val action_accuracy is 256-bin match of continuous L1 predictions",
+    }
+    (args.output_dir / "selection.json").write_text(json.dumps(selection, indent=2) + "\n")
+    print(f"best validation L1 {best_val:.4f} at step {best_val_step}: {best_dir}", flush=True)
+    if args.save_train_acc:
+        print(f"best train acc {best_train_acc:.3f} at step {best_train_acc_step}: {train_acc_dir}", flush=True)
     del model
     torch.cuda.empty_cache()
-    merge_oft(args.model, best_dir, args.merged_dir)
+    if args.no_merge:
+        print("skip merge (--no-merge)", flush=True)
+        return
+    if best_dir.exists():
+        merge_oft(args.model, best_dir, args.merged_dir)
+    if args.save_train_acc and train_acc_dir.exists():
+        merge_oft(args.model, train_acc_dir, Path(str(args.merged_dir) + "-trainacc"))
+    if args.save_final and final_dir.exists():
+        merge_oft(args.model, final_dir, Path(str(args.merged_dir) + "-final"))
 
 
 if __name__ == "__main__":

@@ -8,14 +8,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 FINAL = ROOT / "final_results"
 LAYOUTS = [0, 6, 8, 10, 12, 14, 16, 18, 20, 22]
-ORDER = ["base", "v1", "v3", "v4", "v5", "v6", "v15_acc", "v18_trainacc", "v20_trainacc"]
+ORDER = ["base", "v1", "v3", "v4", "v5", "v6", "v15_acc", "v18_trainacc", "v20_trainacc", "ecot_base", "ecot_lora"]
 TASKS = ("widowx_spoon_on_towel", "widowx_put_eggplant_in_basket")
 
 
 def per_task(episodes: list[dict], task: str) -> dict:
     rows = [row for row in episodes if row.get("task") == task]
-    ok = [int(row["layout_id"]) for row in rows if row.get("success")]
-    fail = [int(row["layout_id"]) for row in rows if not row.get("success")]
+    ok = [int(row["layout_id"]) for row in rows if row.get("success") and row.get("layout_id") is not None]
+    fail = [int(row["layout_id"]) for row in rows if not row.get("success") and row.get("layout_id") is not None]
     return {
         "successes": len(ok),
         "episodes": len(rows),
@@ -105,6 +105,10 @@ def main() -> None:
         )
     lines.extend(
         [
+            "",
+            "OpenVLA 提交的 Final 仍是 v20 trainacc。`ecot_base` / `ecot_lora` 是另一条 Embodied-CoT 对照，共用 even10，不参与 OpenVLA 的 checkpoint 选择。",
+            "",
+            "`ecot_lora` 的 T1 layout 12、14、16、20 因推理服务 HTTP 500 中断（分别跑了 24、26、4、58 步）；其余 16 次跑满 60 步后失败。20 次均未成功。",
             "",
             "每个模型目录里有 `summary.json`、`episodes.csv` 和 20 段 mp4。总表：`summary.csv`。",
         ]

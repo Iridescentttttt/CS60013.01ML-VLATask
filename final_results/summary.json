@@ -425,6 +425,95 @@
       },
       "dir": "final_results/v20_trainacc",
       "done": true
+    },
+    {
+      "model": "ecot_base",
+      "checkpoint": "ecot_base",
+      "episodes": 20,
+      "successes": 3,
+      "per_task": {
+        "widowx_spoon_on_towel": {
+          "successes": 3,
+          "episodes": 10,
+          "success_layouts": [
+            6,
+            8,
+            20
+          ],
+          "fail_layouts": [
+            0,
+            10,
+            12,
+            14,
+            16,
+            18,
+            22
+          ]
+        },
+        "widowx_put_eggplant_in_basket": {
+          "successes": 0,
+          "episodes": 10,
+          "success_layouts": [],
+          "fail_layouts": [
+            0,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22
+          ]
+        }
+      },
+      "dir": "final_results/ecot_base",
+      "done": true
+    },
+    {
+      "model": "ecot_lora",
+      "checkpoint": "ecot_lora",
+      "episodes": 20,
+      "successes": 0,
+      "per_task": {
+        "widowx_spoon_on_towel": {
+          "successes": 0,
+          "episodes": 10,
+          "success_layouts": [],
+          "fail_layouts": [
+            0,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22
+          ]
+        },
+        "widowx_put_eggplant_in_basket": {
+          "successes": 0,
+          "episodes": 10,
+          "success_layouts": [],
+          "fail_layouts": [
+            0,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22
+          ]
+        }
+      },
+      "dir": "final_results/ecot_lora",
+      "done": true
     }
   ]
 }

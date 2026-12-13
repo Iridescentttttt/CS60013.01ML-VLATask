@@ -8,3 +8,5 @@ v6,True,4/10,1/10,5/20,16 18 20 22,18,final_results/v6
 v15_acc,True,0/10,0/10,0/20,,,final_results/v15_acc
 v18_trainacc,True,1/10,1/10,2/20,18,8,final_results/v18_trainacc
 v20_trainacc,True,7/10,4/10,11/20,6 12 14 16 18 20 22,0 10 18 22,final_results/v20_trainacc
+ecot_base,True,3/10,0/10,3/20,6 8 20,,final_results/ecot_base
+ecot_lora,True,0/10,0/10,0/20,,,final_results/ecot_lora

@@ -108,3 +108,32 @@ CUDA_VISIBLE_DEVICES=1 bash scripts/run_final_even10.sh
 v20 的起点是 `checkpoints/openvla_bridge_lora_v18/best_train_acc_adapter`，最多 3000 步，微批 4，累积 4，学习率 5e-4，每 50 步验证，不早停。提交权重是 `checkpoints/openvla_bridge_lora_v20/best_train_acc_adapter`，合并模型在 `models/openvla-7b-bridge-lora-v20-trainacc`。even10 的逐条记录在 `final_results/summary.csv`。
 
 这张表还绑在几个前提上。每个任务 10 次。去掉布局 2 和 4 是为了凑满 20 次，这两格在更全的 24 宫格里是失败的，even10 因此比 12 个偶数布局略容易。各次训练大多只有一个随机种子。1,464 帧是闭环采回来的成功，而且勺子的 16、18、22 与评测清单重叠。rank、数据范围和成功回放没有拆成三次只改一处的实验。v6 证明了动作头单独能把平均分从 0 抬到 25；v4 对 v3、v15 对 v18 证明了发呆帧单独能把分数压回 0。从 25 到 55 的那一截，是续训、收窄数据和仿真片段叠在一起的结果。
+
+## ECoT 对照
+
+仓库 `agent/` 里另有一条 Embodied-CoT。公开 Base 是 `ecot-openvla-7b-bridge`，每一步先写计划再出动作。本次用 rank 8 的 q/v LoRA 在能对上官方推理链的关键词子集上训到 step 550 早停。even10 上 Base 是勺子 3/10、茄子 0/10；LoRA 是 0/20（其中 4 次 T1 因 HTTP 500 中断）。提交的 Final 仍是上面的 v20。
+
+
+
+# 静止帧
+三个都**保留静止帧**，但从 Base 微调；差别主要在数据范围和 LoRA 配方。
+
+| | **v1** | **v4** | **v15** |
+| --- | --- | --- | --- |
+| **起点** | OpenVLA-7B Base | OpenVLA-7B Base | OpenVLA-7B Base |
+| **动作头** | 离散 256 档 token，CE | 同左 | 同左 |
+| **数据来源** | 课程子集 | 课程子集（两箱合并后的关键词池） | 官方全量 `bridge_orig` |
+| **怎么筛轨迹** | 548 条「放到表面 / 放进容器」 | 指令含 spoon / towel / eggplant / basket，**418 条** | **不过滤任务**，整库流式读 |
+| **静止帧** | 保留 | 保留（`--keep-all-steps`） | 保留（`drop_still=false`） |
+| **训练步数规模** | 18,639 步 | 14,896 步 | 全量 Bridge 全部时间步（边读边训） |
+| **LoRA** | rank 32，七个投影层（q/k/v/o + MLP） | rank 8，仅 `q_proj`/`v_proj`（与 v3 相同） | rank 32，`all-linear`（blogger） |
+| **可训练参数** | ≈8.0×10⁷（约 1.05%） | 4,194,304（0.056%） | 110,828,288（1.45%） |
+| **学习率 / batch** | 5e-4，有效 batch 8 | 1e-4，有效 batch 8 | 5e-4，有效 batch 16 |
+| **图像增强** | 无（旧配方） | 无 | 有（随机裁剪 + 亮度） |
+| **训练步数** | 800（按验证损失选） | 上限 1200，早停；评测用约 step 400 | 2000；短名单用 **acc** adapter |
+| **even10** | 0/20 | 0/20 | 0/20 |
+
+一句话对照：
+- **v1**：小数据里的「放置全集」+ 大 LoRA + 留发呆帧  
+- **v4**：和 v3 同一批 418 条关键词轨迹，只多加回发呆帧（对照实验）  
+- **v15**：真正的全量 Bridge + 更大 blogger LoRA + 留发呆帧

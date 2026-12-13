@@ -15,5 +15,11 @@
 | v15_acc | 0/10 | 0/10 | 0/20 | — | — |
 | v18_trainacc | 1/10 | 1/10 | 2/20 | 18 | 8 |
 | v20_trainacc | 7/10 | 4/10 | 11/20 | 6 12 14 16 18 20 22 | 0 10 18 22 |
+| ecot_base | 3/10 | 0/10 | 3/20 | 6 8 20 | — |
+| ecot_lora | 0/10 | 0/10 | 0/20 | — | — |
 
-每个模型目录里有 `summary.json`、`episodes.csv` 和 20 段 mp4。总表：`summary.csv`。四个代表视频在 `representative/`。分析见 `docs/实验报告.md`。
+OpenVLA 提交的 Final 仍是 v20 trainacc。`ecot_base` / `ecot_lora` 是另一条 Embodied-CoT 对照，共用 even10，不参与 OpenVLA 的 checkpoint 选择。
+
+`ecot_lora` 的 T1 layout 12、14、16、20 因推理服务 HTTP 500 中断（分别跑了 24、26、4、58 步）；其余 16 次跑满 60 步后失败。20 次均未成功。
+
+每个模型目录里有 `summary.json`、`episodes.csv` 和 20 段 mp4。总表：`summary.csv`。

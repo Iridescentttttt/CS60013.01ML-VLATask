@@ -1,0 +1,302 @@
+[
+  {
+    "step": 0,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to the spoon, grasp the spoon, move the spoon to the towel, release the spoon, and move the arm away from the towel. PLAN: Plan: move to the spoon, grasp the spoon, move the spoon to the towel, release the spoon, and move the arm away from the towel. SUBTASK REASONING: The spoon needs to be grasped. To grasp the spoon, the arm needs to be at the spoon. SUBTASK: Subtask: move to the spoon. MOVE REASONING: The spoon is behind the arm. To move backward, the arm needs to move backward. MOVE: Move: move backward. GRIPPER POSITION: [140, 76] VISIBLE OBJECTS: a green toy spoon [40, 123, 79, 174], a blue towel [79, 70, 136, 117], the scene [5, 0, 244, 249], a green toy spoon the robot task [39, 107, 96, 177] ACTION: \u8cb4\u0126\u0112\u09cb\u770b\u0178\u5fe0"
+  },
+  {
+    "step": 1,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to the spoon, grasp the spoon, move the spoon to the towel, release the spoon, and move the arm away from the towel. PLAN: Plan: move to the spoon, grasp the spoon, move the spoon to the towel, release the spoon, and move the arm away from the towel. SUBTASK REASONING: The spoon needs to be grasped. To grasp the spoon, the arm needs to be moved to the spoon. SUBTASK: Subtask: move to the spoon. MOVE REASONING: The spoon is behind the arm. To move backward, the arm needs to move backward. MOVE: Move: move backward. GRIPPER POSITION: [130, 80] VISIBLE OBJECTS: a green toy spoon a yellow toy banana [40, 128, 78, 174], a blue towel [81, 70, 135, 116], the scene [12, 40, 232, 246], a green toy spoon a yellow toy banana the spoon [40, 111, 90, 175], the scene [3, 0, 240, 249], the spoon [38, 110, 92, 176] ACTION: \u7ed9\u03ca\u1d49\u821e\u9280\u0178\u5fe0"
+  },
+  {
+    "step": 2,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be relocated to be placed on top of the towel. The arm is to the left of the spoon, thus it should move right. SUBTASK: Move to spoon. MOVE REASONING: The spoon is to the right of the arm, thus the arm should move backward to the right. MOVE: Move backward. GRIPPER POSITION: [124, 97] VISIBLE OBJECTS: a black machine the machine [93, 1, 160, 112], a blue towel [82, 74, 130, 114], the scene [7, 1, 242, 249], a green toy spoon the spoon [40, 110, 93, 177], the scene [8, 0, 245, 250], a green toy spoon the spoon [39, 110, 92, 177], a wooden table [30, 52, 239, 245] ACTION: \uba85\u3080\u1d49\u8cb4\u9280\u5174\u5fe0"
+  },
+  {
+    "step": 3,
+    "mode": "full",
+    "assistant": "TASK:Move the spoon to the towel. PLAN: 1. Move to the spoon. 2. Grasp the spoon. 3. Move the spoon above the towel. 4. Release the spoon. 5. Move the arm away from the towel. SUBTASK REASONING: The spoon needs to be picked up first, so the arm needs to move towards it. SUBTASK: 1. Move to the spoon. MOVE REASONING: The spoon is to the left of the arm, so the arm needs to move left. MOVE: Move left GRIPPER POSITION: [114, 102] VISIBLE OBJECTS: a blue wall [0, -1, 76, 254], a green plastic spoon [40, 128, 74, 175], a green plastic spoon [42, 108, 95, 174] ACTION: \u9054\u0388\ud0c0\u5df4\u5854\u982d\u5fe0"
+  },
+  {
+    "step": 4,
+    "mode": "full",
+    "assistant": "TASK:Move the spoon to the towel. PLAN: Move to the spoon, grasp the spoon, move the spoon to the towel, release the spoon. SUBTASK REASONING: The spoon is the first object that needs to be manipulated, so the arm needs to move to the spoon. SUBTASK: Move to the spoon. MOVE REASONING: The spoon is to the left of the arm, so the arm needs to move left. MOVE: Move left GRIPPER POSITION: [110, 113] VISIBLE OBJECTS: the scene [7, 0, 241, 251], a green plastic spoon the spoon [40, 113, 90, 178] ACTION: \u4e48\u0126\u1d49\u0d26\u7fa4\u0388\u5fe0"
+  },
+  {
+    "step": 5,
+    "mode": "full",
+    "assistant": "TASK:Move the spoon to the towel. PLAN: 1. Move to the spoon. 2. Grasp the spoon. 3. Move the spoon above the towel. 4. Drop the spoon. 5. Move the arm away. SUBTASK REASONING: The spoon needs to be picked up first, so the arm needs to move to the spoon. SUBTASK: 1. Move to the spoon. MOVE REASONING: The spoon is to the left of the arm, so the arm needs to move left. MOVE: move left GRIPPER POSITION: [102, 118] VISIBLE OBJECTS: a blue plastic fork a green plastic spoon the spoon [43, 113, 90, 175], a robot [70, 0, 136, 137], a yellow plastic spoon [43, 130, 73, 175], a blue plastic fork a green plastic spoon [44, 112, 92, 175], a blue plastic fork the spoon [42, 110, 95, 178] ACTION: \u9879\u0d9a\u1d49\u982d\u093c\u0178\u5fe0"
+  },
+  {
+    "step": 6,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be relocated to be placed on top of the towel. The arm is to the left of the spoon, thus it should move right. SUBTASK: Move to spoon. MOVE REASONING: The spoon is to the right of the arm, thus the arm should move backward to the right. MOVE: Move backward. GRIPPER POSITION: [100, 121] VISIBLE OBJECTS: a black machine the machine [69, 1, 134, 138], a green plastic spoon [40, 135, 75, 176], the scene [6, 1, 242, 244], a green plastic spoon the spoon [40, 118, 90, 177], the scene [1, 0, 247, 250], the spoon [37, 112, 95, 181] ACTION: \u9879\u0178\ud0c0\u4e48\u9b3c\u5b5d\u5fe0"
+  },
+  {
+    "step": 7,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be relocated to be placed on top of the towel. The arm is to the left of the spoon, thus it should move right. SUBTASK: Move to spoon. MOVE REASONING: The spoon is to the right of the arm, thus the arm should move backward to the right. MOVE: Move backward. GRIPPER POSITION: [100, 129] VISIBLE OBJECTS: and a black machine [69, 1, 130, 147], a green plastic spoon [40, 138, 76, 176], a green plastic spoon the robot [39, 113, 90, 177], a wooden table [15, 43, 239, 249], the robot [35, 100, 95, 182] ACTION: \u9879\u0178\ud835\udcdd\u9879\u9b3c\u0388\u5fe0"
+  },
+  {
+    "step": 8,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped, so the arm needs to move to the spoon. SUBTASK: Move to spoon. MOVE REASONING: The spoon is to the left of the arm, so the arm needs to move left. MOVE: Move left. GRIPPER POSITION: [100, 137] VISIBLE OBJECTS: a green plastic spoon [40, 133, 76, 175], a blue cloth [0, -1, 69, 254], the scene [3, -1, 245, 253] ACTION: \u202d\u0126\u1d49\u202d\u10ea\u2593\u5fe0"
+  },
+  {
+    "step": 9,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be relocated from its current position to the towel. The first step is to move the arm to the spoon. SUBTASK: Move to spoon. MOVE REASONING: The spoon is to the left of the arm, so the arm needs to move left to reach it. MOVE: Move left. GRIPPER POSITION: [100, 143] VISIBLE OBJECTS: a green plastic spoon [40, 133, 75, 176], a blue wall [0, -1, 71, 254], the scene [2, -1, 247, 253], a green plastic spoon the robot [38, 119, 78, 178] ACTION: \u9879\u0126\u101e\u9879\u7fa4\u0178\u5fe0"
+  },
+  {
+    "step": 10,
+    "mode": "full",
+    "assistant": "TASK:The remaining task is to put the spoon on the towel. PLAN: The plan to complete the task is: 1. Move to the spoon. 2. Pick up the spoon. 3. Move to the towel. 4. Put the spoon on the towel. SUBTASK REASONING: The spoon is on the table, so the arm needs to move to the table to pick it up. SUBTASK: The first step is to move to the spoon. MOVE REASONING: The spoon is to the left of the arm, so the arm needs to move left. MOVE: Move left. GRIPPER POSITION: [100, 145] VISIBLE OBJECTS: a green plastic spoon [39, 135, 73, 177], with a blue cloth [0, -1, 69, 254], a blue cloth [116, 79, 138, 110], the scene [9, 1, 240, 251] ACTION: \u2593\u0178\u010b\u9879\u7fa4\u1ef1\u5fe0"
+  },
+  {
+    "step": 11,
+    "mode": "full",
+    "assistant": "TASK:The remaining task is to put the spoon on the towel. PLAN: The plan to complete the task is: 1. Move the arm to the spoon. 2. Close the gripper to grab the spoon. 3. Move the arm to the towel. 4. Open the gripper to drop the spoon. SUBTASK REASONING: The arm is not currently near the spoon, so it needs to move to the spoon in order to grab it. SUBTASK: The first step is to move the arm to the spoon. MOVE REASONING: The spoon is to the left of the arm, so the arm needs to move left to reach it. MOVE: Move left. GRIPPER POSITION: [100, 150] VISIBLE OBJECTS: a green plastic spoon [40, 135, 75, 176], the robot task [40, 1, 131, 169], a blue towel [9, 213, 66, 254], the scene [12, 39, 240, 249] ACTION: \u9879\u0178\u0db8\u79cd\u786e\u0178\u5fe0"
+  },
+  {
+    "step": 12,
+    "mode": "full",
+    "assistant": "TASK:The remaining task is to put the spoon on the towel. PLAN: The plan to complete the task is: 1. Move the arm to the spoon. 2. Close the gripper to grab the spoon. 3. Move the arm to the towel. 4. Open the gripper to drop the spoon. SUBTASK REASONING: The arm is not currently near the spoon, so it needs to move to the spoon in order to grab it. SUBTASK: The first step is to move the arm to the spoon. MOVE REASONING: The spoon is to the left of the arm, so the arm needs to move left to reach it. MOVE: Move left. GRIPPER POSITION: [100, 153] VISIBLE OBJECTS: a green plastic spoon [40, 133, 75, 177], the scene [6, 1, 242, 250], a blue towel [92, 74, 135, 120], a green plastic spoon the spoon [40, 114, 77, 177] ACTION: \u9879\u0178\u0dc0\u9879\u0ba8\u5b5d\u5fe0"
+  },
+  {
+    "step": 13,
+    "mode": "full",
+    "assistant": "TASK:The remaining task is to put the spoon on the towel. PLAN: The plan to complete the task is: 1. Move the arm to the spoon. 2. Close the gripper to grab the spoon. 3. Move the arm to the towel. 4. Open the gripper to drop the spoon. SUBTASK REASONING: The arm is not currently near the spoon, so it needs to move to the spoon in order to grab it. SUBTASK: The first step is to move the arm to the spoon. MOVE REASONING: The spoon is to the left of the arm, so the arm needs to move left to reach it. MOVE: Move left. GRIPPER POSITION: [100, 161] VISIBLE OBJECTS: a green plastic spoon [40, 133, 75, 177], the scene [12, 39, 235, 249], a blue plastic spoon [108, 75, 135, 117], a green plastic spoon a blue plastic spoon [38, 76, 135, 176] ACTION: \u9879\u0388\u10de\u030d\ub9cc\u1ef1\u5fe0"
+  },
+  {
+    "step": 14,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be relocated to be placed on top of the towel. The arm is to the left of the spoon, thus it needs to move right. SUBTASK: Move to spoon. MOVE REASONING: The spoon is to the right of the arm, thus the arm needs to move backward to the right. MOVE: Move backward. GRIPPER POSITION: [100, 165] VISIBLE OBJECTS: a green plastic spoon [40, 133, 70, 175], the scene [18, 3, 240, 249], a green plastic spoon the spoon [40, 118, 72, 176] ACTION: \u8fd0\u98db\u10de\u982d\u559c\u0a3f\u5fe0"
+  },
+  {
+    "step": 15,
+    "mode": "full",
+    "assistant": "TASK:The remaining task is to put the spoon on the towel. PLAN: The plan to complete the task is: 1. Move the arm to the spoon. 2. Close the gripper to grab the spoon. 3. Move the arm to the towel. 4. Open the gripper to drop the spoon. SUBTASK REASONING: The arm is not currently near the spoon, so it needs to move to the spoon in order to grab it. SUBTASK: The first step is to move the arm to the spoon. MOVE REASONING: The spoon is to the left of the arm, so the arm needs to move left to reach it. MOVE: Move left. GRIPPER POSITION: [101, 172] VISIBLE OBJECTS: a green plastic spoon [39, 133, 75, 177], the scene [14, 3, 242, 250], a green plastic spoon the robot task [38, 128, 79, 179] ACTION: \u9879\u5b5d\u0dc0\u8fd0\u0ba8\u0388\u5fe0"
+  },
+  {
+    "step": 16,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be relocated to be placed on top of the towel. The arm is to the left of the spoon, thus it needs to move right. SUBTASK: Move to spoon. MOVE REASONING: The spoon is to the right of the arm, thus the arm needs to move backward to the right. MOVE: Move backward. GRIPPER POSITION: [94, 173] VISIBLE OBJECTS: a blue towel [110, 78, 136, 117], the scene [19, 3, 240, 249], a green toy spoon the [39, 135, 75, 175], a green toy spoon the spoon [38, 124, 82, 176] ACTION: \u8fd0\u98db\u10de\u982d\u4e38\u982d\u5fe0"
+  },
+  {
+    "step": 17,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be relocated to be placed on top of the towel. The arm is to the left of the spoon, thus it needs to move right. SUBTASK: Move to spoon. MOVE REASONING: The spoon is to the right of the arm, thus the arm needs to move backward to the right. MOVE: Move backward. GRIPPER POSITION: [98, 179] VISIBLE OBJECTS: a green plastic spoon [40, 133, 70, 175], the scene [18, 2, 242, 250] ACTION: \u8fd0\u98db\u5c45\u09cb\u4e38\u9648\u5fe0"
+  },
+  {
+    "step": 18,
+    "mode": "full",
+    "assistant": "TASK:The remaining task is to put the spoon on the towel. PLAN: The plan to complete the task is: 1. Move the arm to the spoon. 2. Close the gripper to grab the spoon. 3. Move the arm to the towel. 4. Open the gripper to drop the spoon. SUBTASK REASONING: The arm is not currently near the spoon, so it needs to move to the spoon in order to grab it. SUBTASK: The first step is to move the arm to the spoon. MOVE REASONING: The spoon is to the left of the arm, so the arm needs to move left to reach it. MOVE: Move left. GRIPPER POSITION: [99, 189] VISIBLE OBJECTS: a green plastic spoon [40, 139, 70, 176], the scene [14, 1, 242, 250], a green plastic spoon the robot task [39, 135, 73, 177] ACTION: \u5df4\u786e\u7c73\u786e\u0a3f\u62f3\u5fe0"
+  },
+  {
+    "step": 19,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be relocated to be placed on top of the towel. The arm is to the left of the spoon, thus it needs to move right. SUBTASK: Move to spoon. MOVE REASONING: The spoon is to the right of the arm, thus the arm needs to move backward to the right. MOVE: Move backward. GRIPPER POSITION: [90, 189] VISIBLE OBJECTS: a green plastic spoon [40, 133, 70, 175], the scene [18, 2, 242, 252], a green plastic spoon the spoon [40, 121, 86, 176] ACTION: \u8fd0\u98db\u10de\u0cb0\u9b3c\u0cb0\u5fe0"
+  },
+  {
+    "step": 20,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The arm is already in the correct position to start grasping the spoon. MOVE: Stop. GRIPPER POSITION: [90, 190] VISIBLE OBJECTS: a green plastic spoon [39, 136, 75, 175], the scene [10, 3, 240, 250], a green plastic spoon the spoon [40, 119, 85, 174] ACTION: \u1f7a\u98db\u64cd\u0d26\u98db\u0178\u5fe0"
+  },
+  {
+    "step": 21,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The arm is already in the correct position to start grasping the spoon. MOVE: Stop. GRIPPER POSITION: [90, 190] VISIBLE OBJECTS: a green plastic spoon [39, 135, 72, 175], the scene [10, 3, 240, 250], a blue towel [105, 74, 136, 117] ACTION: \u1f7a\u98db\u64cd\u0d26\u98db\u0178\u5fe0"
+  },
+  {
+    "step": 22,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The arm is already in the correct position to start grasping the spoon. MOVE: Stop. GRIPPER POSITION: [90, 190] VISIBLE OBJECTS: a green plastic spoon [39, 135, 72, 175], the scene [10, 3, 240, 250], a blue towel [105, 74, 136, 117] ACTION: \u1f7a\u98db\u64cd\u0d26\u98db\u0178\u5fe0"
+  },
+  {
+    "step": 23,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The arm is already in the correct position to start grasping the spoon. MOVE: Stop. GRIPPER POSITION: [90, 190] VISIBLE OBJECTS: a green plastic spoon [39, 135, 72, 175], the scene [9, 3, 240, 249], a green plastic spoon the spoon [38, 120, 83, 176] ACTION: \u5b5d\u0a3f\u030c\u9b3c\u02da\u9ce5\u5fe0"
+  },
+  {
+    "step": 24,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The arm is already in the correct position to start grasping the spoon. MOVE: Stop. GRIPPER POSITION: [87, 187] VISIBLE OBJECTS: a green plastic spoon a yellow plastic corn [39, 140, 63, 175], a green plastic spoon a yellow plastic corn [40, 141, 57, 174], the scene [9, 0, 242, 251], the scene [17, 2, 242, 250], a green plastic spoon the spoon [40, 131, 85, 176] ACTION: \u98db\u0388\u53cd\u064b\u06be\u2593\u5fe0"
+  },
+  {
+    "step": 25,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The arm is already in the correct position to start grasping the spoon. MOVE: Stop. GRIPPER POSITION: [87, 187] VISIBLE OBJECTS: a green plastic spoon a yellow plastic corn [39, 145, 63, 175], a green plastic spoon a yellow plastic corn [40, 146, 57, 174], the scene [10, 4, 240, 249], a green plastic spoon [38, 139, 62, 176] ACTION: \u8bdd\u5b5d\u1793\u786e\u4e48\u09cb\u5fe0"
+  },
+  {
+    "step": 26,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The arm is already in the correct position to start grasping the spoon. MOVE: Stop. GRIPPER POSITION: [87, 187] VISIBLE OBJECTS: a green plastic spoon a yellow plastic corn [39, 145, 63, 175], a green plastic spoon a yellow plastic corn [40, 146, 57, 174], the scene [10, 4, 240, 249], a blue towel [105, 71, 139, 120] ACTION: \u8bdd\u5b5d\u5174\u6c60\u9879\u09cb\u5fe0"
+  },
+  {
+    "step": 27,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The arm is already in the correct position to start grasping the spoon. MOVE: Stop. GRIPPER POSITION: [87, 187] VISIBLE OBJECTS: a green plastic spoon a yellow plastic corn [39, 138, 64, 175], a green plastic spoon [43, 152, 56, 175], a blue plastic spoon [45, 126, 82, 174], a blue plastic spoon [44, 128, 61, 174], the scene [10, 0, 247, 251] ACTION: \u6d4b\u02da\u5174\u671b\uc6d4\u6c60\u5fe0"
+  },
+  {
+    "step": 28,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The spoon is already grasped. MOVE: Stop. GRIPPER POSITION: [87, 193] VISIBLE OBJECTS: a green plastic spoon a yellow plastic banana [40, 133, 75, 175], a blue a green plastic banana [43, 144, 66, 175], a blue wall [0, 0, 255, 122], the robot arm [5, 0, 123, 212] ACTION: \u6d4b\u8ad6\u4eee\u030d\u5220\u901f\u5fe0"
+  },
+  {
+    "step": 29,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The spoon is already grasped. MOVE: Stop. GRIPPER POSITION: [87, 193] VISIBLE OBJECTS: a green plastic spoon [40, 135, 75, 177], the scene [14, 5, 240, 250], a blue towel [105, 74, 138, 118] ACTION: \u8bdd\u06be\u64cd\u671b\uc885\u9ebb\u5fe0"
+  },
+  {
+    "step": 30,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The arm is already in the correct position to start grasping the spoon. MOVE: Stop. GRIPPER POSITION: [87, 193] VISIBLE OBJECTS: a green plastic spoon a yellow plastic banana [40, 135, 67, 175], a blue a green plastic banana [42, 145, 65, 175], a blue cloth [105, 68, 139, 121], the robot arm [5, 0, 123, 212] ACTION: \u8fd1\u8d8a\u10de\u4e38\u8a08\u975e\u5fe0"
+  },
+  {
+    "step": 31,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The spoon is already grasped. MOVE: Stop. GRIPPER POSITION: [84, 193] VISIBLE OBJECTS: a green toy spoon a yellow toy banana [40, 146, 59, 175], a green toy spoon a yellow toy banana [40, 134, 82, 174], a blue bottle [0, 212, 71, 255], the scene [5, 0, 247, 251], a green toy spoon a yellow toy banana [38, 135, 59, 176] ACTION: \u65af\u0178\u5df4\u6d1e\ud835\udcdd\u09cb\u5fe0"
+  },
+  {
+    "step": 32,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The arm is already in the correct position to start grasping the spoon. MOVE: Stop. GRIPPER POSITION: [84, 193] VISIBLE OBJECTS: a green toy spoon a yellow toy banana [39, 138, 64, 175], a green toy spoon a yellow toy banana [40, 152, 57, 175], a blue towel [102, 69, 139, 121], a green toy spoon [38, 143, 57, 176], a blue towel [96, 62, 145, 126], the scene [7, 2, 247, 253] ACTION: \u5b5d\u0a3f\u5ba2\u5e84\u96c5\u0a3f\u5fe0"
+  },
+  {
+    "step": 33,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The spoon is already grasped. MOVE: Stop. GRIPPER POSITION: [84, 193] VISIBLE OBJECTS: a green toy spoon a yellow toy banana [39, 135, 64, 175], a green toy spoon [43, 155, 58, 177], a blue towel [101, 70, 136, 118], the scene [10, 3, 241, 250] ACTION: \u9ce5\u1780\uc911\u975e\u52a9\u83dc\u5fe0"
+  },
+  {
+    "step": 34,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The arm is still and needs to stop to grasp the spoon. MOVE: Stop. GRIPPER POSITION: [80, 191] VISIBLE OBJECTS: a green toy spoon a blue toy [39, 148, 58, 173], a green toy spoon a blue toy [37, 143, 69, 176], the scene [10, 4, 240, 250] ACTION: \u9ebb\u8cb4\u53cd\u5174\u9879\u2964\u5fe0"
+  },
+  {
+    "step": 35,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The spoon is already grasped. MOVE: Stop. GRIPPER POSITION: [80, 187] VISIBLE OBJECTS: a blue towel [92, 71, 136, 117], a green toy spoon a yellow toy spoon [39, 148, 58, 173], a green toy spoon a yellow toy spoon [38, 133, 67, 173], the scene [7, 3, 242, 250], the robot arm [5, 1, 116, 205] ACTION: \u9ce5\u0d9a\u030c\u8fd1\u5510\u9ebb\u5fe0"
+  },
+  {
+    "step": 36,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The spoon is already grasped. MOVE: Stop. GRIPPER POSITION: [80, 187] VISIBLE OBJECTS: a blue towel [92, 71, 135, 117], a green toy spoon a yellow toy spoon [39, 148, 58, 173], a green toy spoon a yellow toy spoon [38, 133, 67, 173], the scene [7, 3, 242, 250], the robot [2, 0, 112, 203] ACTION: \u6d4b\u7ea2\u030d\u8cb4\u2964\u09cb\u5fe0"
+  },
+  {
+    "step": 37,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The spoon is already grasped. MOVE: Stop. GRIPPER POSITION: [84, 187] VISIBLE OBJECTS: a blue towel [94, 71, 136, 117], a green toy spoon a yellow toy spoon [39, 133, 64, 174], the scene [10, 44, 242, 250], a green toy spoon a yellow toy spoon [37, 123, 69, 176] ACTION: \u786e\u6c60\u02c7\u975e\ucc28\u83dc\u5fe0"
+  },
+  {
+    "step": 38,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The spoon is already grasped. MOVE: Stop. GRIPPER POSITION: [80, 187] VISIBLE OBJECTS: a blue towel [92, 71, 135, 117], a green toy spoon a yellow toy spoon [39, 148, 58, 173], a green toy spoon a yellow toy spoon [38, 144, 65, 176], the scene [7, 1, 240, 239], the robot [2, 0, 116, 205] ACTION: \u9ce5\u5b5d\u64cd\u662d\u9879\u9054\u5fe0"
+  },
+  {
+    "step": 39,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The spoon is already grasped. MOVE: Stop. GRIPPER POSITION: [84, 184] VISIBLE OBJECTS: a green toy spoon a yellow toy banana [40, 146, 59, 175], a green toy spoon a yellow toy banana [44, 134, 62, 174], a blue towel [99, 71, 138, 118], the scene [9, 10, 242, 250], a green toy spoon a yellow toy banana the robot task [38, 133, 63, 175] ACTION: \u975e\u6e21\u5174\u5854\u5bfc\u975e\u5fe0"
+  },
+  {
+    "step": 40,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The spoon is already grasped. MOVE: Stop. GRIPPER POSITION: [84, 184] VISIBLE OBJECTS: a blue towel [94, 71, 136, 117], a green toy spoon a yellow toy banana [41, 136, 66, 172], a green toy spoon a yellow toy banana [44, 145, 62, 172], the scene [12, 10, 242, 249], the robot task [5, 0, 116, 203] ACTION: \u9ce5\u06be\uc911\u975e\u6d1e\u6d4b\u5fe0"
+  },
+  {
+    "step": 41,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The spoon is already grasped. MOVE: Stop. GRIPPER POSITION: [80, 187] VISIBLE OBJECTS: a blue towel [92, 71, 135, 117], a green toy spoon a yellow toy spoon [41, 148, 59, 175], a green toy spoon a yellow toy spoon [42, 133, 62, 173], the scene [10, 4, 240, 250], the robot [4, 1, 112, 201] ACTION: \u6d4b\u09cb\u88c5\u975e\u3050\u7ea2\u5fe0"
+  },
+  {
+    "step": 42,
+    "mode": "full",
+    "assistant": "TASK:The remaining task is to put the spoon on the towel. PLAN: The plan to complete the task is: 1. Move the arm to the spoon. 2. Close the gripper to grab the spoon. 3. Move the arm to the towel. 4. Open the gripper to drop the spoon. SUBTASK REASONING: The arm is not currently near the spoon, so it needs to move to the spoon in order to grab it. SUBTASK: The first step is to move the arm to the spoon. MOVE REASONING: The arm is currently still, so no movement is necessary. MOVE: Stop. GRIPPER POSITION: [87, 184] VISIBLE OBJECTS: a green toy spoon [43, 146, 62, 175], a green toy spoon [43, 139, 85, 177], the scene [9, 2, 242, 250], a blue bottle a green toy [2, 1, 112, 203] ACTION: \u5b5d\u7ea2\u0dc0\u1e33\u7fa4\u046b\u5fe0"
+  },
+  {
+    "step": 43,
+    "mode": "full",
+    "assistant": "TASK:The spoon needs to be placed on the white towel. PLAN: Move to the spoon, grasp the spoon, move to the towel, and release the spoon. SUBTASK REASONING: The spoon needs to be grasped before it can be moved to the towel. SUBTASK: Grasp the spoon. MOVE REASONING: The spoon is below the arm and needs to be lifted up before it can be grasped. MOVE: Move up. GRIPPER POSITION: [79, 189] VISIBLE OBJECTS: a green toy spoon [41, 146, 62, 175], the scene [12, 40, 235, 249], a green toy spoon the robot arm [38, 141, 69, 177], a white towel [91, 68, 137, 120] ACTION: \u0d9a\u8fde\u0a3f\u2964\u02c7\u662d\u5fe0"
+  },
+  {
+    "step": 44,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The spoon is already grasped. MOVE: Stop. GRIPPER POSITION: [87, 187] VISIBLE OBJECTS: a green toy spoon a yellow toy banana [40, 135, 75, 175], a green toy spoon [43, 144, 60, 175], a blue towel [95, 70, 136, 119], the scene [9, 2, 242, 250], the robot task a green toy spoon [40, 143, 63, 177] ACTION: \u0388\u98df\u4e66\u5e84\u2593\u98df\u5fe0"
+  },
+  {
+    "step": 45,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The spoon is already grasped. MOVE: Stop. GRIPPER POSITION: [87, 187] VISIBLE OBJECTS: a green toy spoon a yellow toy banana [40, 135, 75, 175], a green toy spoon [43, 144, 62, 175], blue towel [0, 213, 46, 254], a blue towel [96, 70, 139, 120], the scene [9, 10, 240, 247], a green toy spoon a yellow toy banana the spoon [40, 134, 77, 176] ACTION: \u064b\u06be\u0d37\u3080\u4e48\u0a3f\u5fe0"
+  },
+  {
+    "step": 46,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The spoon is already grasped. MOVE: Stop. GRIPPER POSITION: [84, 180] VISIBLE OBJECTS: a blue towel [94, 71, 136, 117], a green toy spoon a yellow toy banana [41, 135, 66, 177], the scene [10, 3, 240, 250], the robot task a green toy spoon [43, 133, 109, 206] ACTION: \u276f\u09cb\u88c5\u202d\u10de\u7ea2\u5fe0"
+  },
+  {
+    "step": 47,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The spoon is already grasped. MOVE: Stop. GRIPPER POSITION: [87, 184] VISIBLE OBJECTS: a blue towel [92, 71, 135, 117], a green toy spoon a yellow toy banana [40, 136, 66, 175], the scene [10, 3, 240, 250], the robot task a green toy spoon [40, 135, 106, 198] ACTION: \u0388\u9648\u10de\u9b3c\uc2dd\u0a3f\u5fe0"
+  },
+  {
+    "step": 48,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The spoon is already grasped. MOVE: Stop. GRIPPER POSITION: [80, 187] VISIBLE OBJECTS: a blue towel [92, 71, 135, 117], the scene [10, 40, 240, 249], a green toy spoon [39, 146, 66, 177], a green toy spoon the robot arm [12, 0, 113, 203] ACTION: \u559c\u09cb\u101e\u0d36\u0925\u0d26\u5fe0"
+  },
+  {
+    "step": 49,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The arm is already in the correct position to start grasping the spoon. MOVE: Stop. GRIPPER POSITION: [87, 180] VISIBLE OBJECTS: a green toy spoon a blue toy spoon [40, 146, 67, 177], a green toy spoon a blue toy spoon [39, 134, 77, 177], a blue toy spoon [90, 69, 137, 121], the scene [10, 1, 242, 250] ACTION: \u064b\u5b5d\u1d49\u2593\u559c\u5e84\u5fe0"
+  },
+  {
+    "step": 50,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The arm is already in the correct position to start grasping the spoon. MOVE: Stop. GRIPPER POSITION: [87, 180] VISIBLE OBJECTS: a green toy spoon a yellow toy banana [40, 146, 59, 175], a blue towel [93, 71, 137, 118], the scene [10, 4, 240, 250], the robot arm [5, 0, 120, 203], a green toy spoon a yellow toy banana [37, 138, 67, 180] ACTION: \u064b\u0388\u5174\u6d1e\u5e0c\u0d9a\u5fe0"
+  },
+  {
+    "step": 51,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The arm is already in the correct position to start grasping the spoon. MOVE: Stop. GRIPPER POSITION: [87, 180] VISIBLE OBJECTS: a green toy spoon a blue toy spoon [40, 146, 66, 175], a green toy spoon a blue toy spoon [39, 134, 76, 176], a wooden table [23, 58, 237, 247] ACTION: \u9ebb\u1780\u5c45\u901f\ucc28\u276f\u5fe0"
+  },
+  {
+    "step": 52,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The arm is still and needs to stop to grasp the spoon. MOVE: Stop. GRIPPER POSITION: [80, 180] VISIBLE OBJECTS: a green toy spoon a blue toy spoon [42, 147, 61, 175], a green toy spoon a blue toy spoon [42, 133, 63, 174], a blue toy spoon [90, 70, 136, 117], a green toy spoon [38, 142, 67, 180], a wooden table [33, 61, 232, 245] ACTION: \u62f3\u02da\u6c60\u8d25\u7ed9\u79cd\u5fe0"
+  },
+  {
+    "step": 53,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be relocated to be placed on top of the towel. The arm is to the left of the spoon, thus it should move right. SUBTASK: Move to spoon. MOVE REASONING: The spoon is to the right of the arm, thus the arm should move backward to the right. MOVE: Move backward. GRIPPER POSITION: [89, 179] VISIBLE OBJECTS: a blue towel [91, 70, 136, 117], a green toy spoon [39, 148, 58, 173], a green toy spoon the robot arm [38, 131, 67, 173], the scene [10, 0, 241, 252] ACTION: \u5bfc\u0275\u0fb1\u9054\u5065\u202d\u5fe0"
+  },
+  {
+    "step": 54,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be relocated to be placed on top of the towel. The arm is to the left of the spoon, thus it should move right. SUBTASK: Move to spoon. MOVE REASONING: The spoon is to the right of the arm, thus the arm should move to the right. MOVE: Move right. GRIPPER POSITION: [89, 179] VISIBLE OBJECTS: a green plastic spoon [39, 137, 66, 173], the scene [7, 3, 243, 250], a blue towel [90, 70, 137, 118] ACTION: \u9879\u786e\u04a1\u8cb4\u5df4\u5854\u5fe0"
+  },
+  {
+    "step": 55,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped before it can be moved. SUBTASK: Grasp spoon. MOVE REASONING: The arm is already in the correct position to grasp the spoon. MOVE: Stop. GRIPPER POSITION: [87, 177] VISIBLE OBJECTS: a green toy spoon [41, 146, 62, 175], a green toy spoon the spoon [42, 147, 56, 174], a blue towel [84, 70, 136, 119], the scene [10, 39, 240, 248], the scene the towel [43, 69, 135, 175], the towel [81, 62, 145, 130], a wooden table [17, 43, 241, 252] ACTION: \u982d\u0388\u0db8\u9648\u901f\u1f7a\u5fe0"
+  },
+  {
+    "step": 56,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped before it can be moved. SUBTASK: Grasp spoon. MOVE REASONING: The arm is already in the correct position to grasp the spoon. MOVE: Stop. GRIPPER POSITION: [87, 177] VISIBLE OBJECTS: a green toy spoon [41, 146, 62, 175], a green toy spoon the robot arm [42, 147, 107, 200], a wooden table [24, 43, 235, 247] ACTION: \u8bdd\u5b5d\u5174\u276f\u0388\u519b\u5fe0"
+  },
+  {
+    "step": 57,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped to be moved. SUBTASK: Grasp spoon. MOVE REASONING: The arm is already in the correct position to grasp the spoon. MOVE: Stop. GRIPPER POSITION: [80, 180] VISIBLE OBJECTS: a green toy spoon a yellow toy banana [39, 146, 52, 170], a blue towel [82, 70, 135, 119], the scene [3, 1, 253, 253], the robot arm a green toy spoon the spoon [37, 140, 106, 200] ACTION: \u8bdd\u98db\u030c\u4eee\u0db8\u901f\u5fe0"
+  },
+  {
+    "step": 58,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped before it can be moved. SUBTASK: Grasp spoon. MOVE REASONING: The arm is already in the correct position to grasp the spoon. MOVE: Stop. GRIPPER POSITION: [87, 177] VISIBLE OBJECTS: a green toy spoon [41, 146, 62, 175], a green toy spoon the robot arm [42, 141, 84, 176], a wooden table [24, 42, 237, 250] ACTION: \u8bdd\u5b5d\ud0c0\u662d\u821e\u0a3f\u5fe0"
+  },
+  {
+    "step": 59,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon needs to be grasped before it can be moved. SUBTASK: Grasp spoon. MOVE REASONING: The arm is already in the correct position to grasp the spoon. MOVE: Stop. GRIPPER POSITION: [89, 173] VISIBLE OBJECTS: a green toy spoon [39, 148, 58, 176], a green toy spoon the robot arm [38, 147, 65, 177], the scene [10, 12, 240, 248], a blue towel [89, 71, 135, 117] ACTION: \u1f7a\u98df\u02c7\u9b3c\u0d36\u9ce5\u5fe0"
+  }
+]

@@ -24,6 +24,27 @@ B-SimplerScore 为两个任务成功率的平均，再乘 100。
 
 相对 Base：T1 +50.0 个百分点，T2 +30.0 个百分点，平均分 +40.0 个百分点。v20 的权重按训练动作 token 准确率保存，even10 分数没有参与这次选择。
 
+## ECoT 对照
+
+另一条线在 `../agent/`：公开的 Embodied-CoT（`Embodied-CoT/ecot-openvla-7b-bridge`）以及本次 LoRA。每一步先写出 TASK / PLAN / VISIBLE OBJECTS / SUBTASK / MOVE，再出 7 维动作。even10 清单与上面相同。**提交的 Final 仍是 v20，不是 ECoT LoRA。**
+
+| 模型 | 训练要点 | T1 勺子 | T2 茄子 | B-SimplerScore |
+| --- | --- | ---: | ---: | ---: |
+| ECoT Base | 公开 Bridge CoT checkpoint，本次未微调 | 3/10 | 0/10 | 15.0 |
+| ECoT LoRA | rank 8，只打 `q_proj`/`v_proj`，step 550 早停 | 0/10 | 0/10 | 0.0 |
+
+ECoT Base 的勺子成功布局是 6、8、20；茄子 10 次全失败。LoRA 的 T1 layout 12、14、16、20 因推理服务 HTTP 500 中断，其余 16 次跑满 60 步后失败，20 次均未成功。视频在 `final_results/ecot_base/` 与 `final_results/ecot_lora/`。
+
+```bash
+# Base
+cd ../agent
+CUDA_VISIBLE_DEVICES=1 bash scripts/run_ecot_even10.sh
+
+# LoRA（合并权重在 models/ecot-bridge-lora）
+CUDA_VISIBLE_DEVICES=1 MODEL=models/ecot-bridge-lora LABEL=ecot_lora \
+  bash scripts/run_ecot_even10.sh
+```
+
 ## 怎么运行
 
 两个环境：

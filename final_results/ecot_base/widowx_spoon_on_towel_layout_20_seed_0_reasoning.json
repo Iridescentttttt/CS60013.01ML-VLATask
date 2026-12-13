@@ -1,0 +1,137 @@
+[
+  {
+    "step": 0,
+    "mode": "full",
+    "assistant": "TASK:To put the spoon on the towel, the robot needs to first move to the spoon, grasp it, lift it, then move to the towel and place the spoon on it. PLAN: 1. Move to the spoon. 2. Grasp the spoon. 3. Lift the spoon. 4. Move to the towel. 5. Place the spoon on the towel. SUBTASK REASONING: The spoon is the first object that needs to be manipulated, so the robot needs to move to it. SUBTASK: 1. Move to the spoon. MOVE REASONING: The spoon is below the robot's initial position, so the robot needs to move down. MOVE: Move down GRIPPER POSITION: [130, 83] VISIBLE OBJECTS: the scene [10, 36, 239, 248], the towel [138, 94, 198, 150], a green spoon the spoon [113, 145, 160, 226] ACTION: \u4e48\u0388\u821e\u8ad6\ucc28\u0178\u5fe0"
+  },
+  {
+    "step": 1,
+    "mode": "full",
+    "assistant": "TASK:To pick up the spoon, move to the spoon, grasp the spoon, and lift the spoon. PLAN: Move to the spoon, grasp the spoon, and lift the spoon. SUBTASK REASONING: The spoon is on the table, so the arm needs to move to the spoon in order to grasp it. SUBTASK: Move to the spoon. MOVE REASONING: To move closer to the spoon. MOVE: Move backward right. GRIPPER POSITION: [130, 89] VISIBLE OBJECTS: the scene [8, 33, 239, 249], a green plastic spoon [113, 147, 159, 227], a silver metal spoon [128, 143, 160, 182], the robot task [108, 94, 198, 231], a green plastic spoon the robot task [110, 145, 160, 227], the scene [3, 3, 245, 247 white towel the towel [138, 94, 199, 153] ACTION: \u5f18\u0925\u1d49\u030d\u6e21\u04a1\u5fe0"
+  },
+  {
+    "step": 2,
+    "mode": "full",
+    "assistant": "TASK:To put the spoon on the towel, the robot needs to first move to the spoon, grasp it, lift it, then move to the towel and place the spoon on it. PLAN: 1. Move to the spoon. 2. Grasp the spoon. 3. Lift the spoon. 4. Move to the towel. 5. Place the spoon on the towel. SUBTASK REASONING: The spoon is the first object that needs to be manipulated, so the robot needs to move to it. SUBTASK: 1. Move to the spoon. MOVE REASONING: The spoon is below the robot's initial position, so the robot needs to move down. MOVE: Move down GRIPPER POSITION: [130, 99] VISIBLE OBJECTS: the scene [9, 33, 240, 249], a silver spoon the robot arm [111, 143, 162, 227], a green plastic spoon [114, 163, 145, 225], a green plastic spoon [113, 146, 154, 225], a green plastic spoon the robot arm [106, 141, 168, 230] ACTION: \u4e48\u0388\uff11\u5b5d\u0566\u0126\u5fe0"
+  },
+  {
+    "step": 3,
+    "mode": "full",
+    "assistant": "TASK:To put the spoon on the towel, the robot needs to first move to the spoon, grasp it, lift it, then move to the towel and place the spoon on it. PLAN: 1. Move to the spoon. 2. Grasp the spoon. 3. Lift the spoon. 4. Move to the towel. 5. Place the spoon on the towel. SUBTASK REASONING: The spoon is the first object that needs to be manipulated, so the robot needs to move towards it. SUBTASK: 1. Move to the spoon. MOVE REASONING: The spoon is below the robot's initial position, so the robot needs to move down. MOVE: Move down GRIPPER POSITION: [130, 109] VISIBLE OBJECTS: a green plastic spoon [113, 146, 159, 226], a silver metal spoon [130, 145, 158, 178], a green plastic spoon the spoon [111, 145, 161, 226], the scene [4, 0, 245, 249], the scene [3, 0, 253, 253], a gray wall [1, -1, 75, 254], the robot [100, 1, 182, 128], a blue cloth [136, 95, 199, 152] ACTION: \u9879\u1ef1\uff11\u6d1e\u770b\u1ef1\u5fe0"
+  },
+  {
+    "step": 4,
+    "mode": "full",
+    "assistant": "TASK:To put the spoon on the towel, the robot needs to first move to the spoon, grasp it, lift it, then move to the towel and place the spoon on it. PLAN: 1. Move to the spoon. 2. Grasp the spoon. 3. Lift the spoon. 4. Move to the towel. 5. Place the spoon on the towel. SUBTASK REASONING: The spoon is the first object that needs to be interacted with in order to complete the task. The robot needs to move towards it before it can grasp it. SUBTASK: 1. Move to the spoon. MOVE REASONING: The spoon is below the robot's initial position, so the robot needs to move down to reach it. MOVE: Move down GRIPPER POSITION: [130, 116] VISIBLE OBJECTS: a green spoon [113, 145, 159, 226], a black robot arm [103, 1, 170, 128], a black robot arm [104, 53, 169, 129], a green spoon [112, 145, 160, 226], which is on a wooden table [10, 39, 240, 249] ACTION: \u79cd\u1ef1\u5510\u064b\u770b\u519b\u5fe0"
+  },
+  {
+    "step": 5,
+    "mode": "full",
+    "assistant": "TASK:To put the spoon on the towel, the arm needs to move to the spoon, grasp it, lift it, move it above the towel, lower it onto the towel, and release it. PLAN: Move to the spoon, grasp it, lift it, move it above the towel, lower it onto the towel, release it. SUBTASK REASONING: The spoon is the closest object to the arm, and it needs to be grasped first. SUBTASK: Move to the spoon. MOVE REASONING: The spoon is below the arm. MOVE: Move down. GRIPPER POSITION: [130, 123] VISIBLE OBJECTS: the scene [6, 0, 246, 251], a green spoon the robot task [113, 145, 160, 226], a green spoon the robot task [112, 145, 161, 227], a white towel [139, 94, 198, 153] ACTION: \u79cd\ud68c\u0e0d\u8fde\u6e21\uff11\u5fe0"
+  },
+  {
+    "step": 6,
+    "mode": "full",
+    "assistant": "TASK:To put the spoon on the towel, the robotic arm needs to move the spoon to the towel first. PLAN: 1. Move the spoon to the towel. 2. Pick up the spoon. 3. Move the spoon to the towel. 4. Put the spoon on the towel. SUBTASK REASONING: The spoon is currently not at the towel, so the robotic arm needs to move it to the towel first. SUBTASK: 1. Move the spoon to the towel. MOVE REASONING: The towel is below the robotic arm, so the robotic arm needs to move down to reach it. MOVE: move down GRIPPER POSITION: [140, 140] VISIBLE OBJECTS: a green plastic spoon [113, 171, 149, 224], the scene [6, 1, 242, 248], a green plastic spoon the robot arm [110, 141, 164, 226], a blue towel [135, 98, 198, 153] ACTION: \u4e48\u0126\ud835\udcdd\u5b5d\u10ea\u519b\u5fe0"
+  },
+  {
+    "step": 7,
+    "mode": "full",
+    "assistant": "TASK:To put the spoon on the towel, the arm needs to move to the spoon, grasp it, lift it, move it above the towel, lower it onto the towel and release it. PLAN: Move to the spoon, grasp it, lift it, move it above the towel, lower it onto the towel, release it SUBTASK REASONING: The spoon is on the table, so the arm needs to move to the spoon to grasp it. SUBTASK: Move to the spoon MOVE REASONING: The spoon is to the left of the arm, so the arm needs to move left to reach it. MOVE: move left GRIPPER POSITION: [145, 143] VISIBLE OBJECTS: a green plastic spoon [113, 171, 149, 224], the scene [8, 40, 240, 246], the scene [3, 0, 254, 252], a green plastic spoon the spoon [112, 145, 163, 225], a green plastic spoon the spoon [110, 145, 165, 226], a white towel [132, 98, 199, 152] ACTION: \u4e48\u0126\u1d49\u5b5d\u7fa4\u5e84\u5fe0"
+  },
+  {
+    "step": 8,
+    "mode": "full",
+    "assistant": "TASK:To put the spoon on the towel, the arm needs to move to the spoon, grasp it, lift it, move it above the towel, lower it onto the towel and release it. PLAN: Move to the spoon, grasp it, lift it, move it above the towel, lower it onto the towel, release it SUBTASK REASONING: The spoon is the first object that needs to be manipulated, so the arm needs to move to it. SUBTASK: Move to the spoon MOVE REASONING: The spoon is located to the left of the arm. MOVE: Move left GRIPPER POSITION: [145, 151] VISIBLE OBJECTS: a yellow spoon [113, 171, 149, 226], a green handle [112, 170, 150, 226], the scene [6, 4, 242, 244], the spoon [112, 144, 163, 226], a green handle the spoon [110, 144, 160, 226], a white towel [163, 99, 199, 150] ACTION: \u8cb4\u0126\ud835\udcdd\u5b5d\u093c\u0178\u5fe0"
+  },
+  {
+    "step": 9,
+    "mode": "full",
+    "assistant": "TASK:To put the spoon on the towel, the arm needs to move to the spoon, grasp it, lift it, move it above the towel, lower it onto the towel and release it. PLAN: Move to the spoon, grasp it, lift it, move it above the towel, lower it onto the towel, release it SUBTASK REASONING: The spoon is on the table and the arm is not at the spoon yet. SUBTASK: Move to the spoon MOVE REASONING: The spoon is to the left of the arm. MOVE: Move left GRIPPER POSITION: [145, 160] VISIBLE OBJECTS: a green plastic spoon [113, 163, 149, 225], the scene [8, 0, 240, 249], the robot task [88, 1, 183, 179], a green plastic spoon the spoon [112, 149, 158, 227], a brown wooden table [13, 40, 240, 247] ACTION: \u8cb4\u7ea2\u1d49\u5b5d\u7fa4\u8ad6\u5fe0"
+  },
+  {
+    "step": 10,
+    "mode": "full",
+    "assistant": "TASK:To put the spoon on the towel, the arm needs to first move to the spoon, grasp it, and then move to the towel and release the spoon. PLAN: Move to the spoon, grasp it, move to the towel, release the spoon. SUBTASK REASONING: The spoon is on the table and the arm is not at the spoon, so the arm needs to move to the spoon first. SUBTASK: Move to the spoon. MOVE REASONING: The spoon is to the right and below the arm, so the arm needs to move right and down to reach it. MOVE: Move right down. GRIPPER POSITION: [140, 159] VISIBLE OBJECTS: a green plastic spoon [113, 169, 149, 226], the scene [3, -1, 246, 251], a green plastic spoon the robot arm [110, 153, 160, 227], a white towel [160, 99, 199, 153] ACTION: \u9879\u0126\u02c7\u9879\u4e38\u0d9a\u5fe0"
+  },
+  {
+    "step": 11,
+    "mode": "full",
+    "assistant": "TASK:To put the spoon on the towel, the arm needs to first move to the spoon, grasp it, and then move to the towel and place the spoon on it. PLAN: 1. Move to the spoon. 2. Grasp the spoon. 3. Move to the towel. 4. Place the spoon on the towel. SUBTASK REASONING: The spoon is located on the table, to the left of the towel. The arm needs to move down to reach the spoon. SUBTASK: 1. Move to the spoon. MOVE REASONING: The spoon is located below the arm, so the arm needs to move down to reach it. MOVE: Move down GRIPPER POSITION: [140, 176] VISIBLE OBJECTS: a green plastic spoon [113, 173, 140, 225], the scene [4, 0, 244, 249], a green plastic spoon the robot arm [109, 165, 156, 228], a white towel [161, 99, 199, 153] ACTION: \u53cd\u1780\uc6d4\u6c60\u0bb1\u04a1\u5fe0"
+  },
+  {
+    "step": 12,
+    "mode": "full",
+    "assistant": "TASK:To put the spoon on the towel, the arm needs to first move to the spoon, grasp it, and then move to the towel and place the spoon on it. PLAN: 1. Move to the spoon. 2. Grasp the spoon. 3. Move to the towel. 4. Place the spoon on the towel. SUBTASK REASONING: The spoon is located on the table, below the arm. The arm needs to move down to reach the spoon. SUBTASK: 1. Move to the spoon. MOVE REASONING: The spoon is located below the arm, so the arm needs to move down to reach it. MOVE: Move down GRIPPER POSITION: [140, 179] VISIBLE OBJECTS: a yellow spoon [112, 170, 146, 225], the scene [16, 42, 228, 243], the scene [3, 2, 254, 252] ACTION: \u8cb4\u5b5d\u821e\u8fde\u093c\u982d\u5fe0"
+  },
+  {
+    "step": 13,
+    "mode": "full",
+    "assistant": "TASK:To put the spoon on the towel, the arm needs to first move to the spoon, grasp it, and then move to the towel and place the spoon on it. PLAN: 1. Move to the spoon. 2. Grasp the spoon. 3. Move to the towel. 4. Place the spoon on the towel. SUBTASK REASONING: The arm is at the spoon and is holding it, so it should now grasp the spoon. SUBTASK: 2. Grasp the spoon. MOVE REASONING: The spoon is below the arm and the arm needs to close the gripper to grasp the spoon. MOVE: Move down, close gripper GRIPPER POSITION: [139, 183] VISIBLE OBJECTS: a yellow spoon [113, 173, 140, 225], the scene [6, 2, 242, 244], a blue towel towel [157, 99, 199, 152], a black cord [1, 199, 39, 254], the robot [66, 2, 179, 209] ACTION: \u5df4\u2593\u52a9\u5e84\u7d22\u0388\u5fe0"
+  },
+  {
+    "step": 14,
+    "mode": "full",
+    "assistant": "TASK:To put the spoon on the towel, the arm needs to first move to the spoon, grasp it, and then move to the towel and place the spoon on it. PLAN: 1. Move to the spoon. 2. Grasp the spoon. 3. Move to the towel. 4. Place the spoon on the towel. SUBTASK REASONING: The arm is at the spoon and is holding it, so it should now grasp it. SUBTASK: 2. Grasp the spoon. MOVE REASONING: The arm is already at the spoon and the gripper is already closed, so it should stop moving. MOVE: stop GRIPPER POSITION: [137, 189] VISIBLE OBJECTS: a yellow spoon [112, 173, 140, 225], the scene [5, 0, 244, 249], the robot task [60, 1, 173, 210], a blue towel [157, 99, 198, 153] ACTION: \u98db\u0126\uc6d4\u030d\u62f3\u7ea2\u5fe0"
+  },
+  {
+    "step": 15,
+    "mode": "full",
+    "assistant": "TASK:To put the spoon on the towel, the arm needs to first move to the spoon, grasp it, and then move to the towel and place the spoon on it. PLAN: 1. Move to the spoon. 2. Grasp the spoon. 3. Move to the towel. 4. Place the spoon on the towel. SUBTASK REASONING: The arm is at the spoon and is holding it, so it should now grasp the spoon. SUBTASK: 2. Grasp the spoon. MOVE REASONING: The spoon is below the arm and the arm needs to close the gripper to grasp it. MOVE: Close gripper GRIPPER POSITION: [139, 189] VISIBLE OBJECTS: a yellow spoon [113, 178, 140, 225], a blue towel [155, 99, 198, 152], the robot [60, 0, 174, 210], the scene [1, 0, 245, 251] ACTION: \u9879\u7532\u02c7\u064b\u5f66\u786e\u5fe0"
+  },
+  {
+    "step": 16,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move the spoon to the towel. PLAN: Plan: move the spoon to the towel, place the spoon on the towel. SUBTASK REASONING: The spoon is on the table, below the height of the towel, so the arm needs to move down to reach it. SUBTASK: Subtask: lower the spoon to the height of the towel. MOVE REASONING: The spoon is below the height of the towel, so the arm needs to move down to reach it. The gripper is still holding the spoon, so the gripper needs to be kept closed. MOVE: Move: move down, close gripper. GRIPPER POSITION: [130, 184] VISIBLE OBJECTS: a yellow spoon [110, 173, 140, 225], a blue towel [153, 98, 198, 150], the robot [56, 1, 164, 206] ACTION: \u0d9a\u0126\u0e0d\u0126\u885b\u9879\u0178"
+  },
+  {
+    "step": 17,
+    "mode": "full",
+    "assistant": "TASK:To put the spoon on the towel, the arm needs to grab the spoon, lift it, move the spoon to the towel, lower the spoon, and release the spoon. PLAN: 1. Grab the spoon. 2. Lift the spoon. 3. Move the spoon to the towel. 4. Lower the spoon. 5. Release the spoon. SUBTASK REASONING: The spoon is on the table and the arm needs to grab it. SUBTASK: 1. Grab the spoon. MOVE REASONING: The arm needs to close the gripper to grab the spoon. MOVE: close gripper GRIPPER POSITION: [130, 183] VISIBLE OBJECTS: a yellow plastic spoon [110, 178, 137, 220], a blue towel [153, 98, 198, 150], the robot task [62, 1, 168, 210], table [13, 40, 240, 249] ACTION: \u0126\u5e84\u2964\u8cb4\u1f7a\u0178\u0178"
+  },
+  {
+    "step": 18,
+    "mode": "full",
+    "assistant": "TASK:To put the spoon on the towel, the robot needs to first move to the spoon, grasp it, lift it, move to the towel, and place it on the towel. PLAN: Move to the spoon, grasp it, lift it, move to the towel, place it on the towel. SUBTASK REASONING: The spoon is grasped. The robot needs to lift it in order to move it to the towel. SUBTASK: Lift the spoon. MOVE REASONING: The spoon is below the robot's initial position. The robot needs to move up to lift the spoon. MOVE: Move up. GRIPPER POSITION: [139, 178] VISIBLE OBJECTS: a green spoon [107, 176, 136, 215], a metal sink [1, 0, 81, 254], a green spoon the spoon [107, 144, 163, 215], the scene [3, 0, 245, 250], a blue towel [153, 98, 199, 151] ACTION: \u0178\u1f7a\u276f\u9280\u662d\u982d\u0178"
+  },
+  {
+    "step": 19,
+    "mode": "full",
+    "assistant": "TASK:To put the spoon on the towel, the robot needs to first move to the spoon, grasp it, lift it, move to the towel, and place it on the towel. PLAN: Move to the spoon, grasp it, lift it, move to the towel, place it on the towel. SUBTASK REASONING: The spoon is grasped. The robot needs to lift it in order to move it to the towel. SUBTASK: Lift the spoon. MOVE REASONING: The spoon is below the robot's initial position. The robot needs to move up to lift the spoon. MOVE: Move up. GRIPPER POSITION: [139, 176] VISIBLE OBJECTS: a green spoon [107, 176, 136, 215], a silver pot the spoon [100, 145, 165, 214], the scene [3, 0, 247, 250], the scene [16, 1, 242, 250], the towel [150, 95, 199, 153] ACTION: \u8ad6\u5e84\u2964\u0cb0\u0cb0\u0126\u0178"
+  },
+  {
+    "step": 20,
+    "mode": "full",
+    "assistant": "TASK:To put the spoon on the towel, the robot needs to first move to the spoon, grasp it, lift it, move to the towel, and place it on the towel. PLAN: Move to the spoon, grasp it, lift it, move to the towel, place it on the towel. SUBTASK REASONING: The spoon is grasped. The robot needs to lift it in order to move it to the towel. SUBTASK: Lift the spoon. MOVE REASONING: The spoon is below the robot's initial position. The robot needs to move up to lift the spoon. MOVE: Move up. GRIPPER POSITION: [139, 176] VISIBLE OBJECTS: a green spoon [107, 176, 136, 215], a silver pot the spoon [100, 145, 165, 214], the scene [3, 0, 247, 250], the scene [16, 1, 242, 250], a green spoon [107, 146, 168, 215], a green spoon the spoon [106, 147, 137, 215], the towel [153, 97, 198, 153] ACTION: \u96c5\u5b5d\u0bb1\u030d\u73fe\u98db\u0178"
+  },
+  {
+    "step": 21,
+    "mode": "full",
+    "assistant": "TASK:To put the spoon on the towel, the robot needs to first move to the spoon, grasp it, lift it, then move to the towel and place the spoon on it. PLAN: 1. Move to the spoon. 2. Grasp the spoon. 3. Lift the spoon. 4. Move to the towel. 5. Place the spoon on the towel. SUBTASK REASONING: The spoon has been lifted and now the robot needs to move towards the towel to place the spoon on it. SUBTASK: 4. Move to the towel. MOVE REASONING: The towel is to the right of the spoon, so the robot needs to move right to reach it. MOVE: Move right GRIPPER POSITION: [139, 179] VISIBLE OBJECTS: a green plastic spoon [104, 175, 131, 216], the scene [9, 3, 240, 249], the scene [3, 0, 253, 252], a green plastic spoon the robot task [102, 170, 135, 218], the robot task [58, 1, 168, 212], a blue cloth [153, 97, 198, 150] ACTION: \u8fbe\u8fd0\u65af\u5289\uc885\u519b\u0178"
+  },
+  {
+    "step": 22,
+    "mode": "full",
+    "assistant": "TASK:To put the spoon on the towel, the robot needs to first move the spoon to the towel. PLAN: 1. Move the spoon to the towel. 2. Lift the spoon SUBTASK REASONING: The towel is below the spoon, so the robot needs to move the spoon down to reach the towel. SUBTASK: 1. Move the spoon to the towel. MOVE REASONING: The towel is below the spoon, so the robot needs to move forward and up to reach the towel. MOVE: move forward up GRIPPER POSITION: [139, 173] VISIBLE OBJECTS: a yellow spoon [107, 176, 136, 218], the scene [16, 44, 232, 246], a blue towel [157, 101, 194, 149], a yellow spoon the robot arm [106, 168, 148, 219], and the towel is on the [153, 98, 198, 153] ACTION: \u544a\u5df4\u03ca\u6bcf\u0a3f\u98df\u0178"
+  },
+  {
+    "step": 23,
+    "mode": "full",
+    "assistant": "TASK:To put the spoon on the towel, the robot arm needs to move the spoon to the towel first. PLAN: 1. Move the spoon to the towel. 2. Lift the spoon SUBTASK REASONING: The spoon needs to be moved to the towel. The spoon is currently above the towel, so the robot arm needs to move it down. SUBTASK: 1. Move the spoon to the towel. MOVE REASONING: The spoon is located above the towel, so the robot arm needs to move it down. MOVE: move down GRIPPER POSITION: [145, 152] VISIBLE OBJECTS: a yellow toy spoon [121, 150, 150, 190], a green toy spoon [119, 148, 158, 191], a blue towel [134, 98, 198, 154], a black metal bracket [113, 119, 173, 182] ACTION: \u590d\u7c73\u03ca\uc911\uc911\u02da\u0178"
+  },
+  {
+    "step": 24,
+    "mode": "full",
+    "assistant": "TASK:To put the spoon on the towel, the robot needs to first move the spoon to the towel. PLAN: Move the spoon to the towel, lower the spoon onto the towel, release the spoon. SUBTASK REASONING: The spoon is currently not at the towel, so it needs to be moved there first. SUBTASK: Move the spoon to the towel. MOVE REASONING: The towel is directly in front of the robot, so the robot needs to move forward to reach it. MOVE: Move forward. GRIPPER POSITION: [157, 150] VISIBLE OBJECTS: a yellow plastic spoon [121, 156, 149, 192], the scene [9, 4, 239, 244], a blue cloth [170, 103, 198, 153], the robot task [90, 1, 182, 180] ACTION: \u0137\u5df4\u1780\u0fb1\u5c45\u98df\u0178"
+  },
+  {
+    "step": 25,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. PLAN: Plan: move to spoon, grasp spoon, move spoon to towel, release spoon and move arm away. SUBTASK REASONING: The spoon is grasped and needs to be moved to the towel. SUBTASK: Move spoon to towel. MOVE REASONING: The spoon is already close to the towel, so it does not need to move further. MOVE: Stop. GRIPPER POSITION: [166, 131] VISIBLE OBJECTS: a yellow plastic spoon [134, 127, 164, 166], a blue towel [140, 103, 196, 151] ACTION: \u975e\u83dc\u5bfc\u06be\u8fd1\u06be\u0178"
+  },
+  {
+    "step": 26,
+    "mode": "full",
+    "assistant": "TASK:Remaining task: move the spoon to the towel. PLAN: Plan: move the spoon to the towel, place the spoon on the towel. SUBTASK REASONING: The spoon is now lifted. The arm needs to move the spoon towards the towel. SUBTASK: Subtask: move the spoon to the towel. MOVE REASONING: The towel is below the arm. The arm needs to move down to reach the towel. MOVE: Move: move down. GRIPPER POSITION: [161, 125] VISIBLE OBJECTS: a yellow plastic spoon [137, 126, 162, 161], a blue cloth [141, 104, 194, 149], the scene table [14, 42, 234, 247] ACTION: \u0566\u7ea2\uc5ed\u65af\u0d26\u1ef1\u0178"
+  }
+]

@@ -100,5 +100,6 @@ v20 权重用 GitHub Release 提供，见 `checkpoint_link.txt`。
 - **Final。** 从 v18 的 train-acc adapter 继续。LoRA rank 32、all-linear，有效 batch 16，学习率 5e-4，图像随机裁剪。数据为任务相关运动帧，另混入 1,464 帧此前在另一组种子上记录的仿真成功片段。按训练动作 token 准确率保存，step 2652。
 - **评测。** SimplerEnv WidowX Visual Matching，5 Hz，最多 60 步，Lanczos 256。机械臂位姿：勺子 `[0.147, 0.028]`，茄子 `[0.127, 0.06]`。物体位姿由 `obj_init_options.episode_id` 决定。
 - **观察。** 删发呆帧（v3 对 v4）、改动作头（v6 对 v5）、以及把成功轨迹写回训练集（v20 对 v18），是三条分得开的训练决策。even10 上 Final 两边都会做；v3 仍偏茄子，v6 仍偏勺子。
+- **LoRA 宽度。** 同一套 v3 数据上把 LoRA 从 `q/v` r8（4.2M）换成 `all-linear` r32（111M），even10 平均分仍是 15。T2 从 2/10 到 3/10，成功布局从 0、12 换成小模型没做成的 6、16、18；勺子推动目标物的布局从 3 个变成 6 个。泛化体现在更难的茄子任务和失败形态，不是总分。详见 [`docs/实验报告.md`](docs/实验报告.md) 第 4.4、6.1 节。
 
 四个代表视频在 `final_results/representative/`。

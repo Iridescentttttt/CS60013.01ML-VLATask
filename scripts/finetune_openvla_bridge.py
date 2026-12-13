@@ -73,8 +73,28 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--lora-alpha", type=int, default=16)
     parser.add_argument("--val-interval", type=int, default=50)
     parser.add_argument("--val-samples", type=int, default=64)
-    parser.add_argument("--early-stop-patience", type=int, default=4)
+    parser.add_argument(
+        "--early-stop-patience",
+        type=int,
+        default=4,
+        help="Stop after this many non-improving val checks. Set 0 to disable early stop.",
+    )
     parser.add_argument("--early-stop-delta", type=float, default=0.02)
+    parser.add_argument(
+        "--save-train-acc",
+        action="store_true",
+        help="Also keep the adapter with the highest train action-token accuracy.",
+    )
+    parser.add_argument(
+        "--save-final",
+        action="store_true",
+        help="Always write final_adapter at the last completed step.",
+    )
+    parser.add_argument(
+        "--no-merge",
+        action="store_true",
+        help="Skip merging adapters into full models (adapters only).",
+    )
     parser.add_argument("--min-xyz", type=float, default=0.005)
     parser.add_argument("--min-rotation", type=float, default=0.02)
     parser.add_argument(
@@ -275,10 +295,18 @@ def load_recipe_csv(
     rng: random.Random,
     as_episodes: bool = False,
     require_keywords: bool = True,
+    task_only: bool = False,
 ) -> tuple[list[dict], dict]:
     grouped: dict[str, dict[int, dict]] = {}
+    objects = ("spoon", "towel", "eggplant", "basket")
+    task_levels = {"exact_t1", "near_t1", "exact_t2", "near_t2"}
     with csv_path.open(encoding="utf-8-sig", newline="") as handle:
         for row in csv.DictReader(handle):
+            if task_only:
+                instruction = (row.get("instruction") or "").lower()
+                level = row.get("match_level") or ""
+                if level not in task_levels and not any(word in instruction for word in objects):
+                    continue
             grouped.setdefault(row["source"], {})[int(row["episode_index"])] = row
     samples: list[dict] = []
     filters: dict[str, dict] = {}
@@ -371,6 +399,21 @@ def build_example(
     }
 
 
+def action_token_metrics(logits, labels, action_tokenizer: ActionTokenizer) -> float:
+    gold = labels[:, 1:]
+    num_patches = int(logits.shape[1] - labels.shape[1])
+    if num_patches < 0 or logits.shape[1] <= num_patches + 1:
+        return 0.0
+    predicted = logits[:, num_patches:-1, :].argmax(dim=-1)
+    if predicted.shape[1] != gold.shape[1]:
+        return 0.0
+    mask = gold.gt(action_tokenizer.action_token_begin_idx)
+    count = int(mask.sum())
+    if count == 0:
+        return 0.0
+    return float((predicted.eq(gold) & mask).sum().item()) / float(count)
+
+
 def evaluate_loss(
     model,
     samples: list[dict],
@@ -382,8 +425,33 @@ def evaluate_loss(
     image_aug: bool = False,
     aug_rng: random.Random | None = None,
 ) -> float:
+    metrics = evaluate_metrics(
+        model,
+        samples,
+        processor,
+        action_tokenizer,
+        stats,
+        device,
+        image_aug=image_aug,
+        aug_rng=aug_rng,
+    )
+    return metrics["val_loss"]
+
+
+def evaluate_metrics(
+    model,
+    samples: list[dict],
+    processor,
+    action_tokenizer,
+    stats: dict,
+    device: str,
+    *,
+    image_aug: bool = False,
+    aug_rng: random.Random | None = None,
+) -> dict[str, float]:
     model.eval()
     losses = []
+    accuracies = []
     with torch.inference_mode():
         for sample in samples:
             batch = build_example(
@@ -403,8 +471,12 @@ def evaluate_loss(
                     labels=batch["labels"],
                 )
             losses.append(float(output.loss.item()))
+            accuracies.append(action_token_metrics(output.logits, batch["labels"], action_tokenizer))
     model.train()
-    return float(np.mean(losses))
+    return {
+        "val_loss": float(np.mean(losses)) if losses else 0.0,
+        "val_action_accuracy": float(np.mean(accuracies)) if accuracies else 0.0,
+    }
 
 
 def count_parameters(model) -> dict[str, int]:
@@ -610,8 +682,16 @@ def main() -> None:
         "val_filter": val_filter,
         "early_stop_patience": args.early_stop_patience,
         "early_stop_delta": args.early_stop_delta,
+        "save_train_acc": args.save_train_acc,
+        "save_final": args.save_final,
         "normalization": "base checkpoint bridge_orig q01/q99, gripper unmasked",
-        "final_rule": "lowest validation action-token loss, early stop when val loss stops improving; SimplerEnv is not used",
+        "final_rule": (
+            "lowest validation action-token loss"
+            + ("; highest train action-token accuracy" if args.save_train_acc else "")
+            + ("; final step adapter" if args.save_final else "")
+            + ("; early stop disabled" if args.early_stop_patience <= 0 else "; early stop when val loss stops improving")
+            + "; SimplerEnv is not used"
+        ),
         "parameters": parameter_count,
         "seed": args.seed,
     }
@@ -621,6 +701,10 @@ def main() -> None:
     optimizer.zero_grad(set_to_none=True)
     best_val = float("inf")
     best_dir = args.output_dir / "best_adapter"
+    best_train_acc = -1.0
+    best_train_acc_step = 0
+    train_acc_dir = args.output_dir / "best_train_acc_adapter"
+    final_dir = args.output_dir / "final_adapter"
     stall = 0
     log_file = args.log_path.open("w", encoding="utf-8")
     order = list(range(len(train_samples)))
@@ -632,6 +716,7 @@ def main() -> None:
     for step in range(1, args.max_steps + 1):
         optimizer.zero_grad(set_to_none=True)
         accumulated = 0.0
+        accuracies = []
         for _ in range(args.grad_accumulation_steps):
             if cursor >= len(order):
                 rng.shuffle(order)
@@ -661,20 +746,29 @@ def main() -> None:
                 loss = output.loss / args.grad_accumulation_steps
             loss.backward()
             accumulated += float(output.loss.item())
+            accuracies.append(action_token_metrics(output.logits.detach(), batch["labels"], action_tokenizer))
         torch.nn.utils.clip_grad_norm_((parameter for parameter in model.parameters() if parameter.requires_grad), 1.0)
         warmup_scale = min(1.0, step / max(args.warmup_steps, 1))
         for group in optimizer.param_groups:
             group["lr"] = args.learning_rate * warmup_scale
         optimizer.step()
+        train_acc = float(np.mean(accuracies)) if accuracies else 0.0
         running_loss += accumulated / args.grad_accumulation_steps
         record = {
             "step": step,
             "train_loss": accumulated / args.grad_accumulation_steps,
+            "action_accuracy": train_acc,
             "learning_rate": optimizer.param_groups[0]["lr"],
             "elapsed_seconds": round(time.time() - started, 1),
         }
+        if args.save_train_acc and train_acc > best_train_acc:
+            best_train_acc = train_acc
+            best_train_acc_step = step
+            model.save_pretrained(train_acc_dir)
+            processor.save_pretrained(train_acc_dir)
+            record["saved_best_train_acc"] = True
         if step % args.val_interval == 0 or step == args.max_steps:
-            val_loss = evaluate_loss(
+            val_metrics = evaluate_metrics(
                 model,
                 val_probe,
                 processor,
@@ -683,8 +777,10 @@ def main() -> None:
                 args.device,
                 image_aug=False,
             )
+            val_loss = val_metrics["val_loss"]
             record["val_loss"] = val_loss
-            record["mean_train_loss"] = running_loss / args.val_interval
+            record["val_action_accuracy"] = val_metrics["val_action_accuracy"]
+            record["mean_train_loss"] = running_loss / max(1, args.val_interval if step % args.val_interval == 0 else (step % args.val_interval or args.val_interval))
             running_loss = 0.0
             if val_loss < best_val - args.early_stop_delta:
                 best_val = val_loss
@@ -696,29 +792,86 @@ def main() -> None:
                 stall += 1
                 record["stall"] = stall
             print(
-                f"step {step} train {record['train_loss']:.4f} val {val_loss:.4f} best {best_val:.4f} stall {stall}",
+                f"step {step} train {record['train_loss']:.4f} acc {train_acc:.3f} "
+                f"val {val_loss:.4f} val_acc {val_metrics['val_action_accuracy']:.3f} "
+                f"best {best_val:.4f} stall {stall}",
                 flush=True,
             )
-            if stall >= args.early_stop_patience:
+            if args.early_stop_patience > 0 and stall >= args.early_stop_patience:
                 print(f"early stop at step {step}", flush=True)
+                if args.save_final:
+                    model.save_pretrained(final_dir)
+                    processor.save_pretrained(final_dir)
+                    record["saved_final"] = True
                 log_file.write(json.dumps(record) + "\n")
                 log_file.flush()
                 log_file.close()
-                print(f"best validation loss {best_val:.4f} at {best_dir}", flush=True)
-                del model
-                torch.cuda.empty_cache()
-                merge_adapter(args.model, best_dir, args.merged_dir, args.device)
+                _finish_run(
+                    args,
+                    model,
+                    best_dir,
+                    best_val,
+                    train_acc_dir,
+                    best_train_acc,
+                    best_train_acc_step,
+                    final_dir,
+                )
                 return
         elif step % 10 == 0:
-            print(f"step {step} train {record['train_loss']:.4f}", flush=True)
+            print(f"step {step} train {record['train_loss']:.4f} acc {train_acc:.3f}", flush=True)
         log_file.write(json.dumps(record) + "\n")
         log_file.flush()
 
+    if args.save_final:
+        model.save_pretrained(final_dir)
+        processor.save_pretrained(final_dir)
+        print(f"final adapter saved at step {args.max_steps}: {final_dir}", flush=True)
     log_file.close()
+    _finish_run(
+        args,
+        model,
+        best_dir,
+        best_val,
+        train_acc_dir,
+        best_train_acc,
+        best_train_acc_step,
+        final_dir,
+    )
+
+
+def _finish_run(
+    args,
+    model,
+    best_dir: Path,
+    best_val: float,
+    train_acc_dir: Path,
+    best_train_acc: float,
+    best_train_acc_step: int,
+    final_dir: Path,
+) -> None:
+    selection = {
+        "best_val_loss": None if best_val == float("inf") else best_val,
+        "best_train_action_accuracy": None if best_train_acc < 0 else best_train_acc,
+        "best_train_action_accuracy_step": best_train_acc_step,
+        "final_adapter": str(final_dir) if args.save_final and final_dir.exists() else None,
+        "best_train_acc_adapter": str(train_acc_dir) if args.save_train_acc and train_acc_dir.exists() else None,
+        "best_adapter": str(best_dir) if best_dir.exists() else None,
+    }
+    (args.output_dir / "selection.json").write_text(json.dumps(selection, indent=2) + "\n")
     print(f"best validation loss {best_val:.4f} at {best_dir}", flush=True)
+    if args.save_train_acc:
+        print(f"best train acc {best_train_acc:.3f} at step {best_train_acc_step}: {train_acc_dir}", flush=True)
     del model
     torch.cuda.empty_cache()
-    merge_adapter(args.model, best_dir, args.merged_dir, args.device)
+    if args.no_merge:
+        print("skip merge (--no-merge)", flush=True)
+        return
+    if best_dir.exists():
+        merge_adapter(args.model, best_dir, args.merged_dir, args.device)
+    if args.save_train_acc and train_acc_dir.exists():
+        merge_adapter(args.model, train_acc_dir, Path(str(args.merged_dir) + "-trainacc"), args.device)
+    if args.save_final and final_dir.exists():
+        merge_adapter(args.model, final_dir, Path(str(args.merged_dir) + "-final"), args.device)
 
 
 if __name__ == "__main__":
